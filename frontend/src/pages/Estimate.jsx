@@ -3,10 +3,19 @@ import { Link, useNavigate } from 'react-router-dom';
 import api from '../api';
 import { useAuth } from '../context/AuthContext';
 
+// Available property types
 const PROPERTY_TYPES = ['Apartment', 'Independent House', 'Villa', 'Plot'];
+
+// Available furnishing options
 const FURNISHING_OPTIONS = ['Unfurnished', 'Semi-furnished', 'Fully furnished'];
+
+// Available parking options
 const PARKING_OPTIONS = ['None', 'Bike', 'Car', 'Car + Bike'];
+
+// Available amenities that users can select
 const AMENITY_OPTIONS = ['Balcony', 'Garden', 'Lift', 'Security', 'Power backup', 'Club house'];
+
+// Available prediction models
 const MODELS = [
   { id: 'Gradient', label: 'Gradient' },
   { id: 'Random Forest', label: 'Random Forest' },
@@ -15,9 +24,13 @@ const MODELS = [
 ];
 
 export default function Estimate() {
+  // Get the logged-in user's details and logout function
   const { user, logout } = useAuth();
+
+  // Used to navigate between pages
   const navigate = useNavigate();
 
+  // Store all the property details entered by the user
   const [form, setForm] = useState({
     city: '',
     locality: '',
@@ -34,23 +47,31 @@ export default function Estimate() {
     model: 'Gradient',
   });
 
+  // Track whether the price calculation is in progress
   const [loading, setLoading] = useState(false);
+
+  // Store error messages
   const [error, setError] = useState('');
 
+  // Update a particular field in the property form
   const update = (key, value) => setForm((f) => ({ ...f, [key]: value }));
 
+  // Add or remove an amenity from the selected amenities list
   const toggleAmenity = (item) => {
     setForm((f) => ({
       ...f,
       amenities: f.amenities.includes(item)
-        ? f.amenities.filter((a) => a !== item)
-        : [...f.amenities, item],
+        ? f.amenities.filter((a) => a !== item) // Remove if already selected
+        : [...f.amenities, item], // Add if not selected
     }));
   };
 
+  // Validate the form and request a property price estimate
   const handleEstimate = async () => {
+    // Clear the previous error message
     setError('');
 
+    // Check whether all required property details are entered
     if (
       !form.city.trim() ||
       !form.locality.trim() ||
@@ -64,8 +85,11 @@ export default function Estimate() {
       return setError('Please fill in all required property details before estimating.');
     }
 
+    // Show the loading state while calculating the estimate
     setLoading(true);
+
     try {
+      // Prepare the property details before sending them to the backend
       const payload = {
         ...form,
         city: form.city.trim(),
@@ -76,15 +100,22 @@ export default function Estimate() {
         floors: Number(form.floors || 1),
         age: Number(form.age || 0),
       };
+
+      // Send the property details to the backend API
       const { data } = await api.post('/estimate', payload);
+
+      // Navigate to the result page and pass the calculated estimate
       navigate('/result', { state: { estimate: data } });
     } catch (err) {
+      // Display the backend error or a default error message
       setError(err.response?.data?.message || 'Could not calculate estimate');
     } finally {
+      // Stop the loading state after the request is completed
       setLoading(false);
     }
   };
 
+  // Log out the user and redirect to the login page
   const handleLogout = () => {
     logout();
     navigate('/login');
@@ -92,61 +123,80 @@ export default function Estimate() {
 
   return (
     <div className="min-h-screen bg-brand-cream">
-      {/* Navbar */}
+      {/* Navigation bar */}
       <header className="bg-white border-b px-8 py-3 flex items-center justify-between">
         <div className="flex items-center gap-2">
+          {/* Website logo */}
           <span className="w-8 h-8 rounded bg-brand-green text-white grid place-items-center font-bold">
             N
           </span>
+
+          {/* Website name */}
           <span className="font-serif text-lg font-semibold text-gray-900">NivasValue</span>
         </div>
 
+        {/* Navigation links */}
         <nav className="flex items-center gap-8 text-sm">
+          {/* Highlight the current Estimate page */}
           <button className="text-orange-700 font-medium border-b-2 border-orange-700 pb-0.5">
             Estimate
           </button>
+
           <Link to="/compare" className="text-gray-500 hover:text-gray-800">Compare</Link>
           <Link to="/history" className="text-gray-500 hover:text-gray-800">History</Link>
           <Link to="/profile" className="text-gray-500 hover:text-gray-800">Profile</Link>
         </nav>
 
+        {/* Display the logged-in user's name and logout option */}
         <div className="flex items-center gap-4 text-sm">
           <span className="text-gray-700">
             User · {user?.name?.toLowerCase() || 'user'}
           </span>
+
           <button onClick={handleLogout} className="text-gray-500 hover:text-red-600">
             Log out
           </button>
         </div>
       </header>
 
+      {/* Main content area */}
       <main className="max-w-6xl mx-auto px-6 py-10">
+        {/* Page heading and description */}
         <h1 className="text-3xl font-serif font-bold text-gray-900">
           Tell us about the property
         </h1>
+
         <p className="text-sm text-gray-500 mt-1 mb-8">
           Enter your property details below.
         </p>
 
+        {/* Display an error message if form validation or API request fails */}
         {error && (
           <div className="mb-6 p-3 rounded-lg bg-red-50 border border-red-200 text-red-600 text-sm">
             {error}
           </div>
         )}
 
+        {/* Divide the page into property form and summary sections */}
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 items-start">
-          {/* LEFT: Form Sections */}
+
+          {/* LEFT SIDE: Property details form */}
           <div className="lg:col-span-2 space-y-6">
-            {/* 1. Where is it? */}
+
+            {/* Section 1: Property location details */}
             <section className="bg-white rounded-xl border p-6">
               <h2 className="font-serif font-semibold text-lg text-gray-900 mb-4">
                 1. Where is it?
               </h2>
+
               <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+
+                {/* City input field */}
                 <div>
                   <label className="block text-xs font-medium text-gray-500 uppercase mb-1">
                     City
                   </label>
+
                   <input
                     type="text"
                     value={form.city}
@@ -155,10 +205,13 @@ export default function Estimate() {
                     className="w-full border rounded-lg px-3 py-2.5"
                   />
                 </div>
+
+                {/* Locality input field */}
                 <div>
                   <label className="block text-xs font-medium text-gray-500 uppercase mb-1">
                     Locality
                   </label>
+
                   <input
                     type="text"
                     value={form.locality}
@@ -167,10 +220,13 @@ export default function Estimate() {
                     className="w-full border rounded-lg px-3 py-2.5"
                   />
                 </div>
+
+                {/* PIN code input field */}
                 <div>
                   <label className="block text-xs font-medium text-gray-500 uppercase mb-1">
                     Pin code
                   </label>
+
                   <input
                     type="text"
                     value={form.pinCode}
@@ -180,21 +236,27 @@ export default function Estimate() {
                   />
                 </div>
               </div>
+
+              {/* Additional information about entering the location */}
               <p className="text-xs text-gray-400 mt-3">
                 You can pick a locality or just type the PIN code.
               </p>
             </section>
 
-            {/* 2. Size and layout */}
+            {/* Section 2: Property size and layout details */}
             <section className="bg-white rounded-xl border p-6">
               <h2 className="font-serif font-semibold text-lg text-gray-900 mb-4">
                 2. Size and layout
               </h2>
+
               <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+
+                {/* Property area input */}
                 <div>
                   <label className="block text-xs font-medium text-gray-500 uppercase mb-1">
                     Area (sq ft)
                   </label>
+
                   <input
                     type="number"
                     value={form.area}
@@ -204,30 +266,36 @@ export default function Estimate() {
                   />
                 </div>
 
+                {/* Bedroom count using the reusable Counter component */}
                 <div>
                   <label className="block text-xs font-medium text-gray-500 uppercase mb-1">
                     Bedrooms
                   </label>
+
                   <Counter
                     value={form.bedrooms}
                     onChange={(v) => update('bedrooms', v)}
                   />
                 </div>
 
+                {/* Bathroom count using the reusable Counter component */}
                 <div>
                   <label className="block text-xs font-medium text-gray-500 uppercase mb-1">
                     Bathrooms
                   </label>
+
                   <Counter
                     value={form.bathrooms}
                     onChange={(v) => update('bathrooms', v)}
                   />
                 </div>
 
+                {/* Number of floors input */}
                 <div>
                   <label className="block text-xs font-medium text-gray-500 uppercase mb-1">
                     Floors
                   </label>
+
                   <input
                     type="number"
                     value={form.floors}
@@ -237,26 +305,32 @@ export default function Estimate() {
                   />
                 </div>
 
+                {/* Property type selection */}
                 <div>
                   <label className="block text-xs font-medium text-gray-500 uppercase mb-1">
                     Property type
                   </label>
+
                   <select
                     value={form.propertyType}
                     onChange={(e) => update('propertyType', e.target.value)}
                     className="w-full border rounded-lg px-3 py-2.5 bg-white"
                   >
                     <option value="">Select type</option>
+
+                    {/* Display all available property types */}
                     {PROPERTY_TYPES.map((p) => (
                       <option key={p} value={p}>{p}</option>
                     ))}
                   </select>
                 </div>
 
+                {/* Building age input */}
                 <div>
                   <label className="block text-xs font-medium text-gray-500 uppercase mb-1">
                     Age of building (years)
                   </label>
+
                   <input
                     type="number"
                     value={form.age}
@@ -268,16 +342,18 @@ export default function Estimate() {
               </div>
             </section>
 
-            {/* 3. Features */}
+            {/* Section 3: Property features and amenities */}
             <section className="bg-white rounded-xl border p-6">
               <h2 className="font-serif font-semibold text-lg text-gray-900 mb-4">
                 3. Features
               </h2>
 
+              {/* Furnishing options */}
               <div className="mb-5">
                 <label className="block text-xs font-medium text-gray-500 uppercase mb-2">
                   Furnishing
                 </label>
+
                 <div className="flex flex-wrap gap-2">
                   {FURNISHING_OPTIONS.map((opt) => (
                     <Pill
@@ -291,10 +367,12 @@ export default function Estimate() {
                 </div>
               </div>
 
+              {/* Parking options */}
               <div className="mb-5">
                 <label className="block text-xs font-medium text-gray-500 uppercase mb-2">
                   Parking
                 </label>
+
                 <div className="flex flex-wrap gap-2">
                   {PARKING_OPTIONS.map((opt) => (
                     <Pill
@@ -308,10 +386,12 @@ export default function Estimate() {
                 </div>
               </div>
 
+              {/* Amenity selection */}
               <div>
                 <label className="block text-xs font-medium text-gray-500 uppercase mb-2">
                   Amenities
                 </label>
+
                 <div className="flex flex-wrap gap-2">
                   {AMENITY_OPTIONS.map((opt) => (
                     <Pill
@@ -327,21 +407,27 @@ export default function Estimate() {
             </section>
           </div>
 
-          {/* RIGHT: Summary + Models + Button */}
+          {/* RIGHT SIDE: Property summary, model selection and estimate button */}
           <aside className="space-y-4 lg:sticky lg:top-6">
+
+            {/* Display a summary of the entered property details */}
             <div className="bg-white rounded-xl border p-6">
               <h2 className="font-serif text-lg font-semibold text-gray-900">
                 Your home so far
               </h2>
+
               <p className="text-xs text-gray-400 mt-1 mb-4">Check before you estimate</p>
 
+              {/* Show the current form values in a summary list */}
               <dl className="text-sm divide-y">
                 <SummaryRow label="Locality" value={form.locality || '—'} />
                 <SummaryRow label="Type" value={form.propertyType || '—'} />
+
                 <SummaryRow
                   label="Area"
                   value={form.area ? `${Number(form.area).toLocaleString()} sq ft` : '—'}
                 />
+
                 <SummaryRow
                   label="Rooms"
                   value={
@@ -350,12 +436,15 @@ export default function Estimate() {
                       : '—'
                   }
                 />
+
                 <SummaryRow label="Furnishing" value={form.furnishing || '—'} />
                 <SummaryRow label="Parking" value={form.parking || '—'} />
               </dl>
 
+              {/* Prediction model selection */}
               <div className="mt-5">
                 <p className="text-xs font-medium text-gray-500 uppercase mb-2">Model</p>
+
                 <div className="flex flex-wrap gap-2">
                   {MODELS.map((m) => (
                     <Pill
@@ -367,12 +456,15 @@ export default function Estimate() {
                     </Pill>
                   ))}
                 </div>
+
+                {/* Display the current model information */}
                 <p className="text-xs text-gray-400 mt-3">
                   Most accurate right now: Gradient Boosting
                 </p>
               </div>
             </div>
 
+            {/* Submit the property details and calculate the estimated price */}
             <button
               onClick={handleEstimate}
               disabled={loading}
@@ -387,9 +479,12 @@ export default function Estimate() {
   );
 }
 
+// Reusable component for increasing or decreasing bedroom and bathroom counts
 function Counter({ value, onChange }) {
   return (
     <div className="flex items-center justify-between border rounded-lg px-2 py-1.5">
+
+      {/* Decrease the count, without allowing it to go below zero */}
       <button
         type="button"
         onClick={() => onChange(Math.max(0, (Number(value) || 0) - 1))}
@@ -397,7 +492,11 @@ function Counter({ value, onChange }) {
       >
         −
       </button>
+
+      {/* Display the current count */}
       <span className="text-sm font-medium">{value === '' ? '0' : value}</span>
+
+      {/* Increase the count by one */}
       <button
         type="button"
         onClick={() => onChange((Number(value) || 0) + 1)}
@@ -409,6 +508,7 @@ function Counter({ value, onChange }) {
   );
 }
 
+// Reusable button component for selecting options
 function Pill({ active, onClick, children }) {
   return (
     <button
@@ -425,10 +525,14 @@ function Pill({ active, onClick, children }) {
   );
 }
 
+// Reusable component for displaying property details in the summary section
 function SummaryRow({ label, value }) {
   return (
     <div className="flex justify-between py-2.5">
+      {/* Display the property detail name */}
       <dt className="text-gray-500">{label}</dt>
+
+      {/* Display the entered property value */}
       <dd className="font-medium text-gray-900 text-right">{value}</dd>
     </div>
   );

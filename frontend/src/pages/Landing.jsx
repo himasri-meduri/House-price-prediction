@@ -1,31 +1,46 @@
+
 import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 
 export default function Landing() {
+  // Store the address entered by the user.
+  // A default address is displayed when the page first loads.
   const [address, setAddress] = useState('Benz Circle, Vijayawada');
+
+  // Used to navigate to another page.
   const navigate = useNavigate();
 
+  // Handle the estimate search form submission.
   const handleSearch = (e) => {
     e.preventDefault();
+
+    // Redirect the user to the registration page.
     navigate('/register');
   };
 
   return (
     <div className="min-h-screen bg-white text-gray-900">
-      {/* TOP BAR */}
+
+      {/* TOP BAR: Website logo and navigation links */}
       <header className="absolute top-0 left-0 right-0 z-50 bg-gradient-to-b from-black/50 to-transparent">
         <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between text-white">
+
+          {/* Website logo and name */}
           <div className="flex items-center gap-2">
             <span className="w-7 h-7 rounded bg-white text-brand-green grid place-items-center font-bold text-sm">
               N
             </span>
             <span className="font-bold text-lg">NivasValue</span>
           </div>
+
+          {/* Main navigation links */}
           <nav className="hidden md:flex items-center gap-7 text-sm font-medium">
             <a href="#how" className="hover:underline">Estimate</a>
             <a href="#steps" className="hover:underline">Compare</a>
             <a href="#how" className="hover:underline">How it works</a>
           </nav>
+
+          {/* Login and registration buttons */}
           <div className="flex items-center gap-4 text-sm font-medium">
             <Link to="/login" className="hover:underline">Log in</Link>
             <Link
@@ -38,34 +53,48 @@ export default function Landing() {
         </div>
       </header>
 
-      {/* HERO */}
+      {/* HERO SECTION: Main banner with background house image */}
       <section className="relative h-[560px] md:h-[620px] w-full">
+
+        {/* Display the main house image */}
         <img
           src="/login-house.jpg"
           alt="House"
           className="absolute inset-0 w-full h-full object-cover"
         />
+
+        {/* Add a dark overlay to make the text easier to read */}
         <div className="absolute inset-0 bg-black/30" />
 
         <div className="relative max-w-7xl mx-auto px-6 h-full flex flex-col justify-center text-white">
+
+          {/* Main heading */}
           <h1 className="text-4xl md:text-6xl font-extrabold tracking-tight">
             Ready, set, priced.
           </h1>
 
+          {/* Instructions for entering the property location */}
           <p className="mt-5 text-sm font-medium text-white/90">
             Enter your home details
           </p>
 
+          {/* Form to enter the property address */}
           <form
             onSubmit={handleSearch}
             className="mt-2 bg-white rounded-lg p-2 flex flex-col sm:flex-row gap-2 max-w-xl shadow-lg"
           >
             <input
+              // Display the current address value.
               value={address}
+
+              // Update the address whenever the user types.
               onChange={(e) => setAddress(e.target.value)}
+
               placeholder="Locality, city or PIN code"
               className="flex-1 px-4 py-3 text-gray-900 rounded-md outline-none text-sm"
             />
+
+            {/* Submit the form and open the registration page */}
             <button
               type="submit"
               className="bg-brand-green hover:bg-brand-lightgreen text-white px-6 py-3 rounded-md font-semibold text-sm transition"
@@ -74,15 +103,18 @@ export default function Landing() {
             </button>
           </form>
 
+          {/* Short description below the search form */}
           <p className="mt-3 text-sm font-medium text-white/95">
             Get an estimate in minutes, negotiate with confidence.
           </p>
         </div>
       </section>
 
-      {/* TRUST / PRESS BAR */}
+      {/* TRUST / PRESS BAR: Display publication names and review information */}
       <section className="bg-white border-b border-gray-100 py-8">
         <div className="max-w-6xl mx-auto px-6 grid grid-cols-2 md:grid-cols-5 gap-6 text-center">
+
+          {/* Display each publication name and its quote or rating */}
           {[
             { logo: 'The New York Times', quote: '“Moving as simple as the click of a button”' },
             { logo: 'Forbes', quote: '“Changing the way buyers and sellers move”' },
@@ -98,7 +130,7 @@ export default function Landing() {
         </div>
       </section>
 
-      {/* VALUE PROP */}
+      {/* VALUE PROPOSITION: Explain the main benefit of the website */}
       <section id="how" className="py-16 text-center max-w-3xl mx-auto px-6">
         <h2 className="text-2xl md:text-3xl font-bold text-gray-900">
           Value your home.
@@ -112,8 +144,10 @@ export default function Landing() {
         </p>
       </section>
 
-      {/* 3 STEPS */}
+      {/* THREE STEPS: Explain how users can use NivasValue */}
       <section id="steps" className="max-w-6xl mx-auto px-6 pb-20 grid md:grid-cols-3 gap-8">
+
+        {/* Store the content for each step */}
         {[
           {
             step: 'STEP 1',
@@ -134,6 +168,7 @@ export default function Landing() {
             img: '/house3.webp',
           },
         ].map((s) => (
+          // Display each step with its image, title, and description.
           <div key={s.step}>
             <div className="rounded-xl overflow-hidden shadow-md mb-4">
               <img
@@ -151,7 +186,7 @@ export default function Landing() {
         ))}
       </section>
 
-      {/* BIG STAT SECTION */}
+      {/* BIG STAT SECTION: Highlight the displayed property record count */}
       <section className="bg-sky-100 py-20 text-center px-6">
         <p className="text-6xl md:text-8xl font-extrabold text-blue-600 tracking-tight">
           12,460+
@@ -163,6 +198,7 @@ export default function Landing() {
           Every 60 seconds, a homeowner gets an estimate from NivasValue.
         </p>
 
+        {/* Button to start the registration process */}
         <Link
           to="/register"
           className="inline-block mt-7 bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 rounded-full font-semibold text-sm transition"
@@ -171,16 +207,22 @@ export default function Landing() {
         </Link>
       </section>
 
-      {/* FOOTER */}
+      {/* FOOTER: Website branding, copyright, and account links */}
       <footer className="bg-gray-900 text-gray-400 py-8 text-sm">
         <div className="max-w-6xl mx-auto px-6 flex flex-col sm:flex-row justify-between items-center gap-4">
+
+          {/* Footer logo */}
           <div className="flex items-center gap-2">
             <span className="w-6 h-6 rounded bg-brand-green text-white grid place-items-center text-xs font-bold">
               N
             </span>
             <span className="text-white font-semibold">NivasValue</span>
           </div>
+
+          {/* Display the current year automatically */}
           <p>© {new Date().getFullYear()} NivasValue. All rights reserved.</p>
+
+          {/* Links to login and registration pages */}
           <div className="flex gap-4">
             <Link to="/login" className="hover:text-white">Login</Link>
             <Link to="/register" className="hover:text-white">Register</Link>

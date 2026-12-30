@@ -3,46 +3,73 @@ import { useNavigate } from 'react-router-dom';
 import api from '../api';
 import { useAuth } from '../context/AuthContext';
 
+// Main admin dashboard component
 export default function Admin() {
+  // Get the logged-in admin details and logout function
   const { user, logout } = useAuth();
+
+  // Used to navigate to other pages
   const navigate = useNavigate();
+
+  // Store dashboard statistics and registered users
   const [stats, setStats] = useState(null);
   const [users, setUsers] = useState([]);
+
+  // Store error messages and loading status
   const [error, setError] = useState('');
   const [loading, setLoading] = useState(true);
+
+  // Track the currently selected dashboard tab
   const [activeTab, setActiveTab] = useState('Dashboard');
 
+  // Function to load dashboard statistics and user details
   const loadDashboard = async () => {
     setLoading(true);
     setError('');
+
     try {
+      // Fetch dashboard statistics and registered users at the same time
       const [statsRes, usersRes] = await Promise.all([
         api.get('/admin/stats'),
         api.get('/admin/users'),
       ]);
+
+      // Update the dashboard data
       setStats(statsRes.data);
       setUsers(usersRes.data || []);
     } catch (e) {
+      // Display an error if dashboard data cannot be loaded
       setError(e.response?.data?.message || 'Failed to load dashboard');
     } finally {
+      // Stop the loading process after the request is completed
       setLoading(false);
     }
   };
 
+  // Load dashboard data when the component first renders
   useEffect(() => {
     loadDashboard();
   }, []);
 
+  // Function to log out the admin
   const handleLogout = () => {
     logout();
     navigate('/login');
   };
 
+  // Function to delete a registered user
   const handleDeleteUser = async (id) => {
+    // Ask for confirmation before deleting the user
     if (!window.confirm('Delete this user permanently?')) return;
+
     try {
+      // Send a delete request to the backend
       await api.delete(`/admin/users/${id}`);
+
+      // Remove the deleted user from the displayed user list
       setUsers((prev) => prev.filter((u) => u._id !== id && u.id !== id));
+
+      // Update the registered user count and dashboard user list
       if (stats) {
         setStats((s) => ({
           ...s,
@@ -51,29 +78,40 @@ export default function Admin() {
         }));
       }
     } catch (err) {
+      // Display an error if the user cannot be deleted
       setError(err.response?.data?.message || 'Could not delete user');
     }
   };
 
+  // Function to display the date in a readable format
   const formatDate = (d) => {
     if (!d) return '—';
+
     const date = new Date(d);
     const diff = Math.floor((Date.now() - date.getTime()) / (1000 * 60 * 60 * 24));
+
     if (diff <= 0) return 'Today';
     if (diff === 1) return 'Yesterday';
+
     return `${diff} days ago`;
   };
 
+  // Display a loading message while dashboard data is being fetched
   if (loading) {
     return <div className="p-10 text-sm text-gray-500">Loading dashboard...</div>;
   }
 
+  // Get the model performance details from the dashboard statistics
   const modelMetrics = stats?.modelMetrics || [];
 
   return (
+    // Main admin dashboard container
     <div className="min-h-screen bg-brand-cream">
-      {/* Top Nav */}
+
+      {/* Top navigation bar */}
       <nav className="bg-white border-b px-6 py-3 flex items-center justify-between">
+
+        {/* Display the NivasValue logo and name */}
         <div className="flex items-center gap-2">
           <span className="w-7 h-7 rounded bg-brand-green text-white grid place-items-center text-sm font-bold">
             N
@@ -83,6 +121,7 @@ export default function Admin() {
           </span>
         </div>
 
+        {/* Display the available admin dashboard tabs */}
         <div className="flex items-center gap-6 text-sm">
           {['Dashboard', 'Users', 'Datasets', 'Models', 'Activity'].map((tab) => (
             <button
@@ -99,6 +138,7 @@ export default function Admin() {
           ))}
         </div>
 
+        {/* Display admin name and logout option */}
         <div className="flex items-center gap-3 text-sm">
           <span className="text-gray-700">
             Admin · {user?.name || 'Administrator'}
@@ -112,19 +152,21 @@ export default function Admin() {
         </div>
       </nav>
 
-      {/* Main */}
+      {/* Main dashboard content */}
       <main className="p-6 md:p-10 max-w-7xl mx-auto">
         <h1 className="text-2xl font-bold text-gray-900">Admin overview</h1>
         <p className="text-sm text-gray-500 mt-1 mb-6">
           Real-time data from registered users, MongoDB estimates, and trained ML models.
         </p>
 
+        {/* Display an error message if an API request fails */}
         {error && (
           <p className="text-red-600 bg-red-50 border border-red-200 rounded p-3 mb-6">
             {error}
           </p>
         )}
 
+        {/* Show the dashboard overview when the Dashboard tab is active */}
         {stats && activeTab === 'Dashboard' && (
           <DashboardView
             stats={stats}
@@ -133,16 +175,20 @@ export default function Admin() {
           />
         )}
 
+        {/* Show the registered users list */}
         {activeTab === 'Users' && (
           <UsersView users={users} onDelete={handleDeleteUser} formatDate={formatDate} />
         )}
 
+        {/* Show dataset information */}
         {activeTab === 'Datasets' && <DatasetsView stats={stats} />}
 
+        {/* Show trained model details and performance */}
         {activeTab === 'Models' && (
           <ModelsView stats={stats} modelMetrics={modelMetrics} />
         )}
 
+        {/* Show recent user activity */}
         {activeTab === 'Activity' && (
           <ActivityView stats={stats} users={users} formatDate={formatDate} />
         )}
@@ -152,10 +198,12 @@ export default function Admin() {
 }
 
 /* ================= DASHBOARD VIEW ================= */
+
+// Component to display the main dashboard statistics and information
 function DashboardView({ stats, modelMetrics, formatDate }) {
   return (
     <>
-      {/* Stat Cards */}
+      {/* Display important statistics in separate cards */}
       <div className="grid grid-cols-1 md:grid-cols-4 gap-4 mb-6">
         <StatCard
           label="Registered users"
@@ -175,8 +223,10 @@ function DashboardView({ stats, modelMetrics, formatDate }) {
         />
       </div>
 
-      {/* Middle Row */}
+      {/* Display model performance and prediction information */}
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-6">
+
+        {/* Model performance table */}
         <div className="lg:col-span-2 bg-white rounded-xl p-5 shadow-sm border">
           <h2 className="font-semibold text-gray-900 mb-1">
             Model performance
@@ -185,6 +235,7 @@ function DashboardView({ stats, modelMetrics, formatDate }) {
             Higher R² is better. Lower MAE and RMSE are better. Errors in ₹ lakh.
           </p>
 
+          {/* Display the performance metrics of each trained model */}
           <table className="w-full text-sm">
             <thead className="text-xs text-gray-400 uppercase">
               <tr>
@@ -196,12 +247,14 @@ function DashboardView({ stats, modelMetrics, formatDate }) {
             </thead>
             <tbody className="divide-y">
               {modelMetrics.length === 0 ? (
+                // Display a message when no model metrics are available
                 <tr>
                   <td colSpan={4} className="py-4 text-center text-gray-400 text-xs">
                     No model metrics found. Run python train_model.py in ml/
                   </td>
                 </tr>
               ) : (
+                // Display the metrics of each model
                 modelMetrics.map((m) => (
                   <tr key={m.name} className={m.active ? 'font-medium' : ''}>
                     <td className="py-2">
@@ -218,6 +271,7 @@ function DashboardView({ stats, modelMetrics, formatDate }) {
           </table>
         </div>
 
+        {/* Prediction error information */}
         <div className="bg-white rounded-xl p-5 shadow-sm border">
           <h2 className="font-semibold text-gray-900 mb-1">Prediction error</h2>
           <p className="text-xs text-gray-500 mb-4">
@@ -234,8 +288,10 @@ function DashboardView({ stats, modelMetrics, formatDate }) {
         </div>
       </div>
 
-      {/* Bottom Row */}
+      {/* Display dataset details and recent user information */}
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+
+        {/* Dataset and preprocessing information */}
         <div className="bg-white rounded-xl p-5 shadow-sm border">
           <h2 className="font-semibold text-gray-900 mb-1">
             Dataset and preprocessing
@@ -244,6 +300,7 @@ function DashboardView({ stats, modelMetrics, formatDate }) {
             ml/housing.csv · {Number(stats.datasetRecords || 0).toLocaleString()} records
           </p>
 
+          {/* Display dataset and model details */}
           <ul className="text-sm space-y-2 mb-4">
             <li className="flex justify-between">
               <span>Total training rows</span>
@@ -271,6 +328,7 @@ function DashboardView({ stats, modelMetrics, formatDate }) {
             </li>
           </ul>
 
+          {/* Show the command used to retrain the models */}
           <div className="text-xs text-gray-400 bg-gray-50 rounded-lg p-3">
             To retrain models, run{' '}
             <code className="text-gray-700">python train_model.py</code> inside the{' '}
@@ -278,6 +336,7 @@ function DashboardView({ stats, modelMetrics, formatDate }) {
           </div>
         </div>
 
+        {/* Display recent registered users and their activity */}
         <div className="bg-white rounded-xl p-5 shadow-sm border">
           <h2 className="font-semibold text-gray-900 mb-4">
             Users and activity
@@ -292,6 +351,7 @@ function DashboardView({ stats, modelMetrics, formatDate }) {
               </tr>
             </thead>
             <tbody className="divide-y">
+              {/* Display up to five users */}
               {(stats.users || []).slice(0, 5).map((u) => (
                 <tr key={u.id}>
                   <td className="py-2">
@@ -302,6 +362,8 @@ function DashboardView({ stats, modelMetrics, formatDate }) {
                   <td className="py-2">{formatDate(u.lastActive)}</td>
                 </tr>
               ))}
+
+              {/* Display a message when there are no registered users */}
               {(stats.users || []).length === 0 && (
                 <tr>
                   <td colSpan={3} className="py-4 text-center text-xs text-gray-400">
@@ -322,6 +384,8 @@ function DashboardView({ stats, modelMetrics, formatDate }) {
 }
 
 /* ================= USERS VIEW ================= */
+
+// Component to display all registered users
 function UsersView({ users, onDelete, formatDate }) {
   return (
     <div className="bg-white rounded-xl p-5 shadow-sm border">
@@ -329,6 +393,7 @@ function UsersView({ users, onDelete, formatDate }) {
         All registered users ({users.length})
       </h2>
 
+      {/* Make the table scrollable on smaller screens */}
       <div className="overflow-x-auto">
         <table className="w-full text-sm">
           <thead className="text-xs text-gray-400 uppercase border-b">
@@ -341,6 +406,7 @@ function UsersView({ users, onDelete, formatDate }) {
             </tr>
           </thead>
           <tbody className="divide-y">
+            {/* Display each registered user's details */}
             {users.map((u) => (
               <tr key={u._id || u.id}>
                 <td className="py-3 font-medium text-gray-800">
@@ -352,6 +418,7 @@ function UsersView({ users, onDelete, formatDate }) {
                   {formatDate(u.createdAt)}
                 </td>
                 <td className="py-3 text-right">
+                  {/* Delete the selected user */}
                   <button
                     onClick={() => onDelete(u._id || u.id)}
                     className="text-red-600 hover:underline text-xs font-medium"
@@ -361,6 +428,8 @@ function UsersView({ users, onDelete, formatDate }) {
                 </td>
               </tr>
             ))}
+
+            {/* Display a message when no users are available */}
             {users.length === 0 && (
               <tr>
                 <td colSpan={5} className="py-6 text-center text-xs text-gray-400">
@@ -376,6 +445,8 @@ function UsersView({ users, onDelete, formatDate }) {
 }
 
 /* ================= DATASETS VIEW ================= */
+
+// Component to display housing dataset and preprocessing details
 function DatasetsView({ stats }) {
   return (
     <div className="bg-white rounded-xl p-6 shadow-sm border max-w-3xl">
@@ -386,6 +457,7 @@ function DatasetsView({ stats }) {
         Housing dataset used to train the 4 regression models.
       </p>
 
+      {/* Display information about the dataset */}
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm">
         <InfoBox label="File" value="ml/housing.csv" />
         <InfoBox
@@ -407,6 +479,7 @@ function DatasetsView({ stats }) {
         />
       </div>
 
+      {/* Display the commands required to retrain the prediction models */}
       <div className="mt-6 p-4 rounded-lg bg-brand-cream text-xs text-gray-600">
         <p className="font-semibold text-gray-800 mb-1">How to retrain</p>
         <pre className="whitespace-pre-wrap">
@@ -421,9 +494,13 @@ python train_model.py        # saves .pkl models + metrics.json`}
 }
 
 /* ================= MODELS VIEW ================= */
+
+// Component to display trained model details and evaluation metrics
 function ModelsView({ stats, modelMetrics }) {
   return (
     <div className="space-y-6">
+
+      {/* Display the performance of all trained models */}
       <div className="bg-white rounded-xl p-5 shadow-sm border">
         <h2 className="font-serif text-lg font-bold text-gray-900 mb-1">
           Trained models
@@ -444,6 +521,7 @@ function ModelsView({ stats, modelMetrics }) {
             </tr>
           </thead>
           <tbody className="divide-y">
+            {/* Display the details of each trained model */}
             {modelMetrics.map((m) => (
               <tr key={m.name}>
                 <td className="py-3 font-medium text-gray-800">{m.name}</td>
@@ -452,6 +530,7 @@ function ModelsView({ stats, modelMetrics }) {
                 <td className="py-3 text-right">{m.maeLakh}</td>
                 <td className="py-3 text-right">{m.rmseLakh}</td>
                 <td className="py-3 text-right">
+                  {/* Highlight the currently active model */}
                   {m.active ? (
                     <span className="px-2 py-0.5 rounded-full bg-brand-green text-white text-[11px]">
                       Active
@@ -462,6 +541,8 @@ function ModelsView({ stats, modelMetrics }) {
                 </td>
               </tr>
             ))}
+
+            {/* Display a message when model metrics are unavailable */}
             {modelMetrics.length === 0 && (
               <tr>
                 <td colSpan={6} className="py-6 text-center text-xs text-gray-400">
@@ -473,6 +554,7 @@ function ModelsView({ stats, modelMetrics }) {
         </table>
       </div>
 
+      {/* Display information about the active prediction model */}
       <div className="bg-white rounded-xl p-5 shadow-sm border max-w-2xl">
         <h3 className="font-semibold text-gray-900 mb-2">Active model</h3>
         <p className="text-sm text-gray-600">
@@ -489,15 +571,20 @@ function ModelsView({ stats, modelMetrics }) {
 }
 
 /* ================= ACTIVITY VIEW ================= */
+
+// Component to display recent user activity and platform statistics
 function ActivityView({ stats, users, formatDate }) {
   return (
     <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+
+      {/* Display the recently active users */}
       <div className="bg-white rounded-xl p-5 shadow-sm border">
         <h2 className="font-serif text-lg font-bold text-gray-900 mb-4">
           Recent user activity
         </h2>
 
         <ul className="divide-y text-sm">
+          {/* Display up to ten users with their latest activity date */}
           {users.slice(0, 10).map((u) => (
             <li key={u._id || u.id} className="py-3 flex justify-between gap-3">
               <div>
@@ -511,12 +598,15 @@ function ActivityView({ stats, users, formatDate }) {
               </span>
             </li>
           ))}
+
+          {/* Display a message when no user activity is available */}
           {users.length === 0 && (
             <li className="py-4 text-xs text-gray-400">No activity yet.</li>
           )}
         </ul>
       </div>
 
+      {/* Display an overview of platform statistics */}
       <div className="bg-white rounded-xl p-5 shadow-sm border">
         <h2 className="font-serif text-lg font-bold text-gray-900 mb-4">
           Platform summary
@@ -548,6 +638,8 @@ function ActivityView({ stats, users, formatDate }) {
 }
 
 /* ================= SHARED ================= */
+
+// Reusable card component for displaying dashboard statistics
 function StatCard({ label, value }) {
   return (
     <div className="bg-white rounded-xl p-5 shadow-sm border">
@@ -557,6 +649,7 @@ function StatCard({ label, value }) {
   );
 }
 
+// Reusable component for displaying dataset information
 function InfoBox({ label, value }) {
   return (
     <div className="border rounded-lg p-3 bg-gray-50">
