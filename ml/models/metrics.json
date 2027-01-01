@@ -1,0 +1,42 @@
+[
+  {
+    "name": "XGBoost",
+    "file": "model_xgboost.pkl",
+    "r2": 0.948,
+    "maeLakh": 5.4,
+    "rmseLakh": 7.2,
+    "active": false
+  },
+  {
+    "name": "Gradient",
+    "file": "model_gradient.pkl",
+    "r2": 0.95,
+    "maeLakh": 5.4,
+    "rmseLakh": 7.0,
+    "active": true
+  },
+  {
+    "name": "Random Forest",
+    "file": "model_random_forest.pkl",
+    "r2": 0.905,
+    "maeLakh": 7.6,
+    "rmseLakh": 9.7,
+    "active": false
+  },
+  {
+    "name": "Decision Tree",
+    "file": "model_decision_tree.pkl",
+    "r2": 0.801,
+    "maeLakh": 10.7,
+    "rmseLakh": 14.1,
+    "active": false
+  },
+  {
+    "name": "Linear",
+    "file": "model_linear.pkl",
+    "r2": 0.933,
+    "maeLakh": 6.4,
+    "rmseLakh": 8.2,
+    "active": false
+  }
+]

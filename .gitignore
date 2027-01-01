@@ -7,8 +7,6 @@
 backend/uploads/
 ml/venv/
 ml/__pycache__/
-ml/models/
-ml/*.pkl
 *.log
 .DS_Store
 frontend/dist/

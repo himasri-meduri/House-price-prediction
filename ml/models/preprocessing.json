@@ -1,0 +1,10 @@
+{
+  "initialRows": 1500,
+  "finalRows": 1459,
+  "duplicatesRemoved": 0,
+  "missingFilled": 368,
+  "outliersFlagged": 41,
+  "categoricalEncoded": 5,
+  "numericFeatures": 8,
+  "activeModel": "Gradient"
+}
