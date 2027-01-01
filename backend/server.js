@@ -25,8 +25,12 @@ const app = express();
 
 // Allow requests from the frontend running on these local ports
 app.use(
-  cors({
-    origin: ['http://localhost:5173', 'http://localhost:3000'],
+ cors({
+    origin: [
+      'http://localhost:5173',
+      'http://localhost:3000',
+      'https://house-price-prediction-frontend-9245.onrender.com'
+    ],
     credentials: true,
   })
 );
