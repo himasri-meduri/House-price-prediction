@@ -3,7 +3,7 @@ import axios from 'axios';
 
 // Create an Axios instance with the backend API base URL.
 const api = axios.create({
-  baseURL: 'http://localhost:5000/api'
+   baseURL: import.meta.env.VITE_API_URL,
 });
 
 // Add an interceptor that runs before every API request.
