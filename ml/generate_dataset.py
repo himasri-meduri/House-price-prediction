@@ -100,11 +100,13 @@ for _ in range(1500):
 
     # Generate a random PIN code as a string
     pin_code = f"{np.random.randint(520001, 522999)}"
-
+    balconies = int(np.random.choice([0, 1, 1, 2, 2, 3]))
+    has_garden = int(np.random.choice([0, 0, 0, 1]))
 
     # Calculate the initial property price using area and city base price
     price = area * CITY_BASE[city]
-
+    price += balconies * 45000
+    price += has_garden * 120000
     # Adjust the price based on the selected locality
     price *= LOC_MULT[locality]
 
@@ -154,6 +156,8 @@ for _ in range(1500):
         'parking': parking,
         'amenities_count': amenities_count,
         'price': int(round(price)),
+        'balconies': balconies,
+        'has_garden': has_garden,
     })
 
 

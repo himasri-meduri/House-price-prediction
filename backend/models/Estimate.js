@@ -47,7 +47,8 @@ const estimateSchema = new mongoose.Schema(
 
     // Store the estimated price of the property
     estimatedPrice: { type: Number, required: true },
-
+    balconies: { type: Number, default: 0 },
+    hasGarden: { type: Boolean, default: false },
     // Indicate whether the estimate is saved by the user
     saved: { type: Boolean, default: false },
   },

@@ -1,360 +1,317 @@
 import { useEffect, useState } from 'react';
-import { Link, useNavigate, useLocation } from 'react-router-dom';
+import { Link, useLocation, useNavigate } from 'react-router-dom';
 import api from '../api';
 import { useAuth } from '../context/AuthContext';
-import { exportEstimatePDF } from '../utils/exportPdf';
 
 export default function Compare() {
-  // Get the logged-in user's details and logout function
   const { user, logout } = useAuth();
-
-  // Used to navigate between pages
   const navigate = useNavigate();
-
-  // Get the data passed from the previous page
   const location = useLocation();
-
-  // Get the estimate ID that needs to be selected automatically, if provided
   const preselectId = location.state?.preselectId;
 
-  // Store all previously saved property estimates
   const [history, setHistory] = useState([]);
-
-  // Store the IDs of the estimates selected for comparison
   const [selectedIds, setSelectedIds] = useState([]);
-
-  // Track whether the estimate history is still loading
   const [loading, setLoading] = useState(true);
-
-  // Store any error message that occurs while loading estimates
   const [error, setError] = useState('');
 
-  // Load the user's saved estimates when the page opens
   useEffect(() => {
     setLoading(true);
-
     api
       .get('/estimate/history')
       .then((r) => {
-        // Get the estimate list from the API response
         const list = r.data || [];
         setHistory(list);
 
         if (list.length > 0) {
-          // If a particular estimate was passed, select it and up to two other estimates
           if (preselectId && list.some((e) => e._id === preselectId)) {
             const others = list
               .filter((e) => e._id !== preselectId)
               .slice(0, 2)
               .map((e) => e._id);
-
-            // Add the selected estimate along with the other estimates
             setSelectedIds([preselectId, ...others]);
           } else {
-            // Otherwise, automatically select the first three saved estimates
             setSelectedIds(list.slice(0, 3).map((e) => e._id));
           }
         }
       })
       .catch((e) =>
-        // Display the API error message or a default message
         setError(e.response?.data?.message || 'Failed to load estimates')
       )
       .finally(() => setLoading(false));
   }, [preselectId]);
 
-  // Log out the user and redirect to the login page
   const handleLogout = () => {
     logout();
     navigate('/login');
   };
 
-  // Select or remove an estimate from the comparison list
   const toggleSelect = (id) => {
     setSelectedIds((prev) => {
-      // If already selected, remove the estimate
       if (prev.includes(id)) return prev.filter((x) => x !== id);
-
-      // Allow a maximum of three estimates for comparison
-      // If three are already selected, remove the oldest selection
-      if (prev.length >= 3) return [...prev.slice(1), id];
-
-      // Otherwise, add the new estimate to the selected list
+      if (prev.length >= 3) return prev; // max 3
       return [...prev, id];
     });
   };
 
-  // Get the complete estimate details for the selected IDs
   const selected = selectedIds
     .map((id) => history.find((e) => e._id === id))
     .filter(Boolean);
 
-  // Convert the date into a readable format such as 30 Dec 2026
-  const formatDate = (d) =>
-    new Date(d).toLocaleDateString('en-GB', {
-      day: 'numeric',
-      month: 'short',
-      year: 'numeric',
-    });
-
-  // Convert the estimated price into lakhs
   const priceL = (n) => `₹${(Number(n) / 100000).toFixed(1)} L`;
 
-  // Calculate the estimated price per square foot
-  const perSqft = (e) =>
-    `₹${Math.round(
-      Number(e.estimatedPrice) / (Number(e.area) || 1)
-    ).toLocaleString('en-IN')}`;
+  const perSqFt = (e) => {
+    const area = Number(e.area);
+    const price = Number(e.estimatedPrice);
+    if (!area || !price) return '—';
+    return `₹${Math.round(price / area).toLocaleString()}`;
+  };
+
+  const scrollToTable = () => {
+    document.getElementById('comparison-table')?.scrollIntoView({
+      behavior: 'smooth',
+      block: 'start',
+    });
+  };
 
   return (
-    <div className="min-h-screen bg-brand-cream">
-      {/* Navigation bar */}
-      <header className="bg-white border-b px-8 py-3 flex items-center justify-between">
+    <div className="min-h-screen bg-[#f8faf9] text-black font-serif">
+      {/* Standard Navbar */}
+      <header className="bg-white border-b px-4 md:px-8 py-3 flex flex-wrap items-center justify-between gap-3">
         <div className="flex items-center gap-2">
-          {/* Website logo */}
           <span className="w-8 h-8 rounded bg-brand-green text-white grid place-items-center font-bold">
             N
           </span>
-
-          {/* Website name */}
-          <span className="font-serif text-lg font-semibold text-gray-900">
+          <span className="font-serif text-lg font-semibold text-black">
             NivasValue
           </span>
         </div>
 
-        {/* Navigation links */}
-        <nav className="flex items-center gap-8 text-sm">
-          <Link to="/estimate" className="text-gray-500 hover:text-gray-800">
+        <nav className="flex items-center gap-4 md:gap-8 text-xs md:text-sm overflow-x-auto">
+          <Link to="/estimate" className="text-black hover:text-black whitespace-nowrap">
             Estimate
           </Link>
-
-          {/* Highlight the current Compare page */}
-          <button className="text-orange-700 font-medium border-b-2 border-orange-700 pb-0.5">
+          <button className="text-black font-medium border-b-2 border-black pb-0.5 whitespace-nowrap">
             Compare
           </button>
-
-          <Link to="/history" className="text-gray-500 hover:text-gray-800">
+          <Link to="/history" className="text-black hover:text-black whitespace-nowrap">
             History
           </Link>
-
-          <Link to="/profile" className="text-gray-500 hover:text-gray-800">
+          <Link to="/profile" className="text-black hover:text-black whitespace-nowrap">
             Profile
           </Link>
         </nav>
 
-        {/* Display the logged-in user's name and logout option */}
-        <div className="flex items-center gap-4 text-sm">
-          <span className="text-gray-700">User: {user?.name || 'User'}</span>
-
+        <div className="flex items-center gap-3 md:gap-4 text-xs md:text-sm">
+          <span className="text-black">
+            User · {user?.name?.toLowerCase() || 'user'}
+          </span>
           <button
             onClick={handleLogout}
-            className="text-gray-500 hover:text-red-600"
+            className="text-black hover:text-black whitespace-nowrap"
           >
             Log out
           </button>
         </div>
       </header>
 
-      {/* Main page content */}
-      <main className="max-w-7xl mx-auto px-6 py-8">
-        {/* Display an error message if loading fails */}
+      {/* Main */}
+      <main className="max-w-5xl mx-auto px-4 md:px-6 py-8 md:py-10">
+        {/* Heading */}
+        <h1 className="text-2xl md:text-3xl font-bold text-black">
+          Compare Your Properties
+        </h1>
+        <p className="text-sm text-black mt-1 mb-6">
+          Compare your saved estimates and make better property decisions.
+        </p>
+
         {error && (
-          <div className="mb-4 p-3 rounded-lg bg-red-50 border border-red-200 text-red-600 text-sm">
+          <div className="mb-4 p-3 rounded-lg bg-red-50 border border-red-200 text-black text-sm">
             {error}
           </div>
         )}
 
-        {/* Show loading message while fetching estimates */}
         {loading ? (
-          <p className="text-sm text-gray-500">Loading estimates...</p>
+          <p className="text-sm text-black">Loading saved properties...</p>
         ) : history.length === 0 ? (
-          // Show this message when there are no saved estimates
-          <div className="bg-white rounded-xl border p-6 text-sm text-gray-500">
-            No predictions saved yet.{' '}
-            <Link to="/estimate" className="text-brand-green underline">
+          <div className="bg-white rounded-xl border p-8 text-center text-sm text-black">
+            No saved predictions yet.{' '}
+            <Link to="/estimate" className="text-black underline font-medium">
               Create an estimate first
             </Link>
           </div>
         ) : (
           <>
-            {/* Comparison table showing the selected property details */}
-            <div className="bg-white rounded-xl border p-5 overflow-x-auto mb-8">
-              {selected.length < 2 ? (
-                // At least two estimates are needed for comparison
-                <p className="text-sm text-gray-500 py-4">
-                  Select at least <strong>2</strong> predictions from the history
-                  below to compare side by side (max 3).
+            {/* Property Comparison Card */}
+            <div
+              id="comparison-table"
+              className="bg-white rounded-2xl border shadow-sm p-5 md:p-6 mb-6"
+            >
+              <h2 className="text-base md:text-lg font-bold text-black mb-4">
+                Property Comparison
+              </h2>
+
+              {selected.length === 0 ? (
+                <p className="text-sm text-black py-4">
+                  Select properties from below to compare.
                 </p>
               ) : (
-                <table className="w-full text-sm">
-                  <thead>
-                    <tr className="border-b text-xs uppercase">
-                      <th className="text-left py-2 w-32"></th>
-
-                      {/* Create a column for each selected property */}
-                      {selected.map((e, i) => (
-                        <th
-                          key={e._id}
-                          className="text-left py-2 text-orange-700 font-medium uppercase"
-                        >
-                          Home {String.fromCharCode(65 + i)}
+                <div className="overflow-x-auto">
+                  <table className="w-full text-sm border-collapse">
+                    <thead>
+                      <tr className="bg-[#f6f9f8] border-b">
+                        <th className="text-left py-3 px-4 font-semibold text-black w-36">
+                          Details
                         </th>
-                      ))}
-                    </tr>
-                  </thead>
+                        {selected.map((e, i) => (
+                          <th
+                            key={e._id}
+                            className="text-left py-3 px-4 font-semibold text-black"
+                          >
+                            <div>Home {String.fromCharCode(65 + i)}</div>
+                            <div className="text-xs font-normal text-black mt-0.5">
+                              {e.bedrooms} BHK · {e.locality}
+                            </div>
+                          </th>
+                        ))}
+                      </tr>
+                    </thead>
+                    <tbody className="divide-y text-black">
+                      <tr>
+                        <td className="py-3.5 px-4 text-black">Locality</td>
+                        {selected.map((e) => (
+                          <td key={e._id} className="py-3.5 px-4 font-medium">
+                            {e.locality}
+                            {e.city ? `, ${e.city}` : ''}
+                          </td>
+                        ))}
+                      </tr>
 
-                  <tbody className="divide-y text-gray-800">
-                    {/* Display the locality and city of each property */}
-                    <CompareRow
-                      label="Locality"
-                      values={selected.map((e) =>
-                        [e.locality, e.city].filter(Boolean).join(', ')
-                      )}
-                    />
+                      <tr>
+                        <td className="py-3.5 px-4 text-black">Area (sq ft)</td>
+                        {selected.map((e) => (
+                          <td key={e._id} className="py-3.5 px-4">
+                            {Number(e.area).toLocaleString()}
+                          </td>
+                        ))}
+                      </tr>
 
-                    {/* Display the property area */}
-                    <CompareRow
-                      label="Area"
-                      values={selected.map(
-                        (e) => `${Number(e.area).toLocaleString()} sq ft`
-                      )}
-                    />
+                      <tr>
+                        <td className="py-3.5 px-4 text-black">Bed / Bath</td>
+                        {selected.map((e) => (
+                          <td key={e._id} className="py-3.5 px-4">
+                            {e.bedrooms} / {e.bathrooms}
+                          </td>
+                        ))}
+                      </tr>
 
-                    {/* Display the number of bedrooms and bathrooms */}
-                    <CompareRow
-                      label="Bed / Bath"
-                      values={selected.map(
-                        (e) => `${e.bedrooms} / ${e.bathrooms}`
-                      )}
-                    />
+                      <tr>
+                        <td className="py-3.5 px-4 text-black">Parking</td>
+                        {selected.map((e) => (
+                          <td key={e._id} className="py-3.5 px-4">
+                            {e.parking || '—'}
+                          </td>
+                        ))}
+                      </tr>
 
-                    {/* Display furnishing details */}
-                    <CompareRow
-                      label="Furnishing"
-                      values={selected.map((e) => e.furnishing || '—')}
-                    />
+                      {/* Highlighted Estimate Row */}
+                      <tr className="bg-[#eef7f5] border-y border-[#d5ebe6]">
+                        <td className="py-3.5 px-4 font-semibold text-black">
+                          Estimate
+                        </td>
+                        {selected.map((e) => (
+                          <td
+                            key={e._id}
+                            className="py-3.5 px-4 font-bold text-black"
+                          >
+                            {priceL(e.estimatedPrice)}
+                          </td>
+                        ))}
+                      </tr>
 
-                    {/* Display parking details */}
-                    <CompareRow
-                      label="Parking"
-                      values={selected.map((e) => e.parking || '—')}
-                    />
-
-                    {/* Display the estimated property price in bold */}
-                    <CompareRow
-                      label="Estimate"
-                      bold
-                      values={selected.map((e) => priceL(e.estimatedPrice))}
-                    />
-
-                    {/* Display the estimated price per square foot */}
-                    <CompareRow
-                      label="Per sq ft"
-                      values={selected.map((e) => perSqft(e))}
-                    />
-                  </tbody>
-                </table>
+                      <tr>
+                        <td className="py-3.5 px-4 text-black">Per sq ft</td>
+                        {selected.map((e) => (
+                          <td key={e._id} className="py-3.5 px-4 text-black">
+                            {perSqFt(e)}
+                          </td>
+                        ))}
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
               )}
             </div>
 
-            {/* Section containing all previously saved predictions */}
+            {/* Selection Cards Area */}
             <div>
-              <div className="flex items-center justify-between mb-3">
-                <h2 className="font-serif text-xl font-bold text-gray-900">
-                  Prediction history
-                </h2>
+              <p className="text-sm text-black mb-3">
+                Select up to 3 properties to compare.
+              </p>
 
-                {/* Show the number of currently selected estimates */}
-                <span className="text-xs text-gray-400">
-                  Selected {selected.length} of 3 max
-                </span>
-              </div>
-
-              <div className="space-y-3">
-                {/* Display each saved estimate as a selectable item */}
+              <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
                 {history.map((item) => {
                   const isSelected = selectedIds.includes(item._id);
-
                   return (
                     <div
                       key={item._id}
                       onClick={() => toggleSelect(item._id)}
-                      className={`bg-white rounded-xl border px-5 py-4 flex items-center justify-between gap-4 cursor-pointer transition ${
+                      className={`bg-white rounded-xl border p-3.5 flex items-center justify-between gap-3 cursor-pointer transition ${
                         isSelected
-                          ? 'ring-2 ring-brand-green border-brand-green'
-                          : ''
+                          ? 'border-[#9fd6ca] ring-1 ring-[#1b7f6b]/30 shadow-sm'
+                          : 'border-gray-200 hover:border-gray-300'
                       }`}
                     >
-                      {/* Checkbox showing whether this estimate is selected */}
-                      <input
-                        type="checkbox"
-                        checked={isSelected}
-                        readOnly
-                        className="accent-brand-green w-4 h-4 pointer-events-none"
-                      />
+                      <div className="flex items-center gap-3 min-w-0">
+                        {/* Property thumbnail */}
+                        <div className="w-12 h-12 rounded-lg overflow-hidden bg-gray-100 shrink-0">
+                          <img
+                            src="/house4.webp"
+                            alt="Property"
+                            className="w-full h-full object-cover"
+                          />
+                        </div>
 
-                      {/* Display the date of the saved estimate */}
-                      <div className="w-28 text-xs text-gray-400">
-                        {formatDate(item.createdAt)}
+                        <div className="min-w-0">
+                          <p className="text-sm font-semibold text-black truncate">
+                            {item.bedrooms} BHK · {item.locality}
+                          </p>
+                          <p className="text-xs text-black truncate mt-0.5">
+                            {item.city} • {Number(item.area).toLocaleString()} sq ft
+                          </p>
+                        </div>
                       </div>
 
-                      {/* Display the property type and locality */}
-                      <div className="flex-1 text-sm font-medium text-gray-900">
-                        {item.bedrooms} BHK, {item.locality}
-                      </div>
-
-                      {/* Display the estimated price */}
-                      <div className="text-sm font-bold text-brand-green">
-                        {priceL(item.estimatedPrice)}
-                      </div>
-
-                      {/* Export the selected estimate as a PDF */}
-                      <button
-                        onClick={(e) => {
-                          // Prevent the parent row from selecting or deselecting
-                          e.stopPropagation();
-
-                          // Generate and open/download the estimate PDF
-                          exportEstimatePDF(item, user);
-                        }}
-                        className="text-xs font-medium text-orange-700 hover:underline ml-4"
-                      >
-                        View · PDF
-                      </button>
+                      {/* Selected badge / Add button */}
+                      {isSelected ? (
+                        <span className="shrink-0 inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[#e8f5f2] text-black text-[11px] font-semibold">
+                          ✓ Selected
+                        </span>
+                      ) : (
+                        <span className="shrink-0 inline-flex items-center px-2.5 py-1 rounded-full bg-gray-100 text-black text-[11px] font-medium">
+                          + Select
+                        </span>
+                      )}
                     </div>
                   );
                 })}
+              </div>
+
+              {/* Compare button */}
+              <div className="flex justify-center mt-7">
+                <button
+                  type="button"
+                  onClick={scrollToTable}
+                  disabled={selected.length < 2}
+                  className="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-[#1b8a76] hover:bg-[#157060] text-white text-sm font-medium transition disabled:opacity-50 disabled:cursor-not-allowed"
+                >
+                  <span>⇄</span>
+                  Compare Selected Properties
+                </button>
               </div>
             </div>
           </>
         )}
       </main>
     </div>
-  );
-}
-
-// Reusable component for displaying one row in the comparison table
-function CompareRow({ label, values, bold = false }) {
-  // Calculate how many property columns are required
-  const cols = Math.max(values.length, 1);
-
-  return (
-    <tr>
-      {/* Display the name of the property detail */}
-      <td className="py-3 text-gray-500 text-xs">{label}</td>
-
-      {/* Display the corresponding value for each selected property */}
-      {Array.from({ length: cols }).map((_, i) => (
-        <td
-          key={i}
-          className={`py-3 text-sm ${
-            bold ? 'font-bold text-gray-900' : 'text-gray-800'
-          }`}
-        >
-          {/* Show a dash if a property value is not available */}
-          {values[i] ?? '—'}
-        </td>
-      ))}
-    </tr>
   );
 }

@@ -15,13 +15,45 @@ const PARKING_OPTIONS = ['None', 'Bike', 'Car', 'Car + Bike'];
 // Available amenities that users can select
 const AMENITY_OPTIONS = ['Balcony', 'Garden', 'Lift', 'Security', 'Power backup', 'Club house'];
 
-// Available prediction models
+// Available prediction models (XGBoost added)
 const MODELS = [
+  { id: 'XGBoost', label: 'XGBoost' },
   { id: 'Gradient', label: 'Gradient' },
   { id: 'Random Forest', label: 'Random Forest' },
   { id: 'Decision Tree', label: 'Decision Tree' },
   { id: 'Linear', label: 'Linear' },
 ];
+
+// Indian PIN prefix mapping (3-digit primary, 2-digit fallback)
+const PIN_CITY_MAP = [
+  { prefix: '520', city: 'Vijayawada' },
+  { prefix: '521', city: 'Vijayawada' },
+  { prefix: '522', city: 'Guntur' },
+  { prefix: '500', city: 'Hyderabad' },
+  { prefix: '501', city: 'Hyderabad' },
+  { prefix: '530', city: 'Visakhapatnam' },
+];
+
+const validatePinCode = (pin) => {
+  if (!/^\d{6}$/.test(pin)) return 'PIN code must be exactly 6 digits';
+  if (pin[0] === '0') return 'PIN code cannot start with 0';
+  return '';
+};
+
+const suggestCityFromPin = (pin) => {
+  if (!/^\d{6}$/.test(pin)) return '';
+  const p3 = pin.slice(0, 3);
+  const p2 = pin.slice(0, 2);
+
+  const exact = PIN_CITY_MAP.find((m) => m.prefix === p3);
+  if (exact) return exact.city;
+
+  // Fallback broad prefix
+  if (p2 === '52') return 'Vijayawada';
+  if (p2 === '50') return 'Hyderabad';
+  if (p2 === '53') return 'Visakhapatnam';
+  return '';
+};
 
 export default function Estimate() {
   // Get the logged-in user's details and logout function
@@ -41,11 +73,15 @@ export default function Estimate() {
     floors: '',
     propertyType: '',
     age: '',
+    balconies: '',
+    garden: 'No',
     furnishing: '',
     parking: '',
     amenities: [],
-    model: 'Gradient',
+    model: 'XGBoost',
   });
+
+  const [pinError, setPinError] = useState('');
 
   // Track whether the price calculation is in progress
   const [loading, setLoading] = useState(false);
@@ -66,10 +102,38 @@ export default function Estimate() {
     }));
   };
 
+  // Handle PIN code change with validation & city suggestion
+  const handlePinChange = (e) => {
+    const val = e.target.value.replace(/\D/g, '').slice(0, 6);
+    update('pinCode', val);
+
+    if (val.length === 6) {
+      const err = validatePinCode(val);
+      setPinError(err);
+      if (!err) {
+        const suggested = suggestCityFromPin(val);
+        if (suggested && !form.city.trim()) {
+          update('city', suggested);
+        }
+      }
+    } else {
+      setPinError(val.length > 0 ? 'PIN code must be exactly 6 digits' : '');
+    }
+  };
+
   // Validate the form and request a property price estimate
   const handleEstimate = async () => {
     // Clear the previous error message
     setError('');
+
+    // Validate PIN code if entered (or require it)
+    if (!form.pinCode.trim()) {
+      return setError('Please enter a 6-digit PIN code.');
+    }
+    const pinErr = validatePinCode(form.pinCode.trim());
+    if (pinErr) {
+      return setError(pinErr);
+    }
 
     // Check whether all required property details are entered
     if (
@@ -94,11 +158,15 @@ export default function Estimate() {
         ...form,
         city: form.city.trim(),
         locality: form.locality.trim(),
+        pinCode: form.pinCode.trim(),
         area: Number(form.area),
         bedrooms: Number(form.bedrooms),
         bathrooms: Number(form.bathrooms),
         floors: Number(form.floors || 1),
         age: Number(form.age || 0),
+        balconies: Number(form.balconies || 0),
+        garden: form.garden || 'No',
+        hasGarden: form.garden === 'Yes',
       };
 
       // Send the property details to the backend API
@@ -121,10 +189,13 @@ export default function Estimate() {
     navigate('/login');
   };
 
+  const suggestedCity =
+    form.pinCode.length === 6 && !pinError ? suggestCityFromPin(form.pinCode) : '';
+
   return (
-    <div className="min-h-screen bg-brand-cream">
-      {/* Navigation bar */}
-      <header className="bg-white border-b px-8 py-3 flex items-center justify-between">
+    <div className="min-h-screen bg-[#f8faf9]">
+      {/* Responsive Navigation bar */}
+      <header className="bg-white border-b px-4 md:px-8 py-3 flex flex-wrap items-center justify-between gap-3">
         <div className="flex items-center gap-2">
           {/* Website logo */}
           <span className="w-8 h-8 rounded bg-brand-green text-white grid place-items-center font-bold">
@@ -136,37 +207,43 @@ export default function Estimate() {
         </div>
 
         {/* Navigation links */}
-        <nav className="flex items-center gap-8 text-sm">
+        <nav className="flex items-center gap-4 md:gap-8 text-xs md:text-sm overflow-x-auto">
           {/* Highlight the current Estimate page */}
-          <button className="text-orange-700 font-medium border-b-2 border-orange-700 pb-0.5">
+          <button className="text-orange-700 font-medium border-b-2 border-orange-700 pb-0.5 whitespace-nowrap">
             Estimate
           </button>
 
-          <Link to="/compare" className="text-gray-500 hover:text-gray-800">Compare</Link>
-          <Link to="/history" className="text-gray-500 hover:text-gray-800">History</Link>
-          <Link to="/profile" className="text-gray-500 hover:text-gray-800">Profile</Link>
+          <Link to="/compare" className="text-gray-500 hover:text-gray-800 whitespace-nowrap">
+            Compare
+          </Link>
+          <Link to="/history" className="text-gray-500 hover:text-gray-800 whitespace-nowrap">
+            History
+          </Link>
+          <Link to="/profile" className="text-gray-500 hover:text-gray-800 whitespace-nowrap">
+            Profile
+          </Link>
         </nav>
 
         {/* Display the logged-in user's name and logout option */}
-        <div className="flex items-center gap-4 text-sm">
-          <span className="text-gray-700">
+        <div className="flex items-center gap-3 md:gap-4 text-xs md:text-sm">
+          <span className="text-gray-700 truncate max-w-[120px] md:max-w-none">
             User · {user?.name?.toLowerCase() || 'user'}
           </span>
 
-          <button onClick={handleLogout} className="text-gray-500 hover:text-red-600">
+          <button onClick={handleLogout} className="text-gray-500 hover:text-red-600 whitespace-nowrap">
             Log out
           </button>
         </div>
       </header>
 
       {/* Main content area */}
-      <main className="max-w-6xl mx-auto px-6 py-10">
+      <main className="max-w-6xl mx-auto px-4 md:px-6 py-6 md:py-10">
         {/* Page heading and description */}
-        <h1 className="text-3xl font-serif font-bold text-gray-900">
+        <h1 className="text-2xl md:text-3xl font-serif font-bold text-gray-900">
           Tell us about the property
         </h1>
 
-        <p className="text-sm text-gray-500 mt-1 mb-8">
+        <p className="text-sm text-gray-500 mt-1 mb-6 md:mb-8">
           Enter your property details below.
         </p>
 
@@ -184,7 +261,7 @@ export default function Estimate() {
           <div className="lg:col-span-2 space-y-6">
 
             {/* Section 1: Property location details */}
-            <section className="bg-white rounded-xl border p-6">
+            <section className="bg-white rounded-xl border p-4 md:p-6">
               <h2 className="font-serif font-semibold text-lg text-gray-900 mb-4">
                 1. Where is it?
               </h2>
@@ -229,22 +306,35 @@ export default function Estimate() {
 
                   <input
                     type="text"
+                    inputMode="numeric"
+                    maxLength={6}
                     value={form.pinCode}
-                    placeholder="Enter PIN code"
-                    onChange={(e) => update('pinCode', e.target.value)}
-                    className="w-full border rounded-lg px-3 py-2.5"
+                    placeholder="e.g. 520010"
+                    onChange={handlePinChange}
+                    className={`w-full border rounded-lg px-3 py-2.5 ${
+                      pinError ? 'border-red-400' : ''
+                    }`}
                   />
+                  {pinError && (
+                    <p className="text-xs text-red-500 mt-1">{pinError}</p>
+                  )}
                 </div>
               </div>
 
               {/* Additional information about entering the location */}
               <p className="text-xs text-gray-400 mt-3">
-                You can pick a locality or just type the PIN code.
+                Enter a valid 6-digit Indian PIN code; we can suggest the city automatically.
               </p>
+
+              {suggestedCity && (
+                <p className="text-xs text-brand-green mt-1">
+                  Suggested city from PIN: <strong>{suggestedCity}</strong>
+                </p>
+              )}
             </section>
 
             {/* Section 2: Property size and layout details */}
-            <section className="bg-white rounded-xl border p-6">
+            <section className="bg-white rounded-xl border p-4 md:p-6">
               <h2 className="font-serif font-semibold text-lg text-gray-900 mb-4">
                 2. Size and layout
               </h2>
@@ -343,7 +433,7 @@ export default function Estimate() {
             </section>
 
             {/* Section 3: Property features and amenities */}
-            <section className="bg-white rounded-xl border p-6">
+            <section className="bg-white rounded-xl border p-4 md:p-6">
               <h2 className="font-serif font-semibold text-lg text-gray-900 mb-4">
                 3. Features
               </h2>
@@ -411,7 +501,7 @@ export default function Estimate() {
           <aside className="space-y-4 lg:sticky lg:top-6">
 
             {/* Display a summary of the entered property details */}
-            <div className="bg-white rounded-xl border p-6">
+            <div className="bg-white rounded-xl border p-4 md:p-6">
               <h2 className="font-serif text-lg font-semibold text-gray-900">
                 Your home so far
               </h2>
@@ -437,6 +527,11 @@ export default function Estimate() {
                   }
                 />
 
+                <SummaryRow
+                  label="Balconies"
+                  value={form.balconies ? String(form.balconies) : '0'}
+                />
+                <SummaryRow label="Garden" value={form.garden || 'No'} />
                 <SummaryRow label="Furnishing" value={form.furnishing || '—'} />
                 <SummaryRow label="Parking" value={form.parking || '—'} />
               </dl>
@@ -459,7 +554,7 @@ export default function Estimate() {
 
                 {/* Display the current model information */}
                 <p className="text-xs text-gray-400 mt-3">
-                  Most accurate right now: Gradient Boosting
+                  Most accurate right now: XGBoost / Gradient Boosting
                 </p>
               </div>
             </div>
@@ -479,11 +574,10 @@ export default function Estimate() {
   );
 }
 
-// Reusable component for increasing or decreasing bedroom and bathroom counts
+// Reusable component for increasing or decreasing counts
 function Counter({ value, onChange }) {
   return (
     <div className="flex items-center justify-between border rounded-lg px-2 py-1.5">
-
       {/* Decrease the count, without allowing it to go below zero */}
       <button
         type="button"

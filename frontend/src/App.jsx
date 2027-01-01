@@ -28,8 +28,8 @@ function Protected({ children }) {
   if (loading) return <div className="p-6">Loading...</div>;
 
   // If the user is not logged in, redirect them to the login page
-  if (!user) return <Navigate to="/login" />;
-
+  if (!user) return <Navigate to="/login" replace/>;
+  if (user.role === 'admin') return <Navigate to="/admin" replace />;
   // If the user is logged in, display the requested page
   return children;
 }

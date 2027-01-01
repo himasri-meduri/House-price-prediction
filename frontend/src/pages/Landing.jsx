@@ -108,27 +108,7 @@ export default function Landing() {
             Get an estimate in minutes, negotiate with confidence.
           </p>
         </div>
-      </section>
-
-      {/* TRUST / PRESS BAR: Display publication names and review information */}
-      <section className="bg-white border-b border-gray-100 py-8">
-        <div className="max-w-6xl mx-auto px-6 grid grid-cols-2 md:grid-cols-5 gap-6 text-center">
-
-          {/* Display each publication name and its quote or rating */}
-          {[
-            { logo: 'The New York Times', quote: '“Moving as simple as the click of a button”' },
-            { logo: 'Forbes', quote: '“Changing the way buyers and sellers move”' },
-            { logo: 'REVIEWS.io', quote: '★★★★★ 4.4/5' },
-            { logo: 'FORTUNE', quote: '“Fair offer price within minutes”' },
-            { logo: 'WSJ', quote: '“Take the hassle out of selling”' },
-          ].map((t) => (
-            <div key={t.logo}>
-              <p className="font-serif font-bold text-lg text-gray-900">{t.logo}</p>
-              <p className="text-[11px] text-gray-500 mt-1">{t.quote}</p>
-            </div>
-          ))}
-        </div>
-      </section>
+      </section>    
 
       {/* VALUE PROPOSITION: Explain the main benefit of the website */}
       <section id="how" className="py-16 text-center max-w-3xl mx-auto px-6">

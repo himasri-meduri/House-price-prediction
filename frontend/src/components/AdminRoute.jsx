@@ -1,19 +1,21 @@
+
 import { Navigate } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
 
-// Component to protect admin-only pages
+// Component to protect admin-only pages.
 export default function AdminRoute({ children }) {
-  // Get the logged-in user and loading status from the authentication context
+  // Get the logged-in user and loading status from the authentication context.
   const { user, loading } = useAuth();
 
-  // Wait until the authentication check is completed
-  if (loading) return null;
+  // Display a loading message while checking the user's login status.
+  if (loading) return <div className="p-6">Loading...</div>;
 
-  // Redirect to the login page if the user is not logged in or is not an admin
-  if (!user || user.role !== 'admin') {
-    return <Navigate to="/login" replace />;
-  }
+  // Redirect to the login page if the user is not logged in.
+  if (!user) return <Navigate to="/login" replace />;
 
-  // Allow access to the page if the user is an admin
+  // Redirect normal users to the estimate page if they try to access admin pages.
+  if (user.role !== 'admin') return <Navigate to="/estimate" replace />;
+
+  // Allow access to the page if the logged-in user is an admin.
   return children;
 }

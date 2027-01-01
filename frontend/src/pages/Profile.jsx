@@ -1,18 +1,15 @@
-
+// React hooks manage profile data, component state, side effects, and the hidden file input.
 import { useEffect, useRef, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import api from '../api';
 import { useAuth } from '../context/AuthContext';
 
-// Remove the /api part from the API URL to get the backend server address.
+// Base server address used to display uploaded profile photos returned as relative paths.
 const API_ORIGIN = import.meta.env.VITE_API_URL
   ? import.meta.env.VITE_API_URL.replace(/\/api\/?$/, '')
   : 'http://localhost:5000';
 
-// List of cities available in the profile preferences.
-const CITIES = ['Vijayawada', 'Hyderabad', 'Visakhapatnam', 'Guntur', 'Warangal'];
-
-// List of property types users can select as their interest.
+// Options shown in the Property Interest dropdown.
 const INTERESTS = [
   'Apartment / Independent House',
   'Villa',
@@ -20,101 +17,82 @@ const INTERESTS = [
   'Commercial',
 ];
 
+// Only these image formats are accepted for profile photos.
+const ALLOWED_TYPES = ['image/jpeg', 'image/png', 'image/webp'];
+const MAX_SIZE = 5 * 1024 * 1024; // 5 MB
+
+// Main Profile page: loads account details, lets the user edit them, and manages the profile photo.
 export default function Profile() {
-  // Get the logged-in user's details, update function, and logout function.
   const { user, setUser, logout } = useAuth();
-
-  // Used to navigate between application pages.
   const navigate = useNavigate();
-
-  // Reference used to open the hidden profile photo input.
   const fileInputRef = useRef(null);
 
-  // Store the user's profile picture and photo upload status.
+  // State for the profile photo and its upload/removal progress.
   const [avatar, setAvatar] = useState(user?.avatar || '');
   const [uploading, setUploading] = useState(false);
+  const [removing, setRemoving] = useState(false);
 
-  // Store the user's estimate statistics.
+  // Counts shown in the profile summary card.
   const [stats, setStats] = useState({
     totalEstimates: 0,
     savedEstimates: 0,
     favorites: 0,
   });
 
-  // Control whether the complete profile bio is displayed.
+  // UI state for saving, status messages, errors, and expanding the bio text.
   const [expandedBio, setExpandedBio] = useState(false);
-
-  // Track the profile saving process and its success message.
   const [saving, setSaving] = useState(false);
   const [savedMsg, setSavedMsg] = useState('');
-
-  // Store error messages when an operation fails.
   const [error, setError] = useState('');
 
-  // Split the user's full name into first name and last name.
-  const nameParts = (user?.name || '').trim().split(' ');
-
-  // Store all profile information in one state object.
+  // Form values start empty and are filled with the signed-in user's saved details below.
   const [form, setForm] = useState({
-    username: (user?.email || '').split('@')[0] || 'user',
+    username: '',
     email: user?.email || '',
-    firstName: nameParts[0] || '',
-    lastName: nameParts.slice(1).join(' ') || '',
-    addressLine: user?.addressLine || user?.address || '',
-    city: user?.city || user?.preferredCity || 'Vijayawada',
-    state: user?.state || 'Andhra Pradesh, India',
-    pinCode: user?.pinCode || '',
-    preferredCity: user?.preferredCity || 'Vijayawada',
-    propertyInterest:
-      user?.propertyInterest || 'Apartment / Independent House',
-    mobile: user?.phone || '',
-    bio:
-      user?.bio ||
-      'Looking to estimate and track property valuations in Vijayawada, with a focus on Benz Circle and Patamata apartments.',
+    firstName: '',
+    lastName: '',
+    addressLine: '',
+    city: '',
+    state: '',
+    pinCode: '',
+    preferredCity: '',
+    propertyInterest: '',
+    mobile: '',
+    bio: '',
   });
 
-  // Update the profile form whenever the logged-in user details change.
+  // Copy the authenticated user's information into the editable form when it becomes available or changes.
   useEffect(() => {
     if (!user) return;
-
-    // Update the profile picture.
     setAvatar(user.avatar || '');
 
-    // Split the updated user name into separate parts.
     const parts = (user.name || '').trim().split(' ');
+    const first = parts[0] || '';
+    const last = parts.slice(1).join(' ') || '';
 
-    // Fill the profile form with the latest user information.
-    setForm((f) => ({
-      ...f,
-      username: (user.email || '').split('@')[0] || 'user',
+    setForm({
+      username: user.username || '',
       email: user.email || '',
-      firstName: parts[0] || '',
-      lastName: parts.slice(1).join(' ') || '',
+      firstName: first,
+      lastName: last,
       addressLine: user.addressLine || user.address || '',
-      city: user.city || user.preferredCity || 'Vijayawada',
-      state: user.state || 'Andhra Pradesh, India',
+      city: user.city || '',
+      state: user.state || '',
       pinCode: user.pinCode || '',
-      preferredCity: user.preferredCity || 'Vijayawada',
-      propertyInterest:
-        user.propertyInterest || 'Apartment / Independent House',
+      preferredCity: user.preferredCity || '',
+      propertyInterest: user.propertyInterest || '',
       mobile: user.phone || '',
-      bio:
-        user.bio ||
-        'Looking to estimate and track property valuations in Vijayawada, with a focus on Benz Circle and Patamata apartments.',
-    }));
+      bio: user.bio || '',
+    });
   }, [user]);
 
-  // Fetch the user's estimate history to calculate profile statistics.
+  // Load the user's estimate history and calculate the summary counts for this profile.
   useEffect(() => {
     api
       .get('/estimate/history')
       .then((r) => {
         const list = r.data || [];
-
-        // Count the estimates marked as saved.
         const savedCount = list.filter((e) => e.saved).length;
-
-        // Update the total, saved, and favorite estimate counts.
         setStats({
           totalEstimates: list.length,
           savedEstimates: savedCount,
@@ -124,14 +102,14 @@ export default function Profile() {
       .catch(() => {});
   }, []);
 
-  // Update a particular field in the profile form.
+  // Update one form field while keeping the other form values unchanged.
   const update = (key, value) => setForm((f) => ({ ...f, [key]: value }));
 
-  // Combine the first name and last name into the full name.
+  // Build the display name from the first and last name fields, with a fallback to the account name.
   const fullName =
     `${form.firstName} ${form.lastName}`.trim() || user?.name || 'User';
 
-  // Generate initials from the user's name for the profile picture.
+  // Create up to two initials to display when the user has not uploaded a photo.
   const initials = fullName
     .split(' ')
     .filter(Boolean)
@@ -140,103 +118,121 @@ export default function Profile() {
     .slice(0, 2)
     .toUpperCase();
 
-  // Open the file selection window when the user clicks the photo button.
+  // Open the hidden file picker when the user clicks the photo or upload button.
   const handlePhotoClick = () => {
     fileInputRef.current?.click();
   };
 
-  // Upload the selected profile picture to the backend.
+  // Validate the selected image, upload it to the backend, and update the displayed avatar.
   const handlePhotoChange = async (e) => {
-    // Get the first selected image file.
     const file = e.target.files?.[0];
     if (!file) return;
 
     setError('');
+
+    // Reject file formats that are not supported.
+    if (!ALLOWED_TYPES.includes(file.type)) {
+      e.target.value = '';
+      return setError('Only JPG, PNG, or WebP images are allowed.');
+    }
+
+    // Reject images larger than the 5 MB upload limit.
+    if (file.size > MAX_SIZE) {
+      e.target.value = '';
+      return setError('Photo size must be 5 MB or less.');
+    }
+
     setUploading(true);
 
     try {
-      // Create FormData to send the image file to the server.
+      // FormData is used because the request contains an image file.
       const fd = new FormData();
       fd.append('avatar', file);
 
-      // Send the selected image to the avatar upload API.
-      const { data } = await api.post('/auth/avatar', fd, {
-        headers: { 'Content-Type': 'multipart/form-data' },
-      });
+      // Send the image to the avatar endpoint and use the returned image path.
+      const { data } = await api.post('/auth/avatar', fd);
 
-      // Update the profile picture with the uploaded image.
       setAvatar(data.avatar);
-
-      // Update the user's profile picture in the authentication context.
       if (setUser) setUser((prev) => ({ ...prev, avatar: data.avatar }));
     } catch (err) {
-      // Display an error if the image upload fails.
       setError(err.response?.data?.message || 'Could not upload photo');
     } finally {
-      // Stop the uploading status and clear the file input.
       setUploading(false);
       e.target.value = '';
     }
   };
 
-  // Save the updated profile information.
+  // Delete the current profile photo from the backend and clear it from the UI.
+  const handleRemovePhoto = async () => {
+    if (!avatar) return;
+    setError('');
+    setRemoving(true);
+
+    try {
+      await api.delete('/auth/avatar');
+      setAvatar('');
+      if (setUser) setUser((prev) => ({ ...prev, avatar: '' }));
+    } catch (err) {
+      setError(err.response?.data?.message || 'Could not remove photo');
+    } finally {
+      setRemoving(false);
+    }
+  };
+
+  // Save the edited profile information through the authenticated profile API.
   const handleSave = async (e) => {
     e.preventDefault();
-
-    // Clear previous messages before saving.
     setError('');
     setSavedMsg('');
     setSaving(true);
 
     try {
-      // Send the updated profile information to the backend.
+      // Send the updated profile fields to the backend.
       const { data } = await api.put('/auth/profile', {
         name: fullName,
-        phone: form.mobile,
-        preferredCity: form.preferredCity,
-        address: form.addressLine,
-        addressLine: form.addressLine,
-        city: form.city,
-        state: form.state,
-        pinCode: form.pinCode,
+        username: form.username.trim(),
+        phone: form.mobile.trim(),
+        preferredCity: form.preferredCity.trim(),
+        address: form.addressLine.trim(),
+        addressLine: form.addressLine.trim(),
+        city: form.city.trim(),
+        state: form.state.trim(),
+        pinCode: form.pinCode.trim(),
         propertyInterest: form.propertyInterest,
-        bio: form.bio,
+        bio: form.bio.trim(),
       });
 
-      // Update the authentication context with the latest profile details.
       if (setUser) setUser((prev) => ({ ...prev, ...data }));
-
-      // Display a success message after saving the profile.
       setSavedMsg('Changes saved');
-
-      // Automatically hide the success message after 2.5 seconds.
       setTimeout(() => setSavedMsg(''), 2500);
     } catch (err) {
-      // Display an error if the profile update fails.
       setError(err.response?.data?.message || 'Could not update profile');
     } finally {
-      // Stop the saving status.
       setSaving(false);
     }
   };
 
-  // Log out the user and redirect to the login page.
+  // Log out the current user and return to the login page.
   const handleLogout = () => {
     logout();
     navigate('/login');
   };
 
-  // Prepare the profile picture URL for display.
+  // Convert a relative avatar path into a full URL; absolute URLs are used as they are.
   const avatarSrc = avatar
     ? avatar.startsWith('http')
       ? avatar
       : `${API_ORIGIN}${avatar}`
     : '';
 
+  // Combine the available city and state values for the profile summary.
+  const locationText = [form.city || form.preferredCity, form.state]
+    .filter(Boolean)
+    .join(', ');
+
   return (
     <div className="min-h-screen bg-brand-cream">
-
-      {/* NAVBAR: Website logo and navigation links */}
+      {/* Standard Navbar */}
       <header className="bg-white border-b px-8 py-3 flex items-center justify-between">
         <div className="flex items-center gap-2">
           <span className="w-8 h-8 rounded bg-brand-green text-white grid place-items-center font-bold">
@@ -247,7 +243,6 @@ export default function Profile() {
           </span>
         </div>
 
-        {/* Navigation links to the main application pages */}
         <nav className="flex items-center gap-8 text-sm">
           <Link to="/estimate" className="text-gray-500 hover:text-gray-800">
             Estimate
@@ -258,14 +253,11 @@ export default function Profile() {
           <Link to="/history" className="text-gray-500 hover:text-gray-800">
             History
           </Link>
-
-          {/* Highlight the currently active Profile page */}
           <button className="text-orange-700 font-medium border-b-2 border-orange-700 pb-0.5">
             Profile
           </button>
         </nav>
 
-        {/* Display the logged-in user's name and logout option */}
         <div className="flex items-center gap-4 text-sm">
           <span className="text-gray-700">
             User · {user?.name?.toLowerCase() || 'user'}
@@ -279,28 +271,23 @@ export default function Profile() {
         </div>
       </header>
 
-      {/* HERO BANNER: Display a welcome message with a house background */}
+      {/* Banner welcomes the user and provides a shortcut to the editable profile form. */}
       <div className="relative h-56 overflow-hidden">
         <img
           src="/house4.webp"
           alt="Modern house"
           className="w-full h-full object-cover object-right"
         />
-
-        {/* Add a green gradient overlay over the background image */}
         <div className="absolute inset-0 bg-gradient-to-r from-[#1b5e52]/95 via-[#1b5e52]/80 to-transparent" />
 
         <div className="relative max-w-6xl mx-auto px-6 h-full flex flex-col justify-center text-white">
-          {/* Welcome the user using their first name */}
           <h1 className="text-3xl font-bold">
-            Hello {form.firstName || 'there'}
+            Hello {form.firstName || user?.name?.split(' ')[0] || 'there'}
           </h1>
           <p className="text-sm text-white/85 mt-2 max-w-md">
             This is your profile page. Manage your personal details, saved
             properties, and estimated values.
           </p>
-
-          {/* Profile action buttons */}
           <div className="flex gap-3 mt-4">
             <button
               type="button"
@@ -313,22 +300,12 @@ export default function Profile() {
             >
               Edit profile
             </button>
-
-            {/* Settings button */}
-            <button
-              type="button"
-              className="px-4 py-2 rounded-md bg-white/15 hover:bg-white/25 text-white text-xs font-medium transition"
-            >
-              Settings
-            </button>
           </div>
         </div>
       </div>
 
-      {/* MAIN CONTENT: Profile form and user summary */}
+      {/* Main area contains the account form on the left and profile summary on the right. */}
       <main className="max-w-6xl mx-auto px-6 -mt-10 pb-12 relative z-10">
-
-        {/* Display an error message if any profile operation fails */}
         {error && (
           <div className="mb-4 p-3 rounded-lg bg-red-50 border border-red-200 text-red-600 text-sm">
             {error}
@@ -336,8 +313,7 @@ export default function Profile() {
         )}
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
-
-          {/* LEFT SECTION: Form for editing personal information */}
+          {/* Account form: personal information, contact details, preferences, and save action. */}
           <form
             id="profile-form"
             onSubmit={handleSave}
@@ -347,15 +323,8 @@ export default function Profile() {
               <h2 className="font-serif text-lg font-bold text-gray-900">
                 My account
               </h2>
-              <button
-                type="button"
-                className="px-3 py-1 rounded border text-xs text-gray-600 hover:bg-gray-50"
-              >
-                Settings
-              </button>
             </div>
 
-            {/* USER INFORMATION: Username, email, and name fields */}
             <p className="text-[11px] font-semibold tracking-wider text-gray-400 uppercase mb-3">
               User information
             </p>
@@ -363,25 +332,24 @@ export default function Profile() {
               <Field
                 label="Username"
                 value={form.username}
+                placeholder="Enter username"
                 onChange={(v) => update('username', v)}
               />
-
-              {/* Email field is displayed but cannot be edited */}
               <Field label="Email address" value={form.email} disabled />
-
               <Field
                 label="First name"
                 value={form.firstName}
+                placeholder="Enter first name"
                 onChange={(v) => update('firstName', v)}
               />
               <Field
                 label="Last name"
                 value={form.lastName}
+                placeholder="Enter last name"
                 onChange={(v) => update('lastName', v)}
               />
             </div>
 
-            {/* CONTACT AND LOCATION: Address and location details */}
             <p className="text-[11px] font-semibold tracking-wider text-gray-400 uppercase mb-3">
               Contact & location
             </p>
@@ -390,49 +358,41 @@ export default function Profile() {
                 <Field
                   label="Address"
                   value={form.addressLine}
+                  placeholder="Enter address"
                   onChange={(v) => update('addressLine', v)}
                 />
               </div>
               <Field
                 label="City"
                 value={form.city}
+                placeholder="Enter city"
                 onChange={(v) => update('city', v)}
               />
               <Field
                 label="State/Country"
                 value={form.state}
+                placeholder="Enter state/country"
                 onChange={(v) => update('state', v)}
               />
               <Field
                 label="PIN Code"
                 value={form.pinCode}
+                placeholder="Enter PIN"
                 onChange={(v) => update('pinCode', v)}
               />
             </div>
 
-            {/* PREFERENCES: Allow users to select their property interests */}
             <p className="text-[11px] font-semibold tracking-wider text-gray-400 uppercase mb-3">
               Preferences
             </p>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
+              <Field
+                label="Preferred City"
+                value={form.preferredCity}
+                placeholder="Enter preferred city"
+                onChange={(v) => update('preferredCity', v)}
+              />
 
-              {/* Select the user's preferred city */}
-              <div>
-                <label className="block text-xs font-medium text-gray-600 mb-1">
-                  Preferred City
-                </label>
-                <select
-                  value={form.preferredCity}
-                  onChange={(e) => update('preferredCity', e.target.value)}
-                  className="w-full border rounded-md px-3 py-2 text-sm bg-white"
-                >
-                  {CITIES.map((c) => (
-                    <option key={c}>{c}</option>
-                  ))}
-                </select>
-              </div>
-
-              {/* Select the type of property the user is interested in */}
               <div>
                 <label className="block text-xs font-medium text-gray-600 mb-1">
                   Property Interest
@@ -442,13 +402,15 @@ export default function Profile() {
                   onChange={(e) => update('propertyInterest', e.target.value)}
                   className="w-full border rounded-md px-3 py-2 text-sm bg-white"
                 >
+                  <option value="">Select interest</option>
                   {INTERESTS.map((i) => (
-                    <option key={i}>{i}</option>
+                    <option key={i} value={i}>
+                      {i}
+                    </option>
                   ))}
                 </select>
               </div>
 
-              {/* Mobile number input field */}
               <Field
                 label="Mobile"
                 value={form.mobile}
@@ -457,7 +419,6 @@ export default function Profile() {
               />
             </div>
 
-            {/* Save the updated profile information */}
             <div className="flex items-center gap-3 pt-2 border-t">
               <button
                 type="submit"
@@ -466,8 +427,6 @@ export default function Profile() {
               >
                 {saving ? 'Saving...' : 'Save changes'}
               </button>
-
-              {/* Display a success message after saving */}
               {savedMsg && (
                 <span className="text-xs text-brand-green font-medium">
                   {savedMsg}
@@ -476,20 +435,18 @@ export default function Profile() {
             </div>
           </form>
 
-          {/* RIGHT SECTION: Profile summary and photo upload */}
+          {/* Profile summary: photo upload/removal, estimate counts, name, location, and bio. */}
           <aside className="lg:col-span-4 bg-white rounded-xl shadow-sm border p-6 relative mt-6 lg:mt-10">
-
-            {/* Hidden file input used to select a profile picture */}
             <input
               ref={fileInputRef}
               type="file"
-              accept="image/*"
+              accept="image/jpeg,image/png,image/webp"
               onChange={handlePhotoChange}
               className="hidden"
             />
 
-            {/* PROFILE PHOTO: Display the uploaded photo or user initials */}
-            <div className="absolute -top-10 left-1/2 -translate-x-1/2 flex flex-col items-center">
+            {/* Clickable avatar; shows the uploaded photo or the user's initials. */}
+            <div className="absolute -top-10 left-1/2 -translate-x-1/2">
               <button
                 type="button"
                 onClick={handlePhotoClick}
@@ -498,49 +455,62 @@ export default function Profile() {
                 title="Change photo"
               >
                 {avatarSrc ? (
-                  // Show the uploaded profile picture.
                   <img
                     src={avatarSrc}
                     alt="Profile"
                     className="w-full h-full object-cover"
                   />
                 ) : (
-                  // Show the user's initials if no photo is uploaded.
                   <span className="text-2xl font-bold text-gray-700">
                     {initials}
                   </span>
                 )}
 
-                {/* Display initials or a loading symbol on the photo */}
                 <span className="absolute bottom-0 right-0 w-6 h-6 rounded-full bg-orange-100 text-orange-800 text-[9px] font-bold grid place-items-center border border-white">
                   {uploading ? '…' : initials}
                 </span>
               </button>
             </div>
 
-            {/* Button to change the profile picture */}
-            <div className="flex justify-center mt-11 mb-2">
-              <button
-                type="button"
-                onClick={handlePhotoClick}
-                disabled={uploading}
-                className="text-xs text-brand-green hover:underline font-medium"
-              >
-                {uploading ? 'Uploading...' : 'Change photo'}
-              </button>
+            {/* Buttons and guidance for uploading or removing the profile photo. */}
+            <div className="mt-11 text-center">
+              <p className="text-sm font-semibold text-gray-900">
+                Profile Photo
+              </p>
+
+              <span className="inline-block mt-1 px-3 py-0.5 rounded-full bg-green-50 text-green-700 text-[11px] font-medium">
+                Upload or change photo
+              </span>
+
+              <p className="text-[11px] text-gray-500 mt-2">
+                JPG, PNG or WebP · Maximum 5 MB
+              </p>
+
+              <div className="flex items-center justify-center gap-2 mt-4">
+                <button
+                  type="button"
+                  onClick={handlePhotoClick}
+                  disabled={uploading}
+                  className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-brand-green hover:bg-brand-lightgreen text-white text-xs font-medium transition disabled:opacity-60"
+                >
+                  <span>⬆</span>
+                  {uploading ? 'Uploading...' : 'Upload Photo'}
+                </button>
+
+                <button
+                  type="button"
+                  onClick={handleRemovePhoto}
+                  disabled={!avatar || removing}
+                  className="px-4 py-2 rounded-full border border-gray-300 text-gray-700 hover:bg-gray-50 text-xs font-medium transition disabled:opacity-50"
+                >
+                  {removing ? 'Removing...' : 'Remove'}
+                </button>
+              </div>
             </div>
 
-            {/* Additional profile action buttons */}
-            <div className="flex justify-between text-xs mb-5 mt-2">
-              <button className="px-3 py-1 rounded border text-gray-700 hover:bg-gray-50">
-                Connect
-              </button>
-              <button className="px-3 py-1 rounded border text-gray-700 hover:bg-gray-50">
-                Message
-              </button>
-            </div>
+            <hr className="my-5 border-gray-100" />
 
-            {/* Display the user's estimate statistics */}
+            {/* Display counts calculated from the user's saved estimate history. */}
             <div className="grid grid-cols-3 text-center border-b pb-4 mb-4">
               <div>
                 <p className="text-lg font-bold text-gray-900">
@@ -562,30 +532,41 @@ export default function Profile() {
               </div>
             </div>
 
-            {/* Display the user's name and location */}
             <h3 className="font-serif text-center font-bold text-gray-900 text-base">
               {fullName}
             </h3>
-            <p className="text-center text-xs text-gray-500 mt-0.5">
-              {form.city}, {form.state}
-            </p>
+
+            {locationText && (
+              <p className="text-center text-xs text-gray-500 mt-0.5">
+                {locationText}
+              </p>
+            )}
+
             <p className="text-center text-[11px] text-gray-600 font-medium mt-2">
               Registered Homeowner / Buyer · NivasValue Member
             </p>
 
-            {/* Display the user's bio with a show more/show less option */}
-            <div className="border-t mt-4 pt-4 text-center text-xs text-gray-500 leading-relaxed">
-              {expandedBio
-                ? form.bio
-                : form.bio.slice(0, 110) + (form.bio.length > 110 ? '...' : '')}
-              <button
-                type="button"
-                onClick={() => setExpandedBio((v) => !v)}
-                className="block mx-auto mt-1 text-brand-green text-xs font-medium hover:underline"
-              >
-                {expandedBio ? 'Show less' : 'Show more'}
-              </button>
-            </div>
+            {form.bio ? (
+              <div className="border-t mt-4 pt-4 text-center text-xs text-gray-500 leading-relaxed">
+                {expandedBio
+                  ? form.bio
+                  : form.bio.slice(0, 110) +
+                    (form.bio.length > 110 ? '...' : '')}
+                {form.bio.length > 110 && (
+                  <button
+                    type="button"
+                    onClick={() => setExpandedBio((v) => !v)}
+                    className="block mx-auto mt-1 text-brand-green text-xs font-medium hover:underline"
+                  >
+                    {expandedBio ? 'Show less' : 'Show more'}
+                  </button>
+                )}
+              </div>
+            ) : (
+              <p className="border-t mt-4 pt-4 text-center text-xs text-gray-400">
+                No bio added yet.
+              </p>
+            )}
           </aside>
         </div>
       </main>
@@ -593,16 +574,19 @@ export default function Profile() {
   );
 }
 
-// Reusable input field component used throughout the profile form.
-function Field({ label, value, onChange, disabled = false, placeholder = '' }) {
+// Reusable text input used by the profile form to keep field markup consistent.
+function Field({
+  label,
+  value,
+  onChange,
+  disabled = false,
+  placeholder = '',
+}) {
   return (
     <div>
-      {/* Display the field label */}
       <label className="block text-xs font-medium text-gray-600 mb-1">
         {label}
       </label>
-
-      {/* Display the input and handle its value changes */}
       <input
         type="text"
         value={value}
@@ -610,7 +594,9 @@ function Field({ label, value, onChange, disabled = false, placeholder = '' }) {
         placeholder={placeholder}
         onChange={(e) => onChange && onChange(e.target.value)}
         className={`w-full border rounded-md px-3 py-2 text-sm ${
-          disabled ? 'bg-gray-50 text-gray-500 cursor-not-allowed' : 'bg-white'
+          disabled
+            ? 'bg-gray-50 text-gray-500 cursor-not-allowed'
+            : 'bg-white'
         }`}
       />
     </div>

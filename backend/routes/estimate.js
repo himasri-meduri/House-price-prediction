@@ -5,6 +5,8 @@ import path from 'path';
 import { fileURLToPath } from 'url';
 import auth from '../middleware/auth.js';
 import Estimate from '../models/Estimate.js';
+import User from '../models/User.js';
+import { logActivity } from '../utils/logActivity.js';
 
 // Create an Express router
 const router = express.Router();
@@ -241,7 +243,16 @@ router.post('/', auth, async (req, res) => {
       model,
       estimatedPrice,
     });
-
+    try {
+  const u = await User.findById(req.userId).select('name email');
+  const actor = u?.name || u?.email?.split('@')[0] || 'User';
+  await logActivity({
+    type: 'prediction_created',
+    message: 'House price prediction created',
+    actor,
+    detail: `${sanitized.bedrooms} BHK, ${sanitized.locality} · ₹${(estimatedPrice / 100000).toFixed(1)} L`,
+  });
+} catch {}
     // Convert the saved estimate into a normal JavaScript object
     const response = estimate.toObject();
 

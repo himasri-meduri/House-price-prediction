@@ -5,7 +5,7 @@ const userSchema = new mongoose.Schema(
   {
     // Store the user's full name
     name: { type: String, required: true },
-
+    username: { type: String, default: '' },
     // Store the user's email (must be unique and converted to lowercase)
     email: { type: String, required: true, unique: true, lowercase: true },
 
@@ -16,7 +16,7 @@ const userSchema = new mongoose.Schema(
     phone: { type: String, default: '' },
 
     // Store the user's preferred city
-    preferredCity: { type: String, default: 'Vijayawada' },
+    preferredCity: { type: String, default: ' ' },
 
     // Store the user's complete address
     address: { type: String, default: '' },
@@ -28,7 +28,7 @@ const userSchema = new mongoose.Schema(
     city: { type: String, default: '' },
 
     // Store the user's state
-    state: { type: String, default: 'Andhra Pradesh, India' },
+    state: { type: String, default: '' },
 
     // Store the user's profile picture URL
     avatar: { type: String, default: '' },
@@ -37,7 +37,7 @@ const userSchema = new mongoose.Schema(
     pinCode: { type: String, default: '' },
 
     // Store the type of property the user is interested in
-    propertyInterest: { type: String, default: 'Apartment / Independent House' },
+    propertyInterest: { type: String, default: ' ' },
 
     // Store a short description about the user's property interests
     bio: {

@@ -1,0 +1,1501 @@
+city,locality,pin_code,property_type,area,bedrooms,bathrooms,floors,age,furnishing,parking,amenities_count,price,balconies,has_garden
+Visakhapatnam,Madhurawada,520331,Apartment,1578,3,3,2,8,Semi-furnished,Car,4,8128137,1,1
+Visakhapatnam,Dwaraka Nagar,520475,Apartment,1176,3,3,2,0,Semi-furnished,Bike,6,7655373,1,0
+Hyderabad,Banjara Hills,520647,Plot,1054,1,1,3,2,Fully furnished,Car + Bike,6,8918087,2,0
+Guntur,Pattabhipuram,521022,Villa,1227,3,3,1,0,Semi-furnished,Car + Bike,2,8036694,3,0
+Hyderabad,Banjara Hills,522344,Independent House,435,1,1,2,10,Semi-furnished,Car,6,4769765,2,1
+Guntur,Arundelpet,521368,Apartment,2039,5,5,1,0,Unfurnished,Car,6,9897191,0,1
+Guntur,Pattabhipuram,522279,Villa,1594,4,4,1,2,Unfurnished,Car,2,8193304,1,0
+Visakhapatnam,Gajuwaka,521486,Independent House,1302,4,4,3,2,Unfurnished,Car,2,7199879,1,0
+Vijayawada,MG Road,520864,Villa,1334,4,4,1,20,Semi-furnished,Car + Bike,1,8627004,0,1
+Vijayawada,Patamata,522730,Villa,1593,3,3,1,2,Semi-furnished,Car + Bike,0,11396001,2,0
+Vijayawada,Patamata,522238,Independent House,727,2,2,2,20,Fully furnished,Car + Bike,6,4138941,0,0
+Guntur,Brodipet,521258,Apartment,735,1,1,1,15,Semi-furnished,None,0,2957611,2,1
+Visakhapatnam,Gajuwaka,521292,Independent House,1476,3,3,2,0,Semi-furnished,None,2,7494819,3,0
+Vijayawada,Benz Circle,522433,Villa,1338,3,3,3,8,Unfurnished,Car + Bike,0,11262245,1,0
+Hyderabad,Miyapur,520767,Plot,2175,4,4,2,8,Fully furnished,Car + Bike,0,13176945,3,1
+Hyderabad,Kukatpally,521370,Villa,1340,3,3,2,2,Fully furnished,Car + Bike,1,12208213,1,0
+Visakhapatnam,Madhurawada,521439,Plot,1529,2,2,1,15,Unfurnished,Bike,4,6114725,3,0
+Hyderabad,Gachibowli,522057,Plot,833,1,1,3,4,Unfurnished,Car + Bike,4,6483113,0,0
+Visakhapatnam,Madhurawada,520254,Plot,1609,4,4,1,0,Semi-furnished,Car + Bike,2,8917931,1,1
+Vijayawada,MG Road,520398,Plot,1049,2,2,1,15,Unfurnished,Car + Bike,0,4303640,2,1
+Guntur,Pattabhipuram,522798,Plot,1714,5,5,1,2,Semi-furnished,Car,3,7620283,3,0
+Guntur,Lakshmipuram,520547,Villa,1523,4,4,2,0,Unfurnished,Car + Bike,1,10018211,0,1
+Vijayawada,Governorpet,522545,Plot,601,1,1,3,2,Unfurnished,None,5,3759681,3,0
+Guntur,Lakshmipuram,520570,Apartment,1371,4,4,1,1,Unfurnished,Bike,3,7019038,1,1
+Hyderabad,Madhapur,520246,Plot,867,3,3,1,20,Semi-furnished,Bike,0,4853144,2,0
+Vijayawada,Patamata,522519,Plot,1565,4,4,2,3,Unfurnished,Car + Bike,1,10003819,2,0
+Hyderabad,Kukatpally,522492,Apartment,1412,3,3,1,3,Semi-furnished,Bike,3,10266845,2,0
+Guntur,Brodipet,520657,Villa,1676,5,5,2,1,Semi-furnished,Bike,1,12319220,1,1
+Hyderabad,Madhapur,521120,Apartment,2098,5,5,1,20,Semi-furnished,None,0,13230837,3,0
+Vijayawada,Benz Circle,520154,Plot,1881,6,6,2,5,Unfurnished,Car,1,11197062,1,0
+Hyderabad,Gachibowli,521313,Apartment,1250,4,4,1,20,Unfurnished,Car,2,7852381,3,0
+Hyderabad,Miyapur,521016,Plot,1408,3,3,1,2,Semi-furnished,Car + Bike,0,8641663,2,0
+Guntur,Pattabhipuram,520957,Plot,1494,4,4,2,10,Semi-furnished,Car,0,5552530,1,0
+Vijayawada,MG Road,520115,Villa,1597,4,4,1,20,Unfurnished,Bike,0,8131758,0,0
+Guntur,Arundelpet,520676,Apartment,1572,4,4,2,15,Unfurnished,None,6,6965541,1,0
+Vijayawada,Labbipet,522265,Plot,1606,4,4,3,4,Unfurnished,Car,4,8736666,1,0
+Hyderabad,Gachibowli,520076,Apartment,1898,5,5,3,2,Unfurnished,Car + Bike,6,17273567,0,0
+Guntur,Lakshmipuram,521168,Independent House,1462,3,3,1,15,Fully furnished,None,2,7157208,0,0
+Vijayawada,Patamata,521543,Independent House,2111,5,5,2,15,Semi-furnished,Bike,0,10442616,3,0
+Visakhapatnam,Dwaraka Nagar,522493,Independent House,780,2,2,1,3,Semi-furnished,Car + Bike,1,5248687,2,0
+Visakhapatnam,Gajuwaka,521959,Independent House,1223,3,3,2,20,Unfurnished,Car,6,5337609,0,0
+Visakhapatnam,Madhurawada,520080,Apartment,1387,3,3,2,5,Semi-furnished,Car + Bike,2,7632583,3,0
+Visakhapatnam,Madhurawada,521550,Apartment,1704,4,4,1,1,Fully furnished,None,0,9721425,0,0
+Visakhapatnam,MVP Colony,520090,Villa,1990,5,5,2,4,Semi-furnished,Car + Bike,2,15380645,1,1
+Hyderabad,Banjara Hills,520929,Plot,793,2,2,1,5,Fully furnished,None,6,6251491,2,1
+Vijayawada,Bhavanipuram,521016,Villa,1635,4,4,1,20,Semi-furnished,Bike,2,7925473,0,0
+Vijayawada,MG Road,522153,Plot,1091,3,3,1,0,Unfurnished,None,0,6357830,1,0
+Hyderabad,Banjara Hills,522725,Apartment,1326,4,4,1,4,Fully furnished,None,2,12798144,1,0
+Visakhapatnam,MVP Colony,520488,Apartment,901,2,2,1,3,Semi-furnished,None,0,4425320,1,1
+Visakhapatnam,Gajuwaka,521253,Independent House,1237,3,3,2,15,Unfurnished,Car + Bike,4,6192740,2,0
+Hyderabad,Kukatpally,522846,Villa,1448,4,4,1,5,Semi-furnished,Bike,0,11979820,1,0
+Hyderabad,Gachibowli,520138,Plot,1651,4,4,1,2,Unfurnished,None,2,12625320,0,0
+Vijayawada,Governorpet,522159,Plot,1511,4,4,2,1,Unfurnished,Bike,1,8386652,0,0
+Guntur,Pattabhipuram,521029,Plot,955,3,3,1,1,Unfurnished,Bike,1,4180338,1,1
+Hyderabad,Miyapur,522842,Independent House,747,2,2,1,0,Semi-furnished,Bike,6,6282175,0,0
+Hyderabad,Kukatpally,520365,Villa,1439,4,4,3,20,Fully furnished,Bike,5,9967573,1,0
+Visakhapatnam,Madhurawada,521907,Villa,1592,4,4,3,1,Semi-furnished,Bike,1,10934779,0,0
+Vijayawada,Benz Circle,521604,Villa,1329,3,3,1,0,Unfurnished,Car + Bike,6,10763038,1,0
+Vijayawada,Patamata,522473,Independent House,1382,3,3,1,10,Unfurnished,Car + Bike,1,7833595,2,0
+Visakhapatnam,Madhurawada,521606,Villa,1702,4,4,1,4,Semi-furnished,None,3,11217330,2,0
+Visakhapatnam,Dwaraka Nagar,522022,Independent House,1684,4,4,3,5,Unfurnished,Bike,5,10751410,1,0
+Guntur,Arundelpet,520532,Villa,1665,4,4,1,5,Fully furnished,Car + Bike,0,10378796,0,1
+Visakhapatnam,MVP Colony,520902,Independent House,1260,3,3,3,3,Unfurnished,Car,1,8392319,1,1
+Vijayawada,Benz Circle,521605,Apartment,1669,4,4,3,8,Fully furnished,Bike,0,10689682,3,1
+Guntur,Arundelpet,520873,Independent House,1136,2,2,1,10,Semi-furnished,Car + Bike,5,6134292,2,0
+Vijayawada,Patamata,522450,Villa,1549,4,4,2,15,Unfurnished,Bike,6,9968038,3,1
+Visakhapatnam,MVP Colony,521998,Independent House,400,2,2,1,15,Unfurnished,None,4,2798233,2,1
+Hyderabad,Kukatpally,522205,Villa,707,2,2,2,0,Semi-furnished,Car,2,7475769,3,0
+Vijayawada,Patamata,521659,Apartment,1141,3,3,2,5,Semi-furnished,Bike,2,6781440,1,0
+Visakhapatnam,Madhurawada,522892,Apartment,952,2,2,2,10,Unfurnished,None,2,4531451,2,0
+Visakhapatnam,Gajuwaka,522598,Villa,1523,5,5,1,4,Fully furnished,Bike,5,8912794,3,1
+Visakhapatnam,Madhurawada,521348,Independent House,1095,3,3,1,0,Fully furnished,Car + Bike,2,9376768,2,1
+Vijayawada,MG Road,522827,Apartment,2140,6,6,3,2,Unfurnished,Bike,5,14063055,0,0
+Guntur,Arundelpet,522361,Villa,1141,4,4,2,15,Unfurnished,None,2,5837186,2,0
+Vijayawada,Labbipet,522395,Villa,1791,4,4,3,1,Fully furnished,Bike,0,14239746,0,1
+Visakhapatnam,Dwaraka Nagar,522714,Plot,718,1,1,2,10,Unfurnished,None,3,3385471,2,0
+Vijayawada,Benz Circle,522609,Villa,1334,3,3,2,5,Semi-furnished,Car + Bike,5,10984266,0,1
+Visakhapatnam,Madhurawada,522638,Villa,1339,3,3,1,10,Fully furnished,Bike,0,7032541,1,0
+Hyderabad,Madhapur,522973,Independent House,477,1,1,3,2,Fully furnished,Car + Bike,0,5452565,1,1
+Hyderabad,Banjara Hills,522007,Apartment,1226,3,3,1,15,Fully furnished,Car,5,10484288,1,0
+Vijayawada,Bhavanipuram,521312,Apartment,1129,3,3,1,10,Semi-furnished,Car,5,5804732,3,0
+Visakhapatnam,Madhurawada,521940,Independent House,905,2,2,2,1,Semi-furnished,None,2,5509600,1,0
+Visakhapatnam,Dwaraka Nagar,521077,Villa,696,2,2,2,4,Semi-furnished,Car + Bike,6,5957766,2,0
+Guntur,Pattabhipuram,521782,Apartment,1336,4,4,1,10,Semi-furnished,None,6,5087258,3,0
+Hyderabad,Banjara Hills,522090,Independent House,808,2,2,2,5,Semi-furnished,Car + Bike,2,8466622,2,0
+Vijayawada,Bhavanipuram,520731,Independent House,634,1,1,3,4,Fully furnished,None,3,4284292,1,1
+Vijayawada,Benz Circle,522867,Apartment,576,1,1,1,1,Semi-furnished,Car,0,4263544,2,1
+Guntur,Brodipet,520406,Villa,1857,5,5,1,8,Fully furnished,Car + Bike,3,10323233,2,1
+Vijayawada,MG Road,522249,Plot,832,2,2,2,0,Semi-furnished,Car,0,5220053,1,0
+Visakhapatnam,Madhurawada,522914,Independent House,2093,5,5,1,4,Fully furnished,Bike,3,13413349,2,0
+Vijayawada,Governorpet,521751,Villa,1318,3,3,2,10,Fully furnished,Car + Bike,2,9070023,2,0
+Hyderabad,Gachibowli,520335,Plot,1354,3,3,1,4,Semi-furnished,Bike,4,10365849,2,0
+Vijayawada,Labbipet,520935,Plot,1267,3,3,2,1,Fully furnished,Bike,2,8802294,1,0
+Hyderabad,Kukatpally,521373,Plot,1492,3,3,2,8,Fully furnished,Car + Bike,0,10110714,3,0
+Vijayawada,MG Road,522462,Apartment,1462,4,4,3,1,Fully furnished,Car,0,10612688,1,0
+Guntur,Lakshmipuram,520340,Villa,851,2,2,2,15,Fully furnished,None,6,4924630,2,0
+Hyderabad,Gachibowli,520432,Villa,568,1,1,1,3,Semi-furnished,Bike,2,5792507,0,0
+Vijayawada,Benz Circle,520011,Plot,1448,3,3,2,5,Fully furnished,Car + Bike,5,9765155,3,0
+Hyderabad,Gachibowli,520825,Villa,1419,4,4,2,2,Unfurnished,Bike,0,14926515,1,0
+Hyderabad,Miyapur,522738,Apartment,1088,2,2,1,2,Semi-furnished,None,1,7973679,1,0
+Vijayawada,Labbipet,521291,Plot,2288,5,5,2,15,Unfurnished,Car + Bike,2,9687141,0,1
+Vijayawada,Labbipet,521275,Apartment,1187,3,3,1,1,Fully furnished,Bike,5,8641442,2,1
+Hyderabad,Madhapur,521286,Independent House,1731,4,4,1,10,Semi-furnished,Car + Bike,0,15018979,1,1
+Visakhapatnam,Madhurawada,520700,Apartment,1527,3,3,2,20,Fully furnished,Car,3,6477366,2,0
+Vijayawada,MG Road,520589,Apartment,1194,2,2,3,8,Fully furnished,Bike,2,7976711,2,1
+Vijayawada,MG Road,520989,Plot,1369,3,3,1,15,Semi-furnished,Car,2,6311862,3,1
+Guntur,Pattabhipuram,522753,Plot,1271,3,3,1,5,Unfurnished,Bike,3,5702815,3,0
+Guntur,Brodipet,521454,Plot,1039,2,2,1,20,Fully furnished,Bike,0,3049722,1,0
+Guntur,Brodipet,521563,Villa,833,2,2,2,3,Semi-furnished,Car,2,5598421,1,0
+Vijayawada,Labbipet,521981,Plot,1452,3,3,1,0,Semi-furnished,Car + Bike,3,8376795,1,1
+Vijayawada,Benz Circle,520520,Plot,1749,4,4,1,10,Semi-furnished,None,0,8800406,1,0
+Vijayawada,Governorpet,521764,Apartment,1359,3,3,3,8,Unfurnished,Bike,2,6975471,0,0
+Guntur,Brodipet,520072,Plot,1403,3,3,2,1,Fully furnished,Car + Bike,0,6779067,2,0
+Visakhapatnam,Gajuwaka,521112,Independent House,2029,5,5,1,5,Unfurnished,Car + Bike,3,9892738,0,0
+Guntur,Brodipet,521952,Independent House,1348,3,3,3,3,Unfurnished,Bike,5,8166890,1,1
+Vijayawada,Patamata,520106,Independent House,1022,2,2,1,20,Semi-furnished,Car,0,4612847,2,0
+Guntur,Lakshmipuram,520459,Apartment,2111,5,5,1,3,Semi-furnished,Car,4,11517188,2,1
+Hyderabad,Kukatpally,522957,Villa,1432,4,4,1,1,Semi-furnished,Car + Bike,4,13491461,0,0
+Visakhapatnam,Dwaraka Nagar,520662,Villa,1569,3,3,1,1,Semi-furnished,Bike,1,10802861,2,1
+Guntur,Arundelpet,520159,Villa,2649,6,6,1,8,Unfurnished,Bike,2,13855360,1,0
+Guntur,Pattabhipuram,520608,Apartment,835,1,1,2,10,Semi-furnished,None,1,3376735,0,1
+Guntur,Arundelpet,520637,Villa,1193,3,3,1,2,Fully furnished,Bike,3,8138382,2,0
+Vijayawada,MG Road,520375,Plot,1144,3,3,1,10,Semi-furnished,Car,0,5919657,2,0
+Hyderabad,Banjara Hills,522939,Apartment,1040,3,3,1,3,Semi-furnished,Car,3,8113794,0,0
+Guntur,Arundelpet,520630,Villa,806,2,2,2,10,Unfurnished,Car,1,3993737,3,1
+Hyderabad,Gachibowli,522004,Apartment,1456,5,5,2,0,Unfurnished,Car + Bike,3,12837672,2,0
+Visakhapatnam,MVP Colony,520620,Villa,1214,4,4,1,10,Fully furnished,Car,3,8418221,1,0
+Hyderabad,Miyapur,521230,Apartment,1160,3,3,2,4,Unfurnished,None,1,7584969,2,0
+Guntur,Brodipet,520919,Independent House,1408,4,4,1,8,Fully furnished,Car + Bike,0,8647515,2,0
+Hyderabad,Banjara Hills,521199,Villa,913,2,2,2,5,Unfurnished,Car,3,9179423,1,0
+Visakhapatnam,Gajuwaka,520588,Independent House,1306,3,3,1,0,Semi-furnished,Car + Bike,5,8317236,1,1
+Hyderabad,Miyapur,520575,Plot,1409,3,3,2,1,Semi-furnished,Car + Bike,3,9473201,0,0
+Vijayawada,Benz Circle,520494,Plot,1209,3,3,1,3,Semi-furnished,None,3,7797246,2,0
+Vijayawada,Benz Circle,520711,Villa,1291,4,4,3,5,Fully furnished,None,2,10860185,2,0
+Guntur,Brodipet,522890,Apartment,1796,5,5,1,5,Semi-furnished,Car,1,11188585,1,0
+Guntur,Pattabhipuram,521764,Independent House,1363,3,3,1,15,Unfurnished,Bike,2,5486550,1,1
+Visakhapatnam,Dwaraka Nagar,520141,Independent House,1243,3,3,1,2,Fully furnished,Car + Bike,2,8946850,3,0
+Guntur,Brodipet,520002,Plot,950,3,3,2,2,Semi-furnished,Car + Bike,0,4957628,0,0
+Guntur,Arundelpet,522360,Apartment,905,2,2,2,20,Fully furnished,None,4,3532333,0,0
+Hyderabad,Gachibowli,522774,Plot,1286,3,3,1,8,Semi-furnished,Bike,2,8758718,2,0
+Hyderabad,Gachibowli,521604,Villa,760,3,3,2,20,Unfurnished,Bike,2,5847370,1,1
+Hyderabad,Gachibowli,521250,Independent House,1874,4,4,1,4,Fully furnished,None,1,18567159,0,0
+Vijayawada,Benz Circle,522638,Independent House,1368,3,3,2,8,Fully furnished,Bike,6,10744226,2,0
+Hyderabad,Kukatpally,521242,Independent House,699,3,3,1,8,Semi-furnished,Car,2,5685533,3,0
+Guntur,Lakshmipuram,520956,Apartment,887,2,2,1,8,Unfurnished,None,0,3957290,2,1
+Hyderabad,Madhapur,521196,Villa,696,1,1,1,5,Semi-furnished,Bike,4,6887734,1,0
+Vijayawada,Labbipet,520311,Independent House,530,1,1,3,20,Unfurnished,None,6,3333913,1,0
+Guntur,Brodipet,521541,Plot,1223,3,3,3,8,Fully furnished,Car + Bike,3,6397341,2,1
+Guntur,Pattabhipuram,520800,Apartment,1381,4,4,3,5,Semi-furnished,Car + Bike,4,7234531,0,0
+Hyderabad,Miyapur,522011,Independent House,1594,4,4,2,1,Unfurnished,None,0,12092235,0,0
+Vijayawada,Labbipet,520406,Villa,886,1,1,2,1,Fully furnished,Bike,1,6990911,1,0
+Visakhapatnam,Dwaraka Nagar,522626,Plot,1308,4,4,1,8,Semi-furnished,None,2,6530690,1,0
+Visakhapatnam,Dwaraka Nagar,521313,Independent House,1371,3,3,1,1,Unfurnished,None,3,10290354,2,0
+Hyderabad,Miyapur,520964,Plot,1223,2,2,1,4,Semi-furnished,Car + Bike,2,7463495,0,0
+Guntur,Brodipet,522720,Plot,1176,3,3,2,3,Semi-furnished,None,3,6275718,2,0
+Visakhapatnam,Gajuwaka,521277,Villa,1861,4,4,1,1,Semi-furnished,Car,0,11040845,0,0
+Visakhapatnam,MVP Colony,522149,Villa,1026,2,2,2,0,Fully furnished,Car + Bike,0,8738033,2,1
+Hyderabad,Madhapur,521550,Villa,918,2,2,2,2,Fully furnished,Car,3,10830178,2,0
+Hyderabad,Miyapur,522698,Independent House,1111,2,2,2,5,Semi-furnished,Car,2,7859488,1,1
+Vijayawada,MG Road,520700,Independent House,1427,3,3,2,3,Unfurnished,Car,0,10334292,1,0
+Vijayawada,Governorpet,521769,Plot,1338,3,3,2,1,Semi-furnished,Car + Bike,1,7608325,2,1
+Hyderabad,Miyapur,520789,Apartment,1780,5,5,2,0,Semi-furnished,Bike,5,13010846,2,0
+Visakhapatnam,Dwaraka Nagar,521440,Plot,1466,4,4,1,8,Unfurnished,Car,2,6796661,2,0
+Guntur,Brodipet,522325,Villa,1318,3,3,1,10,Unfurnished,None,2,6991664,1,0
+Hyderabad,Banjara Hills,522568,Villa,1093,3,3,1,4,Unfurnished,Bike,3,11318771,1,0
+Vijayawada,Benz Circle,522217,Apartment,993,2,2,1,3,Semi-furnished,Car + Bike,6,7085126,0,0
+Visakhapatnam,Dwaraka Nagar,520936,Villa,1961,6,6,2,1,Fully furnished,Bike,0,14731424,1,0
+Hyderabad,Banjara Hills,520686,Independent House,1022,3,3,3,3,Unfurnished,Car + Bike,1,10624807,0,1
+Vijayawada,Labbipet,522709,Independent House,1477,4,4,1,15,Fully furnished,Bike,2,9168074,3,1
+Visakhapatnam,Madhurawada,520770,Plot,2021,5,5,1,15,Semi-furnished,Car + Bike,0,7513186,2,0
+Visakhapatnam,Madhurawada,522744,Villa,1344,3,3,2,5,Fully furnished,None,0,9008401,1,0
+Vijayawada,Patamata,521507,Villa,990,2,2,1,4,Fully furnished,None,2,6392059,1,0
+Visakhapatnam,MVP Colony,522548,Independent House,1668,4,4,1,1,Unfurnished,Car + Bike,6,12004861,2,0
+Guntur,Brodipet,521125,Independent House,1449,3,3,1,8,Semi-furnished,Car + Bike,1,7324927,1,1
+Visakhapatnam,MVP Colony,520822,Plot,1597,4,4,1,20,Unfurnished,Bike,2,5532114,2,0
+Vijayawada,Patamata,522548,Plot,1880,5,5,2,2,Unfurnished,Car + Bike,4,10033004,2,1
+Hyderabad,Madhapur,520406,Independent House,1087,3,3,2,2,Unfurnished,Car,1,10857030,2,1
+Visakhapatnam,Madhurawada,521170,Plot,1751,3,3,3,8,Unfurnished,Car,0,7846993,2,0
+Visakhapatnam,Madhurawada,520660,Villa,1674,4,4,3,0,Unfurnished,Bike,2,12325240,1,0
+Visakhapatnam,Gajuwaka,522029,Apartment,1222,3,3,1,0,Semi-furnished,Bike,3,6691341,3,0
+Visakhapatnam,MVP Colony,522404,Villa,1783,4,4,2,4,Unfurnished,None,2,12467123,3,0
+Hyderabad,Kukatpally,522974,Apartment,1191,3,3,2,10,Unfurnished,Car + Bike,2,7603602,2,0
+Hyderabad,Banjara Hills,520205,Villa,1499,3,3,1,5,Fully furnished,Bike,6,16716993,3,1
+Visakhapatnam,Madhurawada,520944,Independent House,1278,2,2,3,1,Fully furnished,Car + Bike,5,9576380,2,0
+Hyderabad,Banjara Hills,521754,Plot,1721,4,4,1,4,Semi-furnished,None,1,12247057,2,1
+Vijayawada,Governorpet,520593,Apartment,899,2,2,1,8,Semi-furnished,Car,0,5629899,2,0
+Hyderabad,Banjara Hills,522658,Independent House,1954,5,5,1,0,Semi-furnished,Bike,3,20906440,0,0
+Hyderabad,Kukatpally,521855,Apartment,1729,4,4,3,20,Fully furnished,Car + Bike,1,10658206,0,1
+Guntur,Lakshmipuram,522792,Apartment,1147,2,2,3,3,Semi-furnished,Car,5,5995002,2,0
+Hyderabad,Banjara Hills,522275,Independent House,693,3,3,3,2,Unfurnished,Bike,2,8563904,3,0
+Guntur,Lakshmipuram,522556,Apartment,1008,2,2,2,2,Fully furnished,Car + Bike,5,6490902,2,0
+Visakhapatnam,MVP Colony,522925,Villa,1803,3,3,3,1,Fully furnished,Car + Bike,1,14878721,1,0
+Hyderabad,Kukatpally,521811,Plot,2418,6,6,2,4,Semi-furnished,Bike,3,14776034,0,1
+Vijayawada,Patamata,521561,Villa,1829,5,5,1,3,Semi-furnished,Bike,4,12259714,1,0
+Guntur,Brodipet,522259,Plot,1011,3,3,2,15,Semi-furnished,Bike,3,3924792,2,1
+Guntur,Arundelpet,520981,Independent House,1804,4,4,1,4,Semi-furnished,Bike,0,10290244,1,1
+Hyderabad,Gachibowli,522668,Villa,2028,5,5,1,8,Semi-furnished,None,2,18928463,1,0
+Guntur,Brodipet,520124,Plot,1406,3,3,2,8,Semi-furnished,None,2,5800134,0,1
+Visakhapatnam,Gajuwaka,522275,Plot,1927,5,5,1,5,Fully furnished,Car,2,9430623,0,0
+Guntur,Pattabhipuram,522267,Apartment,1133,3,3,2,1,Fully furnished,None,3,6305775,1,0
+Hyderabad,Banjara Hills,522904,Apartment,437,1,1,3,3,Unfurnished,None,5,4690429,3,0
+Guntur,Pattabhipuram,520934,Apartment,1721,5,5,2,2,Fully furnished,Car + Bike,5,9131961,2,0
+Guntur,Pattabhipuram,521732,Apartment,558,1,1,1,4,Fully furnished,None,6,2906886,1,1
+Guntur,Lakshmipuram,521493,Villa,815,2,2,1,2,Fully furnished,Car + Bike,0,5096094,2,0
+Guntur,Pattabhipuram,521059,Apartment,960,2,2,2,15,Unfurnished,None,2,3603229,0,0
+Vijayawada,Governorpet,522280,Independent House,1770,5,5,1,2,Semi-furnished,Car + Bike,3,12259287,2,0
+Hyderabad,Banjara Hills,522902,Apartment,923,3,3,2,3,Semi-furnished,Car + Bike,1,8887264,2,0
+Vijayawada,Benz Circle,520730,Plot,615,1,1,1,1,Unfurnished,None,3,3911198,1,1
+Visakhapatnam,Madhurawada,522097,Independent House,759,2,2,1,3,Unfurnished,None,3,4802652,3,0
+Vijayawada,Patamata,520817,Apartment,1034,2,2,3,15,Unfurnished,Car + Bike,2,4669918,0,0
+Guntur,Brodipet,520019,Villa,1432,4,4,2,2,Fully furnished,None,0,9856404,2,1
+Guntur,Brodipet,520859,Plot,1563,4,4,2,20,Unfurnished,Car + Bike,6,5436362,3,0
+Hyderabad,Miyapur,522687,Villa,1410,3,3,1,1,Semi-furnished,Car + Bike,0,12280365,2,0
+Guntur,Pattabhipuram,521867,Apartment,1006,3,3,2,15,Semi-furnished,Bike,1,4021025,2,0
+Hyderabad,Madhapur,521629,Villa,1436,4,4,2,2,Semi-furnished,Car,2,13844784,3,0
+Vijayawada,Benz Circle,521151,Independent House,1395,2,2,2,20,Unfurnished,None,0,7610597,0,0
+Guntur,Brodipet,522121,Independent House,1547,4,4,1,3,Fully furnished,None,4,9452450,2,0
+Hyderabad,Kukatpally,521944,Villa,1952,4,4,1,15,Semi-furnished,Car + Bike,0,12997374,1,1
+Guntur,Brodipet,521451,Villa,944,2,2,2,20,Semi-furnished,Car + Bike,1,4202459,1,0
+Guntur,Brodipet,521649,Plot,1437,3,3,2,5,Unfurnished,Car,2,6196286,2,0
+Vijayawada,Bhavanipuram,520363,Plot,1361,3,3,2,3,Semi-furnished,Car,3,5990127,1,0
+Vijayawada,Patamata,522694,Independent House,972,2,2,2,20,Unfurnished,Car,4,4732328,2,0
+Guntur,Brodipet,520068,Apartment,1434,3,3,3,3,Unfurnished,None,3,8830633,2,0
+Vijayawada,Bhavanipuram,520341,Apartment,591,1,1,1,1,Unfurnished,Car,0,3496773,3,0
+Guntur,Brodipet,522187,Plot,1421,4,4,1,10,Unfurnished,Car,0,6063159,2,0
+Hyderabad,Gachibowli,522212,Plot,1709,3,3,2,10,Unfurnished,None,2,11292833,3,0
+Visakhapatnam,Madhurawada,520476,Villa,1456,4,4,2,5,Unfurnished,Bike,4,9316346,2,0
+Hyderabad,Banjara Hills,521252,Independent House,2176,5,5,2,3,Semi-furnished,Car,4,20371717,3,0
+Vijayawada,Bhavanipuram,521973,Plot,2224,5,5,1,2,Semi-furnished,None,1,11085936,3,0
+Visakhapatnam,Gajuwaka,520881,Plot,1208,3,3,1,10,Unfurnished,None,0,4857608,0,1
+Guntur,Lakshmipuram,521750,Villa,1293,4,4,2,8,Semi-furnished,Car + Bike,3,7014874,1,0
+Hyderabad,Miyapur,520019,Plot,1520,3,3,1,10,Semi-furnished,None,1,8659801,1,1
+Hyderabad,Gachibowli,522236,Plot,1654,4,4,1,4,Unfurnished,Car + Bike,5,12586020,0,0
+Visakhapatnam,Madhurawada,520910,Villa,1631,3,3,2,5,Fully furnished,Car,5,11181505,2,0
+Vijayawada,MG Road,522370,Apartment,1362,4,4,1,10,Unfurnished,Car,0,7176208,1,0
+Guntur,Arundelpet,521589,Villa,1029,2,2,3,8,Fully furnished,Bike,4,5848915,0,0
+Vijayawada,Bhavanipuram,521480,Apartment,1972,4,4,1,8,Fully furnished,Car + Bike,2,10588167,3,1
+Hyderabad,Banjara Hills,522824,Independent House,2281,6,6,3,3,Unfurnished,Car,4,23315862,1,1
+Visakhapatnam,Gajuwaka,522342,Independent House,944,3,3,1,15,Fully furnished,None,0,4094642,0,0
+Hyderabad,Miyapur,520137,Plot,2373,5,5,1,15,Unfurnished,Car,1,12003684,1,0
+Guntur,Pattabhipuram,522266,Plot,560,1,1,2,2,Unfurnished,None,4,2455610,2,0
+Vijayawada,Patamata,520533,Villa,1522,4,4,2,0,Fully furnished,None,6,11995816,2,0
+Visakhapatnam,Madhurawada,521998,Apartment,1291,3,3,2,15,Fully furnished,Car,0,6480596,1,1
+Guntur,Lakshmipuram,522669,Independent House,793,2,2,1,5,Semi-furnished,None,2,3938356,2,0
+Hyderabad,Gachibowli,520235,Plot,1408,3,3,3,5,Unfurnished,Car + Bike,2,9272503,1,0
+Vijayawada,MG Road,520387,Independent House,1399,3,3,1,5,Unfurnished,Car + Bike,1,9587184,3,0
+Guntur,Arundelpet,520119,Plot,1341,3,3,2,20,Semi-furnished,Bike,0,4384914,2,1
+Hyderabad,Banjara Hills,521760,Villa,1999,4,4,3,15,Semi-furnished,None,3,17107379,2,0
+Vijayawada,MG Road,522671,Villa,829,1,1,1,4,Unfurnished,Car,2,6545999,1,0
+Visakhapatnam,MVP Colony,522205,Plot,1425,2,2,2,10,Fully furnished,None,6,6752379,1,0
+Guntur,Brodipet,521848,Villa,1422,3,3,2,20,Unfurnished,Car,2,6600000,2,0
+Hyderabad,Gachibowli,522315,Apartment,2182,5,5,1,15,Semi-furnished,None,1,14556371,2,0
+Guntur,Pattabhipuram,520216,Plot,2013,4,4,1,0,Unfurnished,Car,2,8056917,3,1
+Hyderabad,Madhapur,522063,Independent House,1376,3,3,3,0,Semi-furnished,Bike,0,15095887,2,0
+Vijayawada,Bhavanipuram,520990,Apartment,1624,4,4,3,1,Semi-furnished,Bike,1,9820589,3,0
+Guntur,Brodipet,521856,Apartment,1331,3,3,3,15,Fully furnished,Car + Bike,5,6806925,1,0
+Hyderabad,Gachibowli,522002,Plot,1172,2,2,1,8,Fully furnished,Bike,3,8729539,1,0
+Visakhapatnam,MVP Colony,522526,Independent House,1105,2,2,1,1,Fully furnished,Car + Bike,5,9252962,2,0
+Hyderabad,Gachibowli,522469,Villa,948,2,2,1,5,Unfurnished,Bike,6,9938140,1,1
+Hyderabad,Kukatpally,522937,Apartment,1262,3,3,1,8,Fully furnished,Bike,2,8567253,2,0
+Guntur,Brodipet,522653,Apartment,1199,3,3,1,1,Fully furnished,None,6,7810678,0,0
+Visakhapatnam,Gajuwaka,520693,Apartment,1097,2,2,1,1,Unfurnished,Car + Bike,2,5491581,1,0
+Guntur,Brodipet,522402,Independent House,1554,4,4,2,20,Unfurnished,None,3,6526508,2,0
+Visakhapatnam,Madhurawada,522039,Villa,1595,3,3,1,2,Unfurnished,Car + Bike,4,10224586,1,1
+Vijayawada,Patamata,522601,Independent House,1296,4,4,1,3,Unfurnished,None,5,8443532,1,1
+Vijayawada,Labbipet,521983,Plot,1536,4,4,1,2,Fully furnished,Car + Bike,5,9552623,2,1
+Hyderabad,Miyapur,522676,Plot,1794,4,4,1,15,Unfurnished,Car,2,9210108,2,0
+Vijayawada,Benz Circle,521639,Apartment,422,1,1,2,15,Semi-furnished,Car + Bike,4,2576263,3,0
+Vijayawada,Governorpet,521933,Villa,1100,2,2,1,3,Fully furnished,None,2,7636773,1,0
+Vijayawada,Bhavanipuram,522815,Plot,962,3,3,1,8,Fully furnished,Bike,0,4048170,3,0
+Vijayawada,Labbipet,521857,Plot,682,2,2,1,4,Unfurnished,Bike,0,3792311,0,0
+Guntur,Arundelpet,520763,Plot,1273,3,3,1,8,Unfurnished,Bike,6,5438337,0,0
+Vijayawada,Patamata,521498,Independent House,1534,4,4,2,8,Unfurnished,None,1,9401784,2,1
+Vijayawada,Labbipet,521192,Villa,1257,2,2,1,2,Semi-furnished,None,0,8861782,1,0
+Vijayawada,Patamata,520452,Villa,914,2,2,3,2,Fully furnished,Car + Bike,6,7924381,2,0
+Vijayawada,Patamata,521234,Plot,1114,3,3,1,1,Fully furnished,Car,1,5974809,2,1
+Guntur,Pattabhipuram,522950,Apartment,603,2,2,1,4,Fully furnished,Car + Bike,0,3106146,0,0
+Hyderabad,Kukatpally,522607,Apartment,1994,4,4,1,5,Unfurnished,Car,0,12342207,2,0
+Vijayawada,Governorpet,521816,Independent House,1115,3,3,1,5,Unfurnished,Car + Bike,2,7505664,1,0
+Hyderabad,Miyapur,521969,Independent House,1329,3,3,2,1,Semi-furnished,Car + Bike,6,10695628,1,0
+Guntur,Lakshmipuram,520154,Villa,1514,5,5,1,1,Semi-furnished,Bike,3,9255362,1,0
+Hyderabad,Banjara Hills,521158,Plot,1427,3,3,1,4,Semi-furnished,Bike,1,10775839,1,0
+Vijayawada,Benz Circle,522643,Plot,688,2,2,2,1,Unfurnished,Car + Bike,0,4685440,1,0
+Visakhapatnam,Madhurawada,521031,Independent House,1493,3,3,2,0,Unfurnished,None,2,10160234,0,0
+Guntur,Lakshmipuram,522705,Apartment,1653,3,3,3,20,Semi-furnished,Car + Bike,3,5798931,1,0
+Guntur,Lakshmipuram,521272,Apartment,1841,4,4,2,15,Fully furnished,Bike,1,7903651,2,0
+Visakhapatnam,MVP Colony,521071,Apartment,1689,4,4,1,4,Fully furnished,Car,2,10656616,0,0
+Hyderabad,Kukatpally,522687,Independent House,1643,5,5,1,8,Semi-furnished,Bike,3,13499346,1,1
+Visakhapatnam,Gajuwaka,520691,Apartment,1150,3,3,3,0,Fully furnished,Car + Bike,5,6656614,3,0
+Visakhapatnam,MVP Colony,522901,Villa,1207,2,2,3,4,Unfurnished,Bike,5,7860774,1,0
+Hyderabad,Kukatpally,520063,Villa,1095,3,3,2,1,Fully furnished,None,0,10447335,3,1
+Guntur,Arundelpet,521778,Plot,1330,3,3,2,0,Fully furnished,Car,3,5777513,0,0
+Hyderabad,Miyapur,522669,Plot,1974,5,5,2,4,Semi-furnished,Car,1,11987419,2,0
+Guntur,Pattabhipuram,522201,Plot,1092,4,4,1,4,Unfurnished,Car,2,4268117,2,0
+Hyderabad,Miyapur,522877,Plot,767,3,3,1,8,Unfurnished,None,2,4599422,0,0
+Hyderabad,Gachibowli,522943,Independent House,2603,6,6,2,8,Fully furnished,Bike,6,24539466,3,0
+Vijayawada,Patamata,520450,Villa,1583,3,3,2,0,Fully furnished,Car + Bike,2,11522125,2,0
+Hyderabad,Gachibowli,522295,Independent House,1754,4,4,1,2,Semi-furnished,None,4,17630209,3,0
+Visakhapatnam,Dwaraka Nagar,520019,Villa,1538,4,4,1,15,Fully furnished,None,0,9586156,1,0
+Vijayawada,MG Road,522688,Independent House,1132,3,3,1,0,Unfurnished,Car + Bike,4,8734936,1,0
+Visakhapatnam,MVP Colony,521777,Apartment,1664,5,5,1,0,Fully furnished,None,0,11835939,3,0
+Visakhapatnam,Gajuwaka,522680,Apartment,1712,5,5,2,15,Semi-furnished,Car + Bike,6,8097150,0,0
+Vijayawada,Bhavanipuram,520659,Plot,1204,3,3,3,15,Fully furnished,Bike,1,4919580,1,0
+Vijayawada,Bhavanipuram,522340,Independent House,1779,4,4,3,5,Fully furnished,None,5,10548880,2,1
+Vijayawada,Benz Circle,521875,Apartment,1680,3,3,3,3,Unfurnished,Car,1,11731830,1,0
+Visakhapatnam,Dwaraka Nagar,522953,Plot,1975,6,6,1,1,Semi-furnished,Car + Bike,0,10774815,2,0
+Guntur,Arundelpet,521504,Apartment,652,2,2,1,4,Unfurnished,Bike,4,3800088,1,1
+Guntur,Pattabhipuram,522775,Apartment,988,3,3,2,5,Unfurnished,Bike,0,4269637,1,0
+Guntur,Arundelpet,522576,Plot,1407,4,4,3,20,Semi-furnished,None,3,4650077,1,0
+Hyderabad,Banjara Hills,520858,Independent House,1061,2,2,1,20,Semi-furnished,Bike,1,7469516,1,0
+Guntur,Brodipet,522733,Plot,2034,6,6,1,5,Fully furnished,Bike,0,9091129,2,0
+Guntur,Lakshmipuram,520204,Independent House,1644,4,4,3,10,Semi-furnished,None,2,8603948,0,1
+Guntur,Brodipet,521241,Apartment,1210,3,3,2,10,Semi-furnished,Bike,3,6670982,3,0
+Visakhapatnam,Madhurawada,522736,Apartment,1393,3,3,1,0,Semi-furnished,None,3,8629742,1,1
+Guntur,Lakshmipuram,520351,Apartment,1667,4,4,1,2,Unfurnished,Car,1,8727851,2,0
+Visakhapatnam,Dwaraka Nagar,520114,Villa,1099,2,2,3,5,Fully furnished,Bike,5,7899692,0,1
+Guntur,Pattabhipuram,522585,Villa,1512,4,4,1,2,Unfurnished,None,1,8764020,2,0
+Hyderabad,Madhapur,522743,Apartment,1685,3,3,1,8,Fully furnished,Bike,0,12850903,2,0
+Visakhapatnam,Gajuwaka,521591,Apartment,1819,5,5,2,5,Unfurnished,Bike,0,8471131,3,0
+Visakhapatnam,Gajuwaka,521679,Apartment,1414,3,3,1,0,Fully furnished,Car + Bike,0,8215982,2,0
+Hyderabad,Madhapur,520375,Villa,1617,4,4,1,3,Semi-furnished,Car + Bike,0,14055723,1,0
+Guntur,Arundelpet,521858,Independent House,488,1,1,3,1,Unfurnished,None,3,3738815,2,0
+Hyderabad,Kukatpally,520640,Plot,1431,3,3,2,10,Unfurnished,Car + Bike,0,8558683,2,1
+Visakhapatnam,Gajuwaka,521258,Plot,897,2,2,1,2,Fully furnished,Car + Bike,2,4195266,0,0
+Visakhapatnam,Gajuwaka,520945,Apartment,1850,4,4,3,3,Fully furnished,None,4,9790655,0,1
+Hyderabad,Kukatpally,520783,Independent House,1625,4,4,3,10,Semi-furnished,Car + Bike,2,11163549,2,1
+Visakhapatnam,MVP Colony,520637,Independent House,1578,3,3,2,10,Semi-furnished,Car,0,9587785,2,1
+Hyderabad,Madhapur,522286,Villa,1470,4,4,3,4,Semi-furnished,Bike,5,13363006,1,1
+Guntur,Pattabhipuram,522232,Independent House,1282,4,4,1,15,Fully furnished,Bike,2,5557372,1,0
+Hyderabad,Kukatpally,521106,Plot,891,2,2,2,0,Unfurnished,Car + Bike,2,6558294,2,1
+Vijayawada,Governorpet,521831,Plot,1808,5,5,1,2,Semi-furnished,Car + Bike,4,10037153,2,0
+Vijayawada,Patamata,522044,Apartment,1494,4,4,2,15,Semi-furnished,Bike,3,7884404,0,0
+Guntur,Lakshmipuram,522656,Independent House,1447,3,3,1,5,Semi-furnished,Car + Bike,3,7702273,2,0
+Vijayawada,Bhavanipuram,521151,Independent House,1536,4,4,1,4,Semi-furnished,Car + Bike,6,9779678,0,0
+Hyderabad,Miyapur,522548,Independent House,2412,6,6,2,20,Semi-furnished,None,2,13401990,2,0
+Visakhapatnam,MVP Colony,520315,Apartment,852,2,2,1,8,Semi-furnished,Car + Bike,5,5127621,1,0
+Visakhapatnam,MVP Colony,520013,Villa,1713,5,5,3,1,Fully furnished,None,4,13731588,1,0
+Visakhapatnam,MVP Colony,522762,Independent House,2128,5,5,1,3,Fully furnished,None,2,13945132,2,0
+Vijayawada,Governorpet,521289,Independent House,474,2,2,3,0,Fully furnished,Car,0,4212154,2,0
+Guntur,Pattabhipuram,521505,Villa,1386,3,3,1,2,Fully furnished,Car,0,7337901,1,0
+Vijayawada,Patamata,520822,Plot,1276,3,3,1,5,Unfurnished,None,1,5755568,0,0
+Vijayawada,Patamata,521574,Villa,844,3,3,3,2,Semi-furnished,Car + Bike,0,7237102,2,0
+Guntur,Pattabhipuram,521252,Independent House,945,2,2,1,3,Semi-furnished,Car + Bike,0,4741875,2,0
+Hyderabad,Kukatpally,520923,Plot,1720,4,4,1,10,Semi-furnished,Car + Bike,3,9288493,0,0
+Guntur,Pattabhipuram,521274,Plot,980,2,2,2,15,Fully furnished,Bike,1,3736395,3,0
+Guntur,Pattabhipuram,520271,Independent House,1676,4,4,1,20,Fully furnished,Car + Bike,0,6228281,1,1
+Vijayawada,Patamata,521712,Plot,632,1,1,1,3,Fully furnished,Car + Bike,4,3588210,0,0
+Hyderabad,Miyapur,520975,Apartment,1143,3,3,2,0,Semi-furnished,None,2,9035523,3,0
+Vijayawada,Benz Circle,520739,Independent House,1732,4,4,2,8,Fully furnished,Bike,2,13407625,3,1
+Hyderabad,Madhapur,520443,Apartment,1471,4,4,1,4,Fully furnished,None,5,12608963,2,0
+Vijayawada,Patamata,521626,Apartment,1430,4,4,2,2,Semi-furnished,Car,4,9365711,2,0
+Vijayawada,Bhavanipuram,521612,Plot,2018,5,5,1,8,Fully furnished,Car + Bike,6,9789176,0,0
+Hyderabad,Miyapur,520022,Villa,897,2,2,1,5,Semi-furnished,None,0,6627460,3,0
+Visakhapatnam,MVP Colony,520163,Apartment,763,1,1,3,0,Semi-furnished,None,3,5310458,3,0
+Visakhapatnam,Madhurawada,522723,Apartment,1977,5,5,2,0,Fully furnished,None,5,12415461,2,0
+Visakhapatnam,MVP Colony,522194,Independent House,1444,3,3,2,5,Semi-furnished,Car,0,9156404,2,0
+Vijayawada,Bhavanipuram,521940,Independent House,1293,3,3,1,2,Unfurnished,Car,1,8062963,2,0
+Guntur,Pattabhipuram,522874,Apartment,1208,3,3,1,0,Fully furnished,Car + Bike,2,6562712,3,0
+Guntur,Lakshmipuram,521311,Villa,1545,3,3,2,3,Unfurnished,Bike,0,7839978,1,0
+Hyderabad,Banjara Hills,521221,Villa,881,1,1,1,20,Semi-furnished,Bike,0,6100672,2,0
+Visakhapatnam,Madhurawada,522967,Independent House,1224,3,3,2,5,Semi-furnished,None,2,7012534,3,1
+Hyderabad,Gachibowli,521412,Apartment,1175,3,3,1,2,Semi-furnished,Car,0,10717347,2,0
+Vijayawada,Labbipet,521904,Apartment,1463,4,4,1,5,Unfurnished,Car + Bike,3,10124834,1,0
+Vijayawada,MG Road,522932,Apartment,1799,4,4,1,2,Unfurnished,Car,2,11463645,3,0
+Guntur,Arundelpet,522687,Apartment,615,2,2,1,20,Unfurnished,Bike,4,2722635,0,0
+Hyderabad,Madhapur,522892,Villa,2045,5,5,3,8,Fully furnished,None,0,18634337,0,0
+Hyderabad,Kukatpally,520953,Villa,1283,3,3,1,4,Fully furnished,Bike,3,11589212,2,0
+Guntur,Pattabhipuram,520575,Apartment,1334,3,3,1,10,Fully furnished,Car,4,6200530,2,1
+Vijayawada,Bhavanipuram,522844,Villa,1101,3,3,2,4,Unfurnished,Bike,2,6299154,3,0
+Visakhapatnam,Madhurawada,520461,Independent House,1710,3,3,1,3,Fully furnished,Bike,2,10589815,1,0
+Guntur,Brodipet,522966,Villa,1391,4,4,1,5,Fully furnished,Car + Bike,0,9083615,1,0
+Visakhapatnam,Gajuwaka,521391,Independent House,1858,5,5,2,3,Semi-furnished,Car + Bike,2,9863652,2,0
+Visakhapatnam,Gajuwaka,521874,Villa,1712,4,4,1,3,Unfurnished,Car + Bike,2,10227921,2,1
+Hyderabad,Madhapur,520580,Plot,2224,5,5,1,15,Semi-furnished,Car,4,12923210,1,0
+Hyderabad,Kukatpally,522242,Apartment,2301,6,6,2,1,Fully furnished,Car + Bike,0,20329177,2,1
+Hyderabad,Miyapur,520908,Villa,1438,4,4,2,3,Fully furnished,Bike,0,13034996,0,0
+Visakhapatnam,Madhurawada,521132,Plot,950,2,2,1,8,Semi-furnished,Bike,5,4457741,1,0
+Visakhapatnam,MVP Colony,522742,Villa,1235,4,4,1,5,Semi-furnished,None,0,8339775,3,1
+Hyderabad,Banjara Hills,521385,Apartment,1338,3,3,1,10,Unfurnished,None,5,11188774,3,0
+Vijayawada,Bhavanipuram,520588,Apartment,820,2,2,1,15,Semi-furnished,Car + Bike,5,4389657,1,0
+Hyderabad,Gachibowli,522038,Independent House,1323,4,4,1,0,Fully furnished,Car + Bike,2,14592840,1,0
+Vijayawada,Governorpet,521752,Apartment,1382,4,4,2,20,Semi-furnished,Bike,2,7176924,3,0
+Guntur,Arundelpet,520440,Plot,1405,3,3,2,3,Semi-furnished,Bike,2,6833842,0,1
+Hyderabad,Kukatpally,522444,Villa,1837,5,5,1,8,Fully furnished,Bike,3,14422418,0,0
+Visakhapatnam,Dwaraka Nagar,522157,Apartment,981,2,2,2,0,Unfurnished,Bike,0,5580087,1,1
+Hyderabad,Kukatpally,522339,Apartment,1737,4,4,3,8,Unfurnished,Car,2,11997830,2,0
+Vijayawada,Bhavanipuram,521271,Villa,445,1,1,2,4,Fully furnished,None,5,3220801,0,1
+Guntur,Lakshmipuram,520706,Plot,1272,4,4,1,4,Fully furnished,None,0,5981542,2,1
+Hyderabad,Miyapur,521645,Plot,1492,3,3,1,4,Fully furnished,Car + Bike,2,9441988,2,0
+Visakhapatnam,Dwaraka Nagar,522159,Villa,1908,4,4,2,15,Semi-furnished,Car + Bike,2,11025967,2,0
+Hyderabad,Kukatpally,521044,Villa,1467,3,3,1,2,Semi-furnished,Car,6,13548529,1,1
+Visakhapatnam,Gajuwaka,521472,Independent House,970,2,2,1,5,Semi-furnished,Car,1,5179716,3,0
+Guntur,Arundelpet,520263,Apartment,1701,4,4,1,3,Semi-furnished,Car,5,8249528,1,0
+Hyderabad,Banjara Hills,520381,Villa,1287,3,3,2,10,Unfurnished,None,6,12694154,3,0
+Vijayawada,Governorpet,522025,Independent House,1613,4,4,3,20,Fully furnished,Car + Bike,3,9034773,2,0
+Vijayawada,MG Road,520720,Apartment,610,1,1,2,2,Semi-furnished,Car + Bike,0,4299220,3,0
+Guntur,Brodipet,522265,Apartment,596,1,1,2,5,Semi-furnished,Bike,4,3456820,1,0
+Vijayawada,MG Road,522561,Independent House,1405,3,3,1,5,Fully furnished,Car + Bike,0,9289307,2,0
+Guntur,Arundelpet,520457,Plot,997,3,3,1,3,Unfurnished,Car,0,4465411,2,0
+Guntur,Arundelpet,520559,Plot,1134,3,3,3,15,Semi-furnished,Car + Bike,1,4291863,1,0
+Visakhapatnam,Madhurawada,521554,Apartment,1562,4,4,2,5,Fully furnished,Bike,2,9592432,1,0
+Visakhapatnam,Dwaraka Nagar,521994,Independent House,922,2,2,3,4,Semi-furnished,None,0,5223726,2,1
+Hyderabad,Kukatpally,521511,Villa,1102,3,3,3,4,Fully furnished,Bike,2,10578866,2,1
+Visakhapatnam,Dwaraka Nagar,520881,Plot,1102,3,3,2,20,Fully furnished,Car + Bike,0,4658519,1,0
+Guntur,Arundelpet,521787,Independent House,1536,4,4,1,8,Unfurnished,None,4,7240047,3,0
+Visakhapatnam,MVP Colony,520925,Apartment,1562,4,4,2,20,Fully furnished,Car,4,7961826,1,0
+Visakhapatnam,Gajuwaka,520904,Independent House,1149,2,2,3,5,Unfurnished,None,1,5883262,1,1
+Visakhapatnam,MVP Colony,521638,Plot,1344,4,4,1,4,Unfurnished,Car,4,8247423,1,0
+Hyderabad,Gachibowli,522060,Apartment,526,1,1,3,10,Unfurnished,None,0,4173901,0,0
+Hyderabad,Gachibowli,522227,Plot,1662,4,4,1,1,Fully furnished,Car + Bike,6,14344028,1,1
+Visakhapatnam,MVP Colony,522970,Plot,1750,5,5,2,15,Semi-furnished,Car + Bike,1,7473691,3,1
+Guntur,Arundelpet,521785,Independent House,1334,3,3,2,1,Fully furnished,Car,0,8574376,1,0
+Visakhapatnam,Gajuwaka,522987,Apartment,1397,3,3,2,10,Unfurnished,None,1,5809011,3,0
+Guntur,Lakshmipuram,521634,Apartment,1696,4,4,2,0,Unfurnished,Bike,1,8858899,1,1
+Guntur,Arundelpet,522284,Apartment,1828,5,5,3,2,Unfurnished,Bike,5,9286514,3,0
+Vijayawada,Benz Circle,521879,Independent House,1272,4,4,1,8,Semi-furnished,None,0,8193928,0,0
+Vijayawada,Labbipet,520245,Apartment,1124,3,3,1,3,Fully furnished,Bike,6,8362031,2,0
+Guntur,Brodipet,521986,Apartment,1697,3,3,3,4,Unfurnished,Car + Bike,6,8693516,0,0
+Hyderabad,Gachibowli,521379,Independent House,1265,3,3,3,1,Fully furnished,Car,2,12880127,0,1
+Visakhapatnam,Dwaraka Nagar,520723,Apartment,1212,3,3,1,1,Unfurnished,Car,4,8168551,0,1
+Hyderabad,Kukatpally,520345,Apartment,816,2,2,1,10,Fully furnished,Bike,0,5147909,2,0
+Guntur,Brodipet,521780,Plot,2132,5,5,1,15,Semi-furnished,Car + Bike,5,7897893,2,0
+Visakhapatnam,Gajuwaka,521913,Plot,1911,5,5,1,20,Unfurnished,Car + Bike,1,6899320,2,0
+Hyderabad,Madhapur,522533,Apartment,728,1,1,1,15,Semi-furnished,None,1,5106968,2,0
+Vijayawada,Governorpet,521782,Plot,588,1,1,2,10,Unfurnished,Car + Bike,4,3472929,2,0
+Vijayawada,Patamata,522713,Independent House,1551,4,4,1,1,Fully furnished,None,0,10500008,2,0
+Visakhapatnam,Madhurawada,521216,Independent House,1007,3,3,1,1,Fully furnished,Bike,2,7454383,2,0
+Guntur,Pattabhipuram,522918,Apartment,1369,4,4,1,8,Semi-furnished,None,1,5777285,2,0
+Hyderabad,Kukatpally,522643,Apartment,1340,3,3,1,10,Semi-furnished,Car + Bike,2,9479685,1,0
+Visakhapatnam,Dwaraka Nagar,521463,Independent House,1168,3,3,1,8,Semi-furnished,None,6,7165704,0,0
+Guntur,Lakshmipuram,520688,Independent House,1013,2,2,2,2,Fully furnished,Bike,1,6230681,2,0
+Guntur,Lakshmipuram,521336,Plot,1675,4,4,1,0,Unfurnished,Car,5,7471812,3,1
+Visakhapatnam,Gajuwaka,520690,Villa,1264,4,4,3,8,Fully furnished,None,2,8677217,2,0
+Visakhapatnam,Madhurawada,520718,Apartment,1461,3,3,3,0,Fully furnished,Bike,0,9555595,1,0
+Visakhapatnam,Dwaraka Nagar,520352,Villa,1797,5,5,1,15,Semi-furnished,Car + Bike,5,10780186,2,1
+Vijayawada,MG Road,522358,Independent House,646,2,2,2,15,Semi-furnished,Bike,5,4271706,1,0
+Vijayawada,Bhavanipuram,522354,Apartment,697,3,3,2,4,Semi-furnished,Car,2,4161744,1,1
+Hyderabad,Madhapur,522496,Plot,400,1,1,3,0,Fully furnished,None,2,3645992,1,0
+Vijayawada,Benz Circle,522299,Apartment,1642,5,5,3,5,Semi-furnished,Car,3,11971056,3,0
+Vijayawada,Benz Circle,520228,Plot,1420,3,3,1,0,Semi-furnished,None,4,8558251,2,0
+Hyderabad,Madhapur,520229,Villa,996,3,3,1,10,Semi-furnished,Bike,0,8841713,1,0
+Hyderabad,Kukatpally,521320,Independent House,1419,3,3,1,8,Semi-furnished,Bike,4,11759229,3,0
+Hyderabad,Gachibowli,522739,Plot,1471,3,3,3,15,Fully furnished,Car,1,9714726,3,1
+Visakhapatnam,Gajuwaka,522473,Independent House,881,1,1,1,5,Fully furnished,Car + Bike,1,4932982,1,0
+Vijayawada,Bhavanipuram,521911,Plot,1822,4,4,3,10,Semi-furnished,Car,5,8199607,1,0
+Vijayawada,Bhavanipuram,521704,Apartment,1153,3,3,2,4,Fully furnished,None,3,6245666,1,1
+Guntur,Brodipet,520608,Plot,1081,2,2,1,3,Semi-furnished,Bike,4,4927039,1,0
+Vijayawada,Governorpet,522259,Independent House,972,2,2,1,5,Fully furnished,None,3,7312451,1,0
+Vijayawada,Benz Circle,521591,Villa,1728,5,5,1,15,Unfurnished,None,0,12278789,1,0
+Guntur,Arundelpet,522631,Apartment,1417,4,4,2,1,Unfurnished,None,6,7133154,1,0
+Guntur,Lakshmipuram,520670,Independent House,2143,5,5,3,8,Semi-furnished,Car,0,9946052,2,0
+Hyderabad,Kukatpally,522235,Villa,1219,3,3,2,10,Unfurnished,Car + Bike,0,10399331,1,0
+Hyderabad,Banjara Hills,522763,Independent House,1212,3,3,2,5,Fully furnished,Bike,0,11207077,1,0
+Hyderabad,Gachibowli,521376,Apartment,1598,3,3,1,0,Unfurnished,None,0,14129383,0,1
+Hyderabad,Gachibowli,522322,Plot,1484,4,4,2,10,Semi-furnished,None,0,10543967,1,1
+Vijayawada,Benz Circle,520155,Independent House,673,1,1,1,3,Fully furnished,Car,6,6160461,2,0
+Visakhapatnam,Gajuwaka,522498,Independent House,1289,3,3,1,0,Semi-furnished,Car + Bike,2,6723815,0,0
+Guntur,Brodipet,521070,Plot,1552,3,3,1,2,Unfurnished,Bike,4,6432902,3,1
+Guntur,Pattabhipuram,520487,Apartment,1199,4,4,1,20,Semi-furnished,Car + Bike,5,4465565,2,0
+Vijayawada,Bhavanipuram,521599,Villa,1554,4,4,1,20,Unfurnished,None,2,6460864,1,1
+Guntur,Brodipet,522829,Independent House,1313,3,3,3,0,Semi-furnished,Car + Bike,0,9106504,3,1
+Vijayawada,Governorpet,521207,Plot,1870,5,5,2,1,Fully furnished,Bike,1,11417649,2,1
+Hyderabad,Banjara Hills,520278,Independent House,568,2,2,2,5,Unfurnished,Car + Bike,2,6213481,1,1
+Vijayawada,Labbipet,520816,Plot,1805,5,5,3,3,Fully furnished,None,2,10794265,1,0
+Visakhapatnam,Gajuwaka,522141,Plot,1576,4,4,2,4,Unfurnished,Car,1,7547884,3,0
+Vijayawada,Labbipet,520364,Independent House,1401,4,4,1,8,Semi-furnished,Car,3,9906051,3,0
+Vijayawada,MG Road,522154,Independent House,1404,3,3,1,0,Fully furnished,Car + Bike,0,11346383,2,0
+Visakhapatnam,Dwaraka Nagar,522943,Plot,1723,4,4,2,2,Fully furnished,Car,6,10897408,2,0
+Hyderabad,Madhapur,521778,Villa,1524,3,3,2,3,Unfurnished,Bike,3,12900578,2,0
+Visakhapatnam,Madhurawada,522604,Plot,1665,3,3,1,5,Semi-furnished,Bike,3,7462904,1,0
+Hyderabad,Madhapur,522105,Independent House,2040,5,5,1,20,Unfurnished,Car + Bike,3,11239368,3,0
+Guntur,Pattabhipuram,521962,Apartment,1085,3,3,1,20,Semi-furnished,None,2,3745606,1,0
+Vijayawada,Labbipet,522277,Villa,1316,3,3,2,1,Semi-furnished,Car,0,11654814,1,1
+Hyderabad,Madhapur,520177,Independent House,752,2,2,3,4,Semi-furnished,Car,2,6648668,1,0
+Hyderabad,Madhapur,520741,Plot,582,1,1,1,3,Semi-furnished,Car,0,4164858,3,0
+Guntur,Brodipet,521821,Plot,1003,3,3,2,20,Semi-furnished,Bike,1,3558061,1,0
+Guntur,Lakshmipuram,521282,Independent House,955,2,2,1,1,Unfurnished,None,3,5233984,2,0
+Guntur,Lakshmipuram,522893,Plot,1648,4,4,2,4,Fully furnished,Bike,2,7639075,0,0
+Hyderabad,Madhapur,522059,Villa,1670,5,5,2,4,Semi-furnished,None,2,14902878,2,0
+Vijayawada,Labbipet,522348,Villa,1213,3,3,3,3,Fully furnished,None,6,9882887,2,0
+Vijayawada,Benz Circle,520878,Plot,400,1,1,2,5,Fully furnished,None,0,2445398,1,0
+Hyderabad,Kukatpally,521707,Independent House,400,2,2,1,10,Unfurnished,Car + Bike,1,3088335,0,0
+Hyderabad,Miyapur,520804,Apartment,719,1,1,2,5,Fully furnished,Bike,5,5852913,0,0
+Visakhapatnam,MVP Colony,521998,Apartment,1142,3,3,3,15,Fully furnished,Bike,6,6884407,2,0
+Vijayawada,Patamata,522912,Independent House,996,3,3,2,3,Unfurnished,Bike,0,6172582,1,0
+Visakhapatnam,Dwaraka Nagar,522247,Independent House,1292,4,4,2,0,Fully furnished,None,2,9262178,1,0
+Guntur,Pattabhipuram,522428,Villa,1366,4,4,1,1,Fully furnished,Car + Bike,0,9332278,1,1
+Visakhapatnam,Madhurawada,521138,Plot,1474,2,2,2,2,Semi-furnished,None,3,6957163,0,0
+Visakhapatnam,Madhurawada,520207,Apartment,1612,4,4,1,8,Semi-furnished,None,2,7652682,2,1
+Hyderabad,Miyapur,522476,Apartment,1397,4,4,3,3,Fully furnished,None,4,12262095,2,1
+Visakhapatnam,Dwaraka Nagar,521468,Independent House,791,2,2,2,20,Semi-furnished,Bike,3,4059817,1,0
+Visakhapatnam,Dwaraka Nagar,521702,Apartment,1136,3,3,1,4,Semi-furnished,None,2,6790409,1,0
+Visakhapatnam,Madhurawada,521849,Independent House,1282,4,4,1,3,Semi-furnished,Car + Bike,3,9063082,0,0
+Visakhapatnam,Madhurawada,521081,Plot,692,2,2,2,10,Unfurnished,Bike,3,3411028,2,0
+Guntur,Brodipet,522103,Apartment,1867,5,5,1,15,Fully furnished,None,3,9543726,2,1
+Hyderabad,Kukatpally,520703,Apartment,1250,3,3,1,1,Fully furnished,Car,5,10594668,1,0
+Visakhapatnam,Madhurawada,520758,Apartment,2129,5,5,1,4,Fully furnished,Bike,2,10671222,1,0
+Vijayawada,Governorpet,520780,Independent House,1704,4,4,2,1,Semi-furnished,None,1,11506819,1,0
+Hyderabad,Kukatpally,522773,Villa,1323,3,3,1,5,Fully furnished,Car,2,10486914,0,0
+Visakhapatnam,Madhurawada,520989,Independent House,1363,3,3,3,1,Fully furnished,Car,0,8733141,1,1
+Guntur,Arundelpet,522043,Villa,998,3,3,1,5,Fully furnished,Car,6,6666372,0,0
+Hyderabad,Miyapur,520816,Independent House,942,3,3,2,15,Semi-furnished,Car,3,6339933,2,0
+Hyderabad,Banjara Hills,522858,Villa,689,1,1,1,20,Unfurnished,Car + Bike,0,5349254,3,1
+Hyderabad,Banjara Hills,520119,Independent House,1502,3,3,1,2,Fully furnished,Car,4,17251888,1,0
+Hyderabad,Miyapur,521440,Independent House,1047,2,2,3,5,Semi-furnished,None,0,8450286,1,0
+Guntur,Arundelpet,520717,Plot,708,2,2,2,5,Fully furnished,None,6,3671980,1,0
+Guntur,Arundelpet,522851,Plot,1255,3,3,2,15,Unfurnished,Car + Bike,3,4961181,2,0
+Hyderabad,Miyapur,520180,Villa,1511,3,3,1,2,Unfurnished,None,0,12555465,1,1
+Guntur,Lakshmipuram,521605,Villa,1029,3,3,1,2,Semi-furnished,Car + Bike,5,7053853,2,0
+Guntur,Arundelpet,522778,Apartment,2023,4,4,2,2,Fully furnished,Car + Bike,2,9730248,1,0
+Visakhapatnam,MVP Colony,521090,Plot,2094,5,5,1,10,Fully furnished,Car,4,10929467,3,0
+Hyderabad,Madhapur,521190,Plot,993,2,2,1,5,Unfurnished,Car,3,7037640,1,1
+Hyderabad,Banjara Hills,522181,Apartment,1126,3,3,2,0,Unfurnished,Bike,0,9352401,1,0
+Visakhapatnam,Dwaraka Nagar,522562,Villa,1346,4,4,1,5,Semi-furnished,Car,0,9646076,3,0
+Vijayawada,Labbipet,521450,Apartment,1723,4,4,2,3,Unfurnished,Car,4,11451627,2,0
+Hyderabad,Miyapur,520772,Villa,1287,3,3,1,15,Unfurnished,Bike,1,6835307,3,0
+Guntur,Pattabhipuram,522651,Apartment,1803,5,5,2,8,Fully furnished,Bike,0,8664103,2,0
+Visakhapatnam,Gajuwaka,522825,Villa,1500,4,4,1,2,Semi-furnished,Bike,2,9402904,1,0
+Guntur,Arundelpet,521006,Apartment,1633,4,4,3,0,Fully furnished,Bike,2,9928408,1,0
+Visakhapatnam,Madhurawada,522095,Independent House,1789,4,4,1,0,Unfurnished,Car,2,11281423,2,1
+Guntur,Lakshmipuram,521241,Villa,1445,3,3,3,20,Semi-furnished,Bike,3,6277589,1,1
+Guntur,Arundelpet,521273,Apartment,686,2,2,2,10,Semi-furnished,Bike,0,3151496,2,1
+Vijayawada,Bhavanipuram,521366,Independent House,1698,5,5,2,3,Unfurnished,Bike,2,10077765,0,1
+Guntur,Arundelpet,521997,Villa,902,2,2,1,15,Fully furnished,Car,5,5156626,1,0
+Visakhapatnam,MVP Colony,522921,Villa,1561,4,4,2,4,Semi-furnished,Car,2,11578422,1,0
+Vijayawada,Labbipet,520637,Apartment,1012,2,2,1,5,Unfurnished,Car,3,5936202,1,0
+Vijayawada,MG Road,520536,Independent House,1705,4,4,2,5,Unfurnished,Car + Bike,4,12042319,2,0
+Vijayawada,Governorpet,520960,Apartment,1207,2,2,3,8,Fully furnished,Car + Bike,3,7633671,2,0
+Hyderabad,Miyapur,521803,Apartment,1629,3,3,1,5,Fully furnished,Car + Bike,6,12661642,0,0
+Vijayawada,Labbipet,522097,Apartment,1344,3,3,1,8,Fully furnished,Car + Bike,4,7901547,1,0
+Vijayawada,MG Road,522104,Apartment,793,2,2,2,1,Unfurnished,Car + Bike,0,5569570,1,1
+Visakhapatnam,MVP Colony,522405,Plot,1781,5,5,1,5,Fully furnished,None,2,9785821,2,1
+Guntur,Pattabhipuram,521636,Plot,1085,2,2,1,1,Semi-furnished,Bike,2,4479289,2,0
+Guntur,Lakshmipuram,521978,Villa,829,2,2,3,0,Fully furnished,Bike,4,5532071,1,1
+Hyderabad,Kukatpally,520506,Apartment,1403,3,3,2,8,Semi-furnished,Car,1,10034248,1,1
+Vijayawada,Governorpet,520632,Plot,1595,4,4,2,1,Semi-furnished,None,3,9314438,1,0
+Visakhapatnam,MVP Colony,522674,Plot,927,2,2,2,8,Fully furnished,Bike,1,4894208,3,0
+Hyderabad,Gachibowli,522284,Apartment,1532,3,3,3,0,Unfurnished,Car + Bike,0,13158627,2,0
+Vijayawada,Patamata,522301,Apartment,1380,3,3,1,1,Unfurnished,Car,6,7984383,3,0
+Vijayawada,Governorpet,522400,Villa,2114,5,5,2,5,Unfurnished,Car + Bike,0,14891915,1,0
+Hyderabad,Miyapur,521791,Independent House,1416,3,3,1,15,Semi-furnished,None,4,9052625,3,0
+Hyderabad,Gachibowli,521508,Independent House,1354,3,3,2,20,Unfurnished,Bike,0,9442264,1,0
+Visakhapatnam,Dwaraka Nagar,520491,Independent House,1510,3,3,2,5,Unfurnished,Car,0,9807699,2,1
+Visakhapatnam,MVP Colony,521920,Villa,1470,4,4,1,8,Fully furnished,Car + Bike,1,10096711,1,0
+Vijayawada,Governorpet,521306,Apartment,864,2,2,2,20,Unfurnished,None,0,3575068,2,0
+Hyderabad,Madhapur,521393,Apartment,1375,3,3,1,20,Unfurnished,None,3,8824189,3,0
+Hyderabad,Madhapur,521998,Plot,2013,5,5,2,20,Unfurnished,Car,3,10572470,3,0
+Visakhapatnam,Dwaraka Nagar,521418,Independent House,1611,4,4,1,15,Unfurnished,None,6,8938877,2,0
+Visakhapatnam,MVP Colony,520742,Villa,1840,4,4,1,2,Semi-furnished,Bike,1,14265446,1,0
+Visakhapatnam,Gajuwaka,521548,Independent House,748,1,1,3,3,Unfurnished,None,0,4127798,2,0
+Hyderabad,Miyapur,522544,Apartment,770,2,2,3,3,Fully furnished,Car,1,5765011,3,0
+Visakhapatnam,Madhurawada,521907,Independent House,1147,3,3,1,1,Fully furnished,Bike,3,7658991,1,0
+Visakhapatnam,Dwaraka Nagar,520761,Independent House,1480,3,3,1,15,Semi-furnished,Car,2,7627222,0,0
+Visakhapatnam,Madhurawada,520076,Plot,1381,4,4,1,10,Semi-furnished,Car + Bike,1,6432625,2,0
+Guntur,Arundelpet,522163,Independent House,519,2,2,1,8,Semi-furnished,Bike,2,3171268,2,1
+Visakhapatnam,Dwaraka Nagar,520660,Villa,1235,2,2,2,4,Unfurnished,Car + Bike,3,8877817,1,0
+Hyderabad,Gachibowli,520013,Plot,1077,2,2,1,0,Unfurnished,Car,2,8071787,1,1
+Visakhapatnam,Madhurawada,522869,Independent House,1431,4,4,2,15,Fully furnished,Bike,1,7405984,2,0
+Vijayawada,Bhavanipuram,521625,Apartment,1408,3,3,2,1,Unfurnished,None,4,7812779,3,1
+Visakhapatnam,Madhurawada,520214,Apartment,1179,3,3,1,3,Unfurnished,Car,2,6772528,0,0
+Guntur,Arundelpet,521565,Apartment,800,1,1,2,8,Fully furnished,Car + Bike,0,3842835,2,0
+Vijayawada,Benz Circle,521464,Villa,1412,4,4,3,3,Semi-furnished,Car,2,11927880,2,0
+Visakhapatnam,Dwaraka Nagar,521555,Independent House,1383,3,3,1,0,Unfurnished,Bike,0,8911006,1,0
+Guntur,Brodipet,521018,Plot,1960,5,5,2,0,Fully furnished,Car + Bike,1,10287411,3,1
+Visakhapatnam,MVP Colony,521090,Apartment,1308,3,3,1,15,Semi-furnished,Car + Bike,2,6315206,0,1
+Guntur,Arundelpet,522554,Villa,1658,4,4,3,1,Fully furnished,Car,6,10046161,3,0
+Hyderabad,Madhapur,522816,Villa,1613,4,4,1,0,Semi-furnished,Car + Bike,2,17269953,1,1
+Visakhapatnam,MVP Colony,520320,Villa,931,2,2,1,4,Semi-furnished,None,1,6873759,2,0
+Hyderabad,Kukatpally,521946,Independent House,1371,4,4,1,4,Unfurnished,Car,0,11878811,2,0
+Hyderabad,Madhapur,521437,Independent House,1902,5,5,1,10,Semi-furnished,Car,5,16369146,1,0
+Hyderabad,Madhapur,521436,Independent House,2331,5,5,1,2,Unfurnished,Car,5,22077776,1,0
+Visakhapatnam,Gajuwaka,521284,Plot,1019,2,2,2,1,Fully furnished,None,2,4980035,2,0
+Guntur,Brodipet,520396,Apartment,1125,3,3,1,1,Semi-furnished,Bike,1,6212625,2,1
+Visakhapatnam,MVP Colony,521368,Apartment,923,2,2,3,0,Semi-furnished,Bike,1,6335249,3,0
+Hyderabad,Miyapur,522322,Plot,1856,5,5,1,5,Semi-furnished,Car + Bike,0,10886867,2,1
+Hyderabad,Kukatpally,520618,Independent House,2025,5,5,1,1,Semi-furnished,Bike,5,16558197,3,0
+Vijayawada,Governorpet,522687,Villa,1413,2,2,1,15,Unfurnished,Bike,4,7385719,2,0
+Hyderabad,Miyapur,521619,Independent House,1234,3,3,3,4,Fully furnished,Car + Bike,2,9082053,2,0
+Guntur,Lakshmipuram,520816,Villa,1391,3,3,1,15,Fully furnished,Bike,6,7306802,2,0
+Visakhapatnam,Madhurawada,521659,Villa,1408,3,3,1,2,Fully furnished,Car + Bike,2,10025093,3,0
+Guntur,Arundelpet,522764,Villa,1272,3,3,1,1,Fully furnished,Car + Bike,0,8177833,3,0
+Vijayawada,Labbipet,520712,Independent House,1100,3,3,2,0,Semi-furnished,Bike,4,9187360,2,0
+Guntur,Brodipet,522337,Villa,1408,4,4,2,2,Fully furnished,None,2,9275175,3,1
+Vijayawada,Labbipet,522990,Independent House,1380,3,3,2,1,Unfurnished,Car,4,10147469,1,0
+Hyderabad,Kukatpally,521570,Plot,1044,1,1,1,5,Semi-furnished,None,5,6596798,2,0
+Guntur,Arundelpet,522826,Plot,417,1,1,1,4,Semi-furnished,None,2,1971102,3,1
+Visakhapatnam,MVP Colony,520233,Apartment,468,1,1,3,10,Semi-furnished,None,0,2613821,1,0
+Vijayawada,Benz Circle,522433,Villa,1329,2,2,2,20,Semi-furnished,Car,5,7748451,3,1
+Vijayawada,Bhavanipuram,521761,Plot,1657,3,3,3,8,Fully furnished,Bike,5,7521844,1,0
+Hyderabad,Gachibowli,520284,Apartment,1976,5,5,2,15,Unfurnished,Bike,0,13878811,2,0
+Visakhapatnam,Gajuwaka,522907,Plot,1890,5,5,2,4,Unfurnished,Car,5,8705045,0,0
+Vijayawada,MG Road,520598,Villa,2037,5,5,3,2,Semi-furnished,None,4,17915461,3,1
+Vijayawada,Governorpet,521600,Villa,944,2,2,2,10,Fully furnished,Car + Bike,0,6548471,1,0
+Vijayawada,Labbipet,520913,Plot,1236,2,2,2,15,Semi-furnished,Car,4,5289231,0,0
+Hyderabad,Banjara Hills,520226,Plot,1410,3,3,3,20,Fully furnished,Car + Bike,1,8122296,3,1
+Hyderabad,Gachibowli,520604,Plot,1257,2,2,1,20,Unfurnished,Car + Bike,2,6755816,3,0
+Guntur,Brodipet,521317,Villa,621,2,2,1,3,Fully furnished,Bike,4,4441502,1,0
+Visakhapatnam,Gajuwaka,522872,Independent House,1562,3,3,1,0,Semi-furnished,Bike,4,9035054,3,0
+Vijayawada,Labbipet,522900,Villa,1301,3,3,2,0,Fully furnished,Bike,1,10184979,1,0
+Visakhapatnam,MVP Colony,520702,Plot,1378,3,3,1,5,Semi-furnished,Car,6,7977186,1,1
+Vijayawada,Benz Circle,520083,Plot,2034,5,5,1,2,Semi-furnished,None,1,12918067,3,1
+Guntur,Lakshmipuram,520049,Villa,1344,3,3,2,20,Fully furnished,Bike,4,5724841,2,0
+Vijayawada,Governorpet,522273,Plot,894,2,2,1,0,Unfurnished,Bike,4,5369446,1,1
+Vijayawada,Patamata,521383,Villa,1630,4,4,1,1,Fully furnished,Car,0,11769402,0,0
+Hyderabad,Banjara Hills,520967,Villa,1590,4,4,2,4,Unfurnished,None,1,16592183,3,1
+Hyderabad,Kukatpally,521811,Plot,1853,4,4,1,8,Fully furnished,Bike,4,11092521,2,0
+Hyderabad,Gachibowli,522497,Apartment,984,2,2,1,2,Semi-furnished,Bike,0,8624057,2,0
+Hyderabad,Gachibowli,522705,Independent House,1356,3,3,3,3,Unfurnished,Bike,2,11557572,3,0
+Vijayawada,MG Road,521509,Villa,925,2,2,3,3,Unfurnished,None,3,7127614,0,0
+Hyderabad,Banjara Hills,522401,Apartment,1356,3,3,2,10,Fully furnished,None,1,11062256,1,0
+Hyderabad,Banjara Hills,521408,Independent House,964,3,3,1,0,Unfurnished,Bike,6,11215254,3,1
+Vijayawada,Bhavanipuram,521876,Villa,1991,4,4,2,0,Unfurnished,None,6,12427279,1,0
+Vijayawada,MG Road,522203,Independent House,1666,4,4,2,10,Fully furnished,Car,4,11733568,1,0
+Guntur,Brodipet,521340,Apartment,1137,2,2,3,5,Semi-furnished,Car,0,6004862,3,1
+Hyderabad,Banjara Hills,520314,Independent House,1573,5,5,1,3,Fully furnished,None,0,15161005,0,1
+Hyderabad,Banjara Hills,520604,Independent House,1622,4,4,3,2,Fully furnished,Car,2,18196319,1,0
+Visakhapatnam,MVP Colony,521896,Independent House,783,2,2,1,3,Unfurnished,Car + Bike,0,5013769,2,0
+Hyderabad,Madhapur,520471,Apartment,1380,4,4,1,2,Semi-furnished,None,2,10945947,2,1
+Guntur,Lakshmipuram,520024,Plot,1073,3,3,3,0,Semi-furnished,Car + Bike,2,6146573,2,0
+Vijayawada,Bhavanipuram,521319,Independent House,1890,5,5,1,4,Unfurnished,Bike,3,11137894,1,1
+Vijayawada,Labbipet,520056,Villa,1634,3,3,3,20,Semi-furnished,Car,0,7899877,2,0
+Guntur,Lakshmipuram,521589,Villa,966,2,2,1,0,Unfurnished,None,2,5359699,1,1
+Guntur,Pattabhipuram,521737,Apartment,1262,3,3,3,1,Semi-furnished,Car,4,6338001,3,0
+Guntur,Brodipet,520957,Plot,1690,4,4,1,20,Semi-furnished,Bike,5,6324566,2,0
+Hyderabad,Banjara Hills,522754,Plot,936,2,2,2,15,Unfurnished,Bike,5,6099384,0,0
+Vijayawada,Patamata,522967,Independent House,944,1,1,3,15,Fully furnished,Car,5,5228615,2,0
+Visakhapatnam,MVP Colony,520169,Independent House,927,2,2,1,5,Unfurnished,Car,0,6311683,3,0
+Vijayawada,MG Road,521565,Plot,2495,5,5,1,10,Semi-furnished,Bike,2,12696363,1,0
+Hyderabad,Madhapur,520546,Apartment,1610,2,2,2,3,Semi-furnished,Car,6,13804353,2,0
+Vijayawada,MG Road,522957,Independent House,1838,4,4,2,8,Unfurnished,Car,0,12506494,3,0
+Guntur,Arundelpet,520717,Plot,400,1,1,1,15,Semi-furnished,Car + Bike,2,1697047,1,0
+Guntur,Pattabhipuram,521778,Independent House,1321,3,3,3,8,Semi-furnished,Bike,3,6722374,1,0
+Hyderabad,Madhapur,522195,Plot,968,3,3,1,4,Semi-furnished,Bike,2,6768025,3,0
+Guntur,Brodipet,520145,Independent House,1762,4,4,2,5,Semi-furnished,Car + Bike,4,9426737,1,0
+Visakhapatnam,MVP Colony,522714,Independent House,1808,4,4,3,15,Fully furnished,Car + Bike,4,9559764,3,0
+Vijayawada,Benz Circle,522464,Independent House,1480,3,3,2,2,Unfurnished,None,2,10748042,3,0
+Guntur,Lakshmipuram,522153,Apartment,790,2,2,3,10,Semi-furnished,Car + Bike,2,3961395,0,0
+Hyderabad,Madhapur,522068,Villa,1015,2,2,1,15,Fully furnished,None,0,8071545,3,0
+Vijayawada,Bhavanipuram,521260,Villa,1026,2,2,2,2,Fully furnished,Car,1,7345653,3,0
+Vijayawada,Bhavanipuram,522696,Independent House,1081,3,3,1,3,Fully furnished,None,2,6771635,2,0
+Guntur,Pattabhipuram,521100,Independent House,1635,4,4,1,4,Fully furnished,None,6,9159766,0,0
+Hyderabad,Miyapur,522626,Villa,1527,3,3,1,0,Unfurnished,None,2,12569845,1,0
+Hyderabad,Miyapur,522769,Independent House,1749,5,5,2,0,Unfurnished,Car + Bike,0,14346049,1,1
+Guntur,Pattabhipuram,521822,Independent House,972,3,3,3,0,Fully furnished,Bike,0,6139231,1,1
+Visakhapatnam,Dwaraka Nagar,521295,Villa,2080,5,5,3,0,Unfurnished,Bike,4,14451847,2,0
+Guntur,Brodipet,521875,Independent House,1410,3,3,3,15,Semi-furnished,Car + Bike,6,6948953,1,0
+Guntur,Brodipet,521544,Plot,781,1,1,1,8,Unfurnished,Car,6,3794643,3,1
+Vijayawada,Bhavanipuram,520731,Villa,1519,5,5,1,20,Unfurnished,Car,0,7121194,0,0
+Visakhapatnam,MVP Colony,520076,Apartment,1062,3,3,2,2,Fully furnished,None,4,7875915,3,1
+Visakhapatnam,Gajuwaka,521215,Villa,871,2,2,2,2,Unfurnished,Bike,2,5351542,1,0
+Vijayawada,Patamata,522654,Villa,906,2,2,1,20,Semi-furnished,None,0,4988472,2,1
+Guntur,Brodipet,521281,Apartment,1546,3,3,1,15,Fully furnished,Car + Bike,0,6779291,0,0
+Visakhapatnam,Madhurawada,521410,Apartment,1673,4,4,1,5,Semi-furnished,Bike,0,9215197,3,0
+Guntur,Pattabhipuram,521751,Independent House,1639,4,4,1,10,Semi-furnished,Bike,1,8322007,0,1
+Guntur,Lakshmipuram,520011,Plot,1276,3,3,2,1,Fully furnished,Car + Bike,5,6279435,1,0
+Guntur,Brodipet,520743,Plot,1243,3,3,2,20,Fully furnished,None,0,4674441,0,0
+Guntur,Pattabhipuram,522716,Apartment,1101,2,2,1,15,Semi-furnished,Bike,4,4268219,3,0
+Visakhapatnam,MVP Colony,520447,Plot,1672,4,4,1,8,Semi-furnished,None,4,8909653,2,0
+Guntur,Pattabhipuram,521010,Independent House,1253,3,3,3,0,Semi-furnished,None,6,7105077,1,0
+Hyderabad,Madhapur,522837,Villa,602,2,2,1,20,Fully furnished,Car,0,4978470,2,0
+Guntur,Brodipet,521107,Villa,1703,4,4,3,4,Unfurnished,Car + Bike,2,10965283,0,1
+Visakhapatnam,Dwaraka Nagar,520604,Villa,1114,2,2,2,1,Semi-furnished,Bike,0,8346687,2,0
+Visakhapatnam,MVP Colony,521304,Plot,643,1,1,2,2,Fully furnished,None,1,3684381,1,0
+Vijayawada,Governorpet,522818,Plot,729,2,2,2,20,Unfurnished,Car,1,2832201,0,0
+Vijayawada,Bhavanipuram,520271,Independent House,1684,4,4,1,8,Unfurnished,None,1,9102694,3,0
+Visakhapatnam,Dwaraka Nagar,521506,Independent House,1918,4,4,1,3,Semi-furnished,Car,5,11953405,0,0
+Guntur,Brodipet,520327,Plot,1515,4,4,1,4,Unfurnished,None,2,6606492,1,0
+Hyderabad,Banjara Hills,521885,Plot,1037,3,3,1,10,Semi-furnished,Car,0,7881434,2,0
+Vijayawada,Labbipet,520911,Villa,938,2,2,3,8,Semi-furnished,Bike,6,7765692,1,1
+Vijayawada,Bhavanipuram,522795,Independent House,1696,4,4,1,0,Unfurnished,None,0,10090937,1,0
+Hyderabad,Kukatpally,520385,Independent House,738,1,1,1,4,Unfurnished,None,3,5698027,3,0
+Visakhapatnam,Dwaraka Nagar,520038,Apartment,400,1,1,2,0,Unfurnished,Car,0,2562741,0,0
+Vijayawada,Labbipet,520433,Plot,826,2,2,3,15,Unfurnished,Car + Bike,5,4254929,0,1
+Vijayawada,Benz Circle,521026,Apartment,1434,4,4,1,0,Fully furnished,Car + Bike,0,12437282,0,1
+Vijayawada,Governorpet,520964,Independent House,1589,4,4,2,3,Semi-furnished,Car,6,11005129,0,0
+Vijayawada,Labbipet,521406,Villa,861,2,2,1,0,Unfurnished,Bike,0,6693144,0,1
+Vijayawada,Bhavanipuram,521205,Villa,1108,2,2,1,15,Fully furnished,None,1,6053775,2,0
+Visakhapatnam,Gajuwaka,521819,Apartment,1364,2,2,1,5,Semi-furnished,None,1,6282640,2,0
+Vijayawada,Labbipet,520668,Plot,1444,3,3,1,20,Semi-furnished,Car,5,6518245,0,1
+Vijayawada,Bhavanipuram,521451,Apartment,1407,5,5,2,1,Semi-furnished,Car + Bike,5,8788466,3,0
+Vijayawada,Benz Circle,522029,Apartment,1372,3,3,2,2,Fully furnished,None,1,10660154,3,1
+Hyderabad,Madhapur,522944,Independent House,1539,3,3,1,0,Semi-furnished,Car + Bike,4,15014290,2,1
+Hyderabad,Banjara Hills,520566,Apartment,1481,4,4,1,15,Semi-furnished,None,4,10263020,3,0
+Guntur,Lakshmipuram,522581,Independent House,1101,2,2,1,3,Fully furnished,None,0,5762749,1,0
+Guntur,Arundelpet,521530,Villa,962,2,2,2,20,Fully furnished,None,2,4440010,2,0
+Visakhapatnam,MVP Colony,522234,Plot,865,3,3,1,0,Fully furnished,Car + Bike,2,5391893,1,1
+Vijayawada,Labbipet,522289,Villa,1074,2,2,1,3,Unfurnished,None,2,7101096,3,0
+Visakhapatnam,Gajuwaka,522342,Apartment,1865,4,4,2,4,Semi-furnished,None,1,9314440,1,0
+Vijayawada,Governorpet,522939,Villa,765,2,2,1,0,Semi-furnished,Bike,0,5503869,3,1
+Vijayawada,Governorpet,522606,Villa,711,2,2,1,4,Semi-furnished,Car,6,5825137,0,0
+Guntur,Arundelpet,522296,Plot,514,1,1,1,0,Fully furnished,Car,0,2930498,2,1
+Guntur,Lakshmipuram,521137,Independent House,1520,3,3,2,1,Unfurnished,Car,0,8326509,2,0
+Guntur,Lakshmipuram,522820,Plot,1553,4,4,1,4,Semi-furnished,Bike,0,6913324,3,1
+Guntur,Pattabhipuram,520012,Apartment,1419,4,4,1,8,Semi-furnished,Bike,2,6252399,0,0
+Vijayawada,Labbipet,521250,Plot,1393,2,2,1,10,Semi-furnished,Bike,1,7260310,0,0
+Visakhapatnam,Madhurawada,521096,Villa,1647,4,4,3,0,Unfurnished,Car,2,11208564,1,0
+Vijayawada,Benz Circle,522577,Apartment,1486,4,4,2,20,Unfurnished,Bike,3,7784942,2,0
+Visakhapatnam,Gajuwaka,522459,Villa,1128,3,3,1,4,Unfurnished,None,0,7406977,2,1
+Hyderabad,Madhapur,521593,Plot,1707,5,5,1,8,Unfurnished,Car + Bike,5,11820200,3,1
+Guntur,Pattabhipuram,520097,Independent House,1191,2,2,3,3,Fully furnished,Car + Bike,2,7045831,1,0
+Hyderabad,Gachibowli,521537,Apartment,1389,3,3,1,10,Semi-furnished,None,0,10632841,2,0
+Guntur,Lakshmipuram,521255,Independent House,1408,3,3,2,0,Fully furnished,Bike,6,8960640,3,0
+Visakhapatnam,Dwaraka Nagar,522589,Villa,1619,4,4,3,5,Fully furnished,Car + Bike,2,12257558,2,0
+Guntur,Brodipet,520946,Villa,926,2,2,1,10,Unfurnished,None,0,5354789,2,0
+Visakhapatnam,Madhurawada,520999,Apartment,663,2,2,1,4,Semi-furnished,Car,4,4185153,3,0
+Hyderabad,Madhapur,522609,Apartment,1414,3,3,3,0,Fully furnished,Bike,2,12921001,0,1
+Hyderabad,Madhapur,521997,Apartment,1420,4,4,1,0,Unfurnished,Car + Bike,2,12394433,2,0
+Guntur,Lakshmipuram,522882,Apartment,1395,3,3,3,15,Fully furnished,Car + Bike,2,5777200,1,1
+Vijayawada,Patamata,521181,Apartment,1129,2,2,1,1,Semi-furnished,Bike,0,6744632,2,0
+Visakhapatnam,Gajuwaka,522876,Plot,1289,3,3,2,8,Semi-furnished,Car,0,6187050,3,1
+Vijayawada,Patamata,522795,Independent House,1079,3,3,1,3,Fully furnished,Car,0,6904716,1,0
+Guntur,Brodipet,521502,Apartment,1896,5,5,2,2,Fully furnished,Bike,2,11314393,1,0
+Visakhapatnam,MVP Colony,521051,Apartment,1064,2,2,3,5,Semi-furnished,Car + Bike,2,7005310,3,0
+Visakhapatnam,Dwaraka Nagar,521459,Plot,948,2,2,3,8,Fully furnished,None,4,5263068,1,1
+Guntur,Arundelpet,520540,Plot,1302,3,3,1,5,Unfurnished,None,1,5144316,3,1
+Hyderabad,Kukatpally,522697,Plot,1496,3,3,2,1,Semi-furnished,None,2,8720011,2,0
+Visakhapatnam,Madhurawada,521362,Independent House,1695,4,4,3,15,Unfurnished,Bike,3,8211020,2,1
+Visakhapatnam,Gajuwaka,522878,Plot,1438,4,4,1,15,Unfurnished,Car,4,5408147,3,0
+Hyderabad,Gachibowli,520685,Apartment,857,1,1,1,2,Unfurnished,Car,1,7122426,2,0
+Vijayawada,Governorpet,520769,Plot,1330,3,3,1,5,Unfurnished,None,2,6199116,1,0
+Vijayawada,Governorpet,521478,Apartment,2144,5,5,2,15,Fully furnished,Car + Bike,3,10987759,0,1
+Visakhapatnam,Madhurawada,521852,Apartment,1011,3,3,2,2,Semi-furnished,None,4,6525715,1,0
+Vijayawada,Patamata,520874,Villa,1410,4,4,1,0,Semi-furnished,Car,4,10471777,3,0
+Guntur,Brodipet,521923,Plot,803,2,2,2,5,Semi-furnished,None,0,3400682,2,0
+Hyderabad,Gachibowli,520717,Independent House,1431,4,4,1,2,Fully furnished,Bike,5,14054472,1,0
+Guntur,Brodipet,520706,Independent House,1343,3,3,2,10,Fully furnished,Car,2,7852689,1,1
+Visakhapatnam,MVP Colony,522694,Plot,1224,3,3,1,20,Unfurnished,Car + Bike,6,5205683,2,1
+Guntur,Lakshmipuram,520244,Apartment,811,2,2,3,1,Semi-furnished,Car + Bike,6,5376447,3,0
+Hyderabad,Kukatpally,522927,Independent House,1763,4,4,2,5,Fully furnished,Car + Bike,0,15942083,2,1
+Visakhapatnam,Gajuwaka,521996,Villa,1464,3,3,2,8,Unfurnished,Bike,6,6626333,2,1
+Visakhapatnam,Dwaraka Nagar,521433,Apartment,1045,2,2,2,0,Fully furnished,None,5,7402621,2,0
+Visakhapatnam,Gajuwaka,522444,Villa,1790,5,5,2,3,Semi-furnished,None,4,10218971,3,1
+Visakhapatnam,Gajuwaka,520468,Apartment,1626,4,4,1,4,Fully furnished,Car + Bike,0,8937439,3,1
+Guntur,Lakshmipuram,522199,Independent House,1940,4,4,2,5,Fully furnished,Car + Bike,5,10681768,1,0
+Vijayawada,Benz Circle,520550,Apartment,1613,4,4,1,3,Fully furnished,Car,5,13509515,1,0
+Guntur,Lakshmipuram,520055,Independent House,1500,4,4,2,10,Fully furnished,Car + Bike,2,7499834,2,0
+Hyderabad,Miyapur,521913,Independent House,1265,3,3,1,20,Fully furnished,Car,0,7592884,0,0
+Visakhapatnam,Gajuwaka,522845,Villa,1863,4,4,1,2,Unfurnished,Bike,5,9731747,0,0
+Hyderabad,Miyapur,520855,Plot,1828,5,5,1,1,Fully furnished,Car + Bike,1,12722717,0,0
+Hyderabad,Kukatpally,520505,Apartment,1118,2,2,2,1,Fully furnished,Car,0,9166443,3,1
+Vijayawada,Patamata,521258,Plot,1640,3,3,1,5,Fully furnished,Bike,2,8444571,1,0
+Vijayawada,Benz Circle,522291,Plot,1541,3,3,2,10,Fully furnished,Bike,0,8696500,1,0
+Vijayawada,Benz Circle,520449,Villa,1523,4,4,3,20,Fully furnished,Car + Bike,4,10257020,1,0
+Visakhapatnam,Gajuwaka,521220,Apartment,1609,4,4,2,0,Fully furnished,Bike,5,9223163,2,0
+Hyderabad,Banjara Hills,520578,Villa,781,2,2,3,4,Unfurnished,Car + Bike,6,8467618,1,0
+Hyderabad,Madhapur,520847,Villa,525,2,2,2,8,Unfurnished,Bike,0,4725580,1,0
+Hyderabad,Miyapur,521843,Apartment,1005,2,2,1,1,Unfurnished,Car + Bike,2,8286057,0,0
+Hyderabad,Madhapur,522795,Villa,768,2,2,1,0,Fully furnished,Bike,6,8899372,2,1
+Visakhapatnam,Dwaraka Nagar,520427,Villa,786,2,2,1,4,Semi-furnished,Bike,3,4881824,1,0
+Hyderabad,Gachibowli,522153,Plot,1261,3,3,1,8,Unfurnished,None,4,9304432,2,0
+Visakhapatnam,Madhurawada,521204,Independent House,1196,3,3,1,1,Semi-furnished,None,2,8291763,3,0
+Vijayawada,Bhavanipuram,522949,Villa,704,1,1,1,2,Semi-furnished,Bike,0,4150415,1,0
+Visakhapatnam,Gajuwaka,520872,Plot,1101,3,3,1,2,Semi-furnished,None,2,5211356,1,1
+Visakhapatnam,Dwaraka Nagar,522929,Independent House,1096,2,2,1,4,Fully furnished,Bike,6,6731877,0,0
+Visakhapatnam,Dwaraka Nagar,522940,Villa,1993,5,5,1,10,Fully furnished,Car,4,12627486,0,0
+Visakhapatnam,Gajuwaka,521297,Apartment,1652,4,4,2,20,Semi-furnished,Car,3,6019338,1,0
+Hyderabad,Madhapur,520891,Apartment,1873,4,4,2,10,Fully furnished,Car + Bike,3,14716156,1,0
+Vijayawada,MG Road,522823,Independent House,1601,4,4,1,1,Fully furnished,Bike,2,12591028,2,0
+Guntur,Pattabhipuram,522346,Apartment,1008,2,2,1,20,Fully furnished,Car + Bike,2,3707549,2,0
+Vijayawada,Labbipet,520719,Villa,1524,4,4,1,5,Fully furnished,Bike,2,10197272,2,0
+Vijayawada,Patamata,522834,Apartment,1290,3,3,2,4,Semi-furnished,Car + Bike,3,8442448,1,0
+Hyderabad,Miyapur,521716,Independent House,816,3,3,2,4,Unfurnished,Car,1,6280932,2,1
+Guntur,Arundelpet,521849,Independent House,1076,2,2,1,10,Unfurnished,Car + Bike,4,4428681,2,1
+Guntur,Pattabhipuram,521053,Villa,1209,2,2,1,8,Semi-furnished,Bike,4,6505086,1,0
+Vijayawada,Governorpet,522694,Plot,1480,3,3,1,10,Unfurnished,Car,1,6629381,1,0
+Hyderabad,Madhapur,522728,Apartment,1840,4,4,2,1,Unfurnished,None,1,16405634,3,0
+Hyderabad,Gachibowli,522291,Apartment,1062,3,3,3,4,Unfurnished,Car + Bike,3,9890806,1,1
+Hyderabad,Kukatpally,520601,Independent House,400,1,1,1,20,Fully furnished,Car,4,2955632,1,0
+Guntur,Lakshmipuram,521516,Villa,1583,3,3,2,4,Fully furnished,None,5,9338235,2,1
+Vijayawada,Patamata,522266,Independent House,822,2,2,1,0,Semi-furnished,None,6,6568993,1,1
+Guntur,Brodipet,520256,Villa,1609,4,4,1,4,Semi-furnished,Car + Bike,2,9769038,0,1
+Vijayawada,Patamata,522530,Apartment,1776,4,4,2,5,Unfurnished,None,2,9977755,2,0
+Vijayawada,Governorpet,522767,Apartment,980,2,2,1,3,Fully furnished,Bike,6,5872461,1,0
+Visakhapatnam,Gajuwaka,520734,Plot,1232,2,2,1,10,Fully furnished,Car,0,5308498,2,0
+Guntur,Pattabhipuram,521043,Plot,1240,2,2,3,8,Unfurnished,Bike,5,4341975,1,1
+Vijayawada,Patamata,521415,Apartment,1777,5,5,2,20,Semi-furnished,Car,2,7652224,2,0
+Hyderabad,Banjara Hills,522047,Independent House,457,1,1,2,2,Fully furnished,Car,2,5958951,2,1
+Visakhapatnam,Madhurawada,522728,Apartment,1522,5,5,1,5,Fully furnished,Bike,2,8953894,1,0
+Vijayawada,Patamata,520207,Plot,1341,2,2,2,2,Fully furnished,Car,2,7568258,3,0
+Vijayawada,MG Road,522183,Apartment,872,1,1,3,10,Semi-furnished,None,0,5121441,0,0
+Visakhapatnam,Gajuwaka,521521,Apartment,816,3,3,1,10,Unfurnished,Car,5,4381587,3,0
+Vijayawada,Labbipet,522014,Villa,1406,3,3,2,3,Unfurnished,Car + Bike,5,10012662,1,0
+Vijayawada,MG Road,522760,Apartment,1206,2,2,2,15,Fully furnished,Car + Bike,2,6674061,2,0
+Guntur,Brodipet,521473,Plot,1119,2,2,1,3,Unfurnished,None,4,5207568,0,0
+Guntur,Lakshmipuram,521596,Villa,1639,4,4,3,5,Unfurnished,None,2,8637640,3,1
+Hyderabad,Kukatpally,520461,Plot,1103,2,2,2,1,Fully furnished,Car + Bike,2,7523915,1,1
+Hyderabad,Miyapur,521512,Apartment,1860,3,3,1,3,Unfurnished,Car,2,12415354,0,0
+Visakhapatnam,MVP Colony,522124,Apartment,1010,1,1,2,3,Unfurnished,Car + Bike,0,6227809,0,1
+Guntur,Brodipet,521245,Independent House,1588,4,4,2,5,Fully furnished,Bike,4,9198159,2,1
+Hyderabad,Madhapur,520052,Plot,2099,4,4,2,8,Unfurnished,None,2,14024967,0,0
+Vijayawada,Governorpet,522780,Villa,1159,3,3,2,4,Unfurnished,Car,6,8220715,0,0
+Hyderabad,Kukatpally,522179,Independent House,1136,3,3,1,4,Unfurnished,Car + Bike,0,8849541,0,1
+Guntur,Lakshmipuram,520723,Apartment,1199,3,3,1,15,Unfurnished,None,1,4762610,2,0
+Vijayawada,Labbipet,521519,Apartment,1978,6,6,1,0,Semi-furnished,None,1,15443824,1,0
+Visakhapatnam,Dwaraka Nagar,520696,Villa,1385,3,3,1,5,Fully furnished,Car,6,9849760,0,0
+Vijayawada,Patamata,520385,Apartment,1767,5,5,3,10,Semi-furnished,Car + Bike,2,9895538,2,0
+Guntur,Brodipet,520246,Villa,709,2,2,2,20,Fully furnished,Car + Bike,1,3714012,1,0
+Vijayawada,Bhavanipuram,522180,Villa,1751,4,4,1,20,Fully furnished,Car + Bike,2,8642335,2,0
+Vijayawada,Benz Circle,521722,Independent House,1542,4,4,1,20,Unfurnished,Car,1,7433715,2,1
+Vijayawada,Governorpet,522323,Plot,1848,4,4,1,1,Fully furnished,Car,3,11229419,1,0
+Guntur,Lakshmipuram,521335,Plot,1552,3,3,1,2,Semi-furnished,Bike,2,6501843,1,0
+Hyderabad,Kukatpally,521911,Plot,1166,3,3,2,0,Semi-furnished,Bike,1,7608645,2,0
+Hyderabad,Gachibowli,520953,Plot,879,1,1,1,20,Semi-furnished,Car + Bike,3,5027965,0,0
+Guntur,Lakshmipuram,520874,Independent House,1447,4,4,1,1,Semi-furnished,Car + Bike,2,8305615,1,1
+Visakhapatnam,MVP Colony,522946,Plot,1645,4,4,1,3,Unfurnished,Car + Bike,2,9661438,2,0
+Guntur,Pattabhipuram,522937,Independent House,1821,4,4,1,10,Unfurnished,Car,0,7652037,1,1
+Vijayawada,Patamata,520932,Villa,729,3,3,3,1,Unfurnished,Car,6,5632511,1,0
+Hyderabad,Gachibowli,520982,Independent House,1538,3,3,1,3,Semi-furnished,Car + Bike,6,16117078,3,0
+Hyderabad,Banjara Hills,522527,Villa,1590,4,4,2,4,Semi-furnished,None,0,16548809,1,0
+Hyderabad,Miyapur,520815,Plot,1121,2,2,1,3,Semi-furnished,None,1,7223990,2,0
+Visakhapatnam,Gajuwaka,522068,Apartment,1214,2,2,1,5,Semi-furnished,Car + Bike,2,5631893,1,1
+Vijayawada,Patamata,521014,Villa,1358,2,2,1,5,Semi-furnished,Car + Bike,5,9130415,3,0
+Vijayawada,MG Road,522927,Plot,1783,5,5,1,0,Unfurnished,Car + Bike,2,9698466,2,0
+Vijayawada,Bhavanipuram,522380,Independent House,1727,4,4,1,5,Unfurnished,None,1,9680481,1,0
+Hyderabad,Madhapur,521677,Villa,828,3,3,2,4,Semi-furnished,None,0,8722514,1,1
+Guntur,Pattabhipuram,521366,Independent House,1206,3,3,3,15,Unfurnished,Bike,2,4676938,2,0
+Vijayawada,Benz Circle,521630,Plot,902,2,2,2,2,Fully furnished,Car + Bike,6,6618732,1,0
+Guntur,Arundelpet,521413,Villa,1580,3,3,1,8,Semi-furnished,Car,0,9164704,1,0
+Visakhapatnam,Gajuwaka,521982,Villa,1521,3,3,2,20,Unfurnished,None,0,5277550,2,0
+Guntur,Pattabhipuram,522069,Independent House,776,2,2,1,15,Semi-furnished,None,4,3461716,2,0
+Hyderabad,Miyapur,521282,Independent House,1647,4,4,1,10,Unfurnished,Bike,0,12451286,3,0
+Guntur,Pattabhipuram,521190,Apartment,400,1,1,1,4,Unfurnished,Car + Bike,6,2533976,1,0
+Hyderabad,Gachibowli,520575,Villa,1013,2,2,2,3,Fully furnished,Bike,3,11575934,3,1
+Guntur,Brodipet,520343,Plot,1166,2,2,2,15,Fully furnished,Bike,3,4384341,2,0
+Visakhapatnam,Dwaraka Nagar,522341,Apartment,665,2,2,2,8,Semi-furnished,Car,3,4343371,2,1
+Guntur,Arundelpet,520601,Independent House,1171,3,3,1,15,Fully furnished,Bike,2,5839599,2,0
+Vijayawada,Benz Circle,522870,Villa,1221,2,2,1,3,Unfurnished,Car,0,10311039,3,0
+Guntur,Pattabhipuram,520818,Independent House,476,1,1,2,15,Unfurnished,Car + Bike,1,2481931,2,0
+Visakhapatnam,MVP Colony,520397,Apartment,1099,2,2,2,4,Unfurnished,None,0,6710672,2,0
+Visakhapatnam,Dwaraka Nagar,522209,Independent House,892,1,1,2,15,Fully furnished,None,4,4809866,3,1
+Hyderabad,Gachibowli,522398,Apartment,1620,4,4,3,5,Fully furnished,Bike,0,13504892,3,0
+Visakhapatnam,Madhurawada,521702,Villa,1719,4,4,1,15,Semi-furnished,Car + Bike,5,9649681,3,0
+Guntur,Brodipet,522797,Villa,1901,4,4,3,2,Unfurnished,None,2,12863504,1,1
+Guntur,Arundelpet,521987,Apartment,1623,4,4,3,1,Semi-furnished,Car + Bike,6,8959331,3,0
+Vijayawada,Bhavanipuram,520462,Plot,1359,4,4,1,8,Fully furnished,Bike,3,6233824,0,0
+Hyderabad,Kukatpally,520447,Villa,1566,4,4,3,1,Semi-furnished,None,6,15409297,1,0
+Visakhapatnam,MVP Colony,521401,Apartment,1478,3,3,1,8,Fully furnished,Car,0,9105711,2,0
+Visakhapatnam,MVP Colony,520640,Villa,1626,3,3,2,5,Unfurnished,Car + Bike,1,10769871,2,0
+Vijayawada,Bhavanipuram,521174,Independent House,1402,4,4,1,3,Unfurnished,Car,4,9129651,2,0
+Visakhapatnam,Gajuwaka,520621,Independent House,1501,3,3,1,0,Semi-furnished,None,6,8148636,2,0
+Hyderabad,Miyapur,521672,Plot,482,2,2,1,10,Semi-furnished,Car + Bike,1,3146927,2,0
+Vijayawada,Patamata,522116,Plot,1766,4,4,1,20,Fully furnished,Car + Bike,0,6863516,2,1
+Visakhapatnam,Dwaraka Nagar,521384,Plot,1572,3,3,1,20,Fully furnished,Bike,0,6502540,2,0
+Visakhapatnam,Madhurawada,520554,Villa,1385,3,3,1,1,Fully furnished,None,0,9740794,2,0
+Guntur,Brodipet,520275,Plot,2038,5,5,2,1,Unfurnished,Bike,0,9595524,3,1
+Hyderabad,Gachibowli,522588,Villa,712,1,1,2,3,Fully furnished,Bike,2,7460455,3,0
+Vijayawada,Patamata,522241,Plot,1089,2,2,1,10,Unfurnished,Car + Bike,1,4707432,0,0
+Guntur,Arundelpet,522560,Apartment,1176,3,3,2,15,Unfurnished,None,6,5561551,2,1
+Visakhapatnam,Madhurawada,520686,Independent House,1533,4,4,1,10,Semi-furnished,Car + Bike,1,8569772,0,0
+Hyderabad,Kukatpally,521349,Apartment,1622,4,4,3,5,Fully furnished,Car,3,12112019,1,0
+Vijayawada,Patamata,522216,Plot,1213,3,3,3,10,Fully furnished,Car,3,6497835,3,0
+Guntur,Brodipet,522410,Apartment,2274,6,6,1,5,Fully furnished,None,6,12335963,1,0
+Guntur,Pattabhipuram,521776,Villa,2058,5,5,1,10,Semi-furnished,Car + Bike,2,10024309,1,0
+Guntur,Brodipet,521852,Independent House,1868,4,4,3,4,Unfurnished,Bike,6,11278224,2,0
+Visakhapatnam,Gajuwaka,520360,Plot,1610,4,4,1,3,Semi-furnished,Car,6,7856624,3,1
+Visakhapatnam,Dwaraka Nagar,521946,Villa,400,1,1,1,4,Unfurnished,Car + Bike,0,2828422,2,0
+Visakhapatnam,Madhurawada,522598,Villa,1365,3,3,1,3,Semi-furnished,Car + Bike,2,9650167,2,1
+Guntur,Pattabhipuram,520441,Plot,1774,4,4,2,1,Unfurnished,None,3,7187339,2,0
+Hyderabad,Kukatpally,520529,Plot,1066,3,3,1,10,Unfurnished,Bike,0,5750386,1,1
+Visakhapatnam,MVP Colony,521467,Apartment,809,2,2,1,10,Fully furnished,None,5,5258541,2,0
+Guntur,Arundelpet,521606,Villa,1463,4,4,1,2,Fully furnished,Bike,0,8553453,1,0
+Vijayawada,Labbipet,522670,Villa,715,1,1,2,4,Semi-furnished,Bike,3,6005484,1,1
+Guntur,Brodipet,520246,Villa,1544,4,4,1,3,Unfurnished,None,2,8553194,1,1
+Visakhapatnam,MVP Colony,521747,Independent House,1490,3,3,1,0,Semi-furnished,Car,4,10802974,0,0
+Vijayawada,Governorpet,520168,Plot,2726,6,6,3,4,Semi-furnished,Car + Bike,4,17067720,1,0
+Visakhapatnam,Dwaraka Nagar,520071,Villa,1220,3,3,1,2,Fully furnished,None,4,9602167,2,0
+Guntur,Pattabhipuram,520697,Villa,833,3,3,2,4,Semi-furnished,None,4,5149808,1,1
+Guntur,Lakshmipuram,522518,Plot,1245,2,2,1,0,Fully furnished,Bike,0,5427075,3,0
+Vijayawada,Patamata,521671,Plot,1366,3,3,1,5,Unfurnished,Car + Bike,0,6778246,2,1
+Guntur,Arundelpet,521850,Independent House,1057,3,3,1,15,Unfurnished,Car + Bike,2,4607002,2,0
+Vijayawada,MG Road,521829,Plot,1599,3,3,1,5,Unfurnished,Car + Bike,3,8755163,2,1
+Guntur,Arundelpet,520160,Independent House,1251,3,3,3,3,Unfurnished,Car,6,7257158,1,0
+Vijayawada,Bhavanipuram,522079,Plot,1464,4,4,3,5,Fully furnished,Car + Bike,6,7282877,2,0
+Hyderabad,Madhapur,522052,Apartment,1885,3,3,1,3,Unfurnished,None,1,13222816,2,0
+Vijayawada,Bhavanipuram,522311,Apartment,1646,4,4,2,5,Fully furnished,Car + Bike,2,8975183,1,0
+Visakhapatnam,Gajuwaka,522559,Plot,1218,3,3,1,8,Unfurnished,Car + Bike,2,5232409,2,1
+Visakhapatnam,MVP Colony,522667,Apartment,1556,3,3,2,0,Fully furnished,Bike,0,9996418,3,0
+Hyderabad,Banjara Hills,520869,Apartment,1445,3,3,3,1,Unfurnished,Bike,1,11500750,2,0
+Visakhapatnam,MVP Colony,522513,Plot,1441,3,3,1,3,Semi-furnished,None,0,7524364,3,0
+Visakhapatnam,Gajuwaka,522850,Plot,643,1,1,2,1,Unfurnished,None,6,3233095,1,0
+Guntur,Brodipet,522023,Apartment,1236,4,4,1,15,Semi-furnished,Car,6,5765225,1,0
+Visakhapatnam,Madhurawada,520963,Plot,898,1,1,1,20,Fully furnished,Car,0,2857719,1,0
+Hyderabad,Madhapur,522207,Apartment,2160,5,5,2,20,Fully furnished,Car + Bike,5,15231562,2,0
+Hyderabad,Gachibowli,521794,Independent House,1758,4,4,1,1,Unfurnished,Car,4,17983351,0,0
+Guntur,Pattabhipuram,522883,Independent House,1875,4,4,1,20,Fully furnished,Bike,2,6820240,0,0
+Hyderabad,Banjara Hills,520849,Independent House,1555,4,4,1,10,Semi-furnished,Car + Bike,0,14839082,3,0
+Visakhapatnam,Dwaraka Nagar,521314,Independent House,445,1,1,1,15,Fully furnished,Car + Bike,3,3019711,2,0
+Visakhapatnam,Madhurawada,521643,Independent House,1586,4,4,2,10,Unfurnished,Car + Bike,4,8969894,1,0
+Hyderabad,Gachibowli,522654,Apartment,1516,4,4,1,10,Fully furnished,Car + Bike,2,12589815,1,1
+Guntur,Lakshmipuram,520064,Villa,1657,4,4,1,3,Unfurnished,Car + Bike,1,9413889,2,0
+Visakhapatnam,Dwaraka Nagar,521960,Villa,1251,3,3,2,2,Semi-furnished,None,1,8956411,1,0
+Hyderabad,Madhapur,522839,Plot,400,1,1,1,0,Unfurnished,Car,2,3350238,0,1
+Guntur,Arundelpet,521475,Plot,1395,3,3,1,20,Unfurnished,Car + Bike,4,4232521,1,0
+Visakhapatnam,Gajuwaka,520454,Apartment,1515,3,3,1,0,Semi-furnished,None,1,7848341,2,0
+Vijayawada,Labbipet,521421,Independent House,615,1,1,1,8,Semi-furnished,Car,4,4542219,0,1
+Vijayawada,Labbipet,520547,Independent House,1117,1,1,1,0,Semi-furnished,Car + Bike,0,7449745,3,0
+Vijayawada,MG Road,520872,Independent House,1988,4,4,2,3,Fully furnished,Car,0,15451306,0,0
+Visakhapatnam,Gajuwaka,520573,Apartment,961,3,3,2,0,Semi-furnished,Bike,5,5784967,3,0
+Hyderabad,Gachibowli,520307,Apartment,997,2,2,2,1,Unfurnished,Bike,2,9216657,2,0
+Hyderabad,Miyapur,521000,Apartment,1011,3,3,3,4,Semi-furnished,Car + Bike,5,8021331,0,0
+Hyderabad,Banjara Hills,521616,Plot,1522,3,3,2,4,Semi-furnished,Car,0,10665137,1,0
+Visakhapatnam,Madhurawada,520332,Independent House,2029,4,4,1,5,Semi-furnished,Car,6,13040465,2,0
+Guntur,Arundelpet,522057,Villa,1511,4,4,3,2,Semi-furnished,Bike,0,9069145,0,0
+Visakhapatnam,Madhurawada,520629,Independent House,1489,3,3,1,0,Fully furnished,Bike,6,11061431,1,1
+Visakhapatnam,Gajuwaka,521957,Villa,639,2,2,2,4,Fully furnished,Car + Bike,0,4402898,2,0
+Guntur,Arundelpet,522349,Plot,1419,4,4,1,0,Unfurnished,None,2,7235775,1,1
+Vijayawada,Benz Circle,521870,Independent House,1642,4,4,2,15,Unfurnished,Car,1,9683100,0,0
+Vijayawada,Governorpet,521528,Apartment,1548,4,4,1,3,Semi-furnished,Car,6,10585688,3,0
+Guntur,Pattabhipuram,522922,Villa,1634,4,4,2,15,Fully furnished,Bike,2,8180243,2,0
+Hyderabad,Kukatpally,521080,Apartment,1649,4,4,2,15,Unfurnished,Car + Bike,0,10643766,2,0
+Vijayawada,MG Road,521642,Independent House,1228,3,3,3,2,Fully furnished,Bike,2,9726803,2,0
+Vijayawada,Benz Circle,520456,Plot,955,3,3,3,5,Unfurnished,Bike,0,5829768,2,0
+Hyderabad,Miyapur,522537,Apartment,1729,3,3,3,3,Semi-furnished,Bike,4,12330633,2,0
+Vijayawada,Labbipet,521305,Plot,1318,3,3,3,5,Semi-furnished,Car + Bike,4,7273183,2,0
+Visakhapatnam,MVP Colony,522739,Plot,466,2,2,1,5,Fully furnished,Bike,2,2847956,2,0
+Guntur,Lakshmipuram,521818,Plot,1110,2,2,1,1,Unfurnished,Bike,6,5076294,2,0
+Vijayawada,Patamata,521987,Plot,1025,1,1,2,4,Semi-furnished,None,3,4705325,1,0
+Hyderabad,Banjara Hills,520441,Apartment,2271,6,6,2,4,Unfurnished,Car + Bike,0,19605209,1,0
+Visakhapatnam,Madhurawada,521175,Plot,1918,5,5,2,0,Unfurnished,Car,0,10685184,2,0
+Vijayawada,Patamata,520335,Plot,1134,3,3,1,10,Unfurnished,Car + Bike,2,5617364,2,1
+Hyderabad,Madhapur,522922,Plot,2411,5,5,3,20,Fully furnished,Car,2,14385638,2,1
+Vijayawada,Patamata,521517,Apartment,1016,3,3,1,5,Semi-furnished,Bike,5,5700454,1,0
+Hyderabad,Miyapur,522847,Independent House,1312,3,3,2,1,Fully furnished,Bike,2,12579857,1,1
+Hyderabad,Gachibowli,520042,Villa,1715,3,3,3,8,Unfurnished,Car,0,15998809,2,0
+Guntur,Brodipet,520864,Apartment,1540,3,3,1,4,Unfurnished,Car + Bike,4,8248316,2,0
+Visakhapatnam,Gajuwaka,521156,Villa,856,2,2,1,3,Unfurnished,Car,3,5111548,0,1
+Hyderabad,Kukatpally,521134,Independent House,1208,3,3,3,10,Semi-furnished,None,2,8666146,3,0
+Vijayawada,Patamata,521792,Villa,1546,3,3,1,0,Fully furnished,Car + Bike,0,11614522,0,0
+Guntur,Lakshmipuram,522156,Villa,1794,4,4,2,10,Semi-furnished,None,0,9207137,0,0
+Visakhapatnam,Gajuwaka,521402,Independent House,728,2,2,2,8,Unfurnished,Car + Bike,5,4645365,2,0
+Guntur,Arundelpet,522767,Independent House,1381,4,4,1,8,Unfurnished,Bike,5,7517829,2,0
+Guntur,Arundelpet,522791,Villa,1207,3,3,3,3,Semi-furnished,Car,4,8284224,2,0
+Visakhapatnam,Gajuwaka,520902,Villa,1515,3,3,1,10,Fully furnished,Car,3,8984161,3,0
+Vijayawada,Governorpet,522609,Plot,1147,3,3,3,3,Unfurnished,Car,0,6150269,2,0
+Hyderabad,Banjara Hills,520023,Villa,1427,3,3,1,5,Semi-furnished,Car,2,13739608,0,0
+Vijayawada,Patamata,521448,Villa,1138,2,2,1,1,Semi-furnished,Car,2,8365929,2,0
+Hyderabad,Gachibowli,521254,Plot,1486,4,4,2,10,Semi-furnished,Bike,5,9594751,0,1
+Guntur,Brodipet,522094,Villa,1224,3,3,2,15,Semi-furnished,Car + Bike,2,6378701,1,0
+Hyderabad,Miyapur,521332,Plot,1083,2,2,2,1,Fully furnished,Car + Bike,6,7706026,2,0
+Hyderabad,Banjara Hills,520820,Plot,1531,3,3,2,5,Fully furnished,None,6,13399374,2,0
+Hyderabad,Banjara Hills,521032,Villa,1667,4,4,1,3,Fully furnished,None,0,17151459,3,0
+Vijayawada,Patamata,521830,Independent House,1375,4,4,1,8,Semi-furnished,Car,5,8486249,1,0
+Guntur,Lakshmipuram,522143,Independent House,697,1,1,2,2,Fully furnished,Car,2,4563871,0,0
+Guntur,Pattabhipuram,521835,Apartment,1443,4,4,2,2,Fully furnished,Car,0,7746582,1,1
+Guntur,Lakshmipuram,521460,Independent House,1564,4,4,1,8,Fully furnished,Car + Bike,2,8552847,0,0
+Hyderabad,Miyapur,521615,Independent House,1478,4,4,2,3,Unfurnished,None,0,12108908,1,0
+Vijayawada,Patamata,522228,Apartment,1489,4,4,1,15,Unfurnished,Car,0,7657553,2,0
+Visakhapatnam,Dwaraka Nagar,520428,Plot,1797,5,5,1,10,Unfurnished,None,4,8454058,1,0
+Visakhapatnam,Madhurawada,520896,Villa,869,2,2,1,3,Semi-furnished,None,6,6292750,1,0
+Guntur,Arundelpet,521549,Independent House,1258,3,3,1,8,Fully furnished,None,2,7713579,0,0
+Vijayawada,Labbipet,520873,Independent House,1821,4,4,1,20,Fully furnished,None,2,10829200,1,1
+Hyderabad,Miyapur,521953,Apartment,1194,3,3,1,8,Unfurnished,Bike,2,8394934,0,1
+Vijayawada,Bhavanipuram,522498,Villa,1399,3,3,1,5,Fully furnished,None,3,8923164,2,0
+Guntur,Arundelpet,522386,Independent House,1970,5,5,3,20,Semi-furnished,None,6,8478330,1,1
+Visakhapatnam,Gajuwaka,522081,Apartment,1392,3,3,1,10,Semi-furnished,Car + Bike,2,6130233,2,0
+Guntur,Brodipet,521685,Independent House,1676,4,4,1,0,Unfurnished,Car,2,9513504,1,0
+Guntur,Arundelpet,520588,Apartment,1460,3,3,2,15,Semi-furnished,Bike,3,5710149,2,0
+Hyderabad,Banjara Hills,520508,Plot,1435,5,5,1,8,Fully furnished,Bike,5,10848681,0,0
+Vijayawada,Bhavanipuram,521939,Independent House,1010,2,2,2,8,Semi-furnished,Bike,5,5291656,1,1
+Hyderabad,Gachibowli,520681,Plot,901,3,3,2,4,Fully furnished,None,3,6798095,2,0
+Visakhapatnam,Gajuwaka,521546,Villa,1372,3,3,1,2,Semi-furnished,None,1,7867241,3,0
+Vijayawada,Governorpet,520169,Plot,1454,5,5,2,3,Semi-furnished,Bike,1,8585311,0,1
+Guntur,Pattabhipuram,522978,Plot,805,2,2,2,15,Fully furnished,Car,0,3011186,1,0
+Visakhapatnam,Dwaraka Nagar,522767,Plot,1889,5,5,2,0,Unfurnished,Bike,4,10086499,2,0
+Hyderabad,Kukatpally,522781,Villa,2260,5,5,3,4,Unfurnished,Bike,3,18614146,2,0
+Vijayawada,Benz Circle,521936,Independent House,1454,4,4,3,10,Fully furnished,Car,2,10566293,1,0
+Visakhapatnam,Madhurawada,521170,Independent House,1034,3,3,3,15,Fully furnished,None,3,6101458,2,0
+Hyderabad,Madhapur,520142,Independent House,1198,3,3,3,15,Unfurnished,None,2,8614414,2,0
+Guntur,Lakshmipuram,521534,Plot,1178,2,2,1,8,Fully furnished,Bike,0,4429585,3,1
+Hyderabad,Kukatpally,520435,Independent House,1622,4,4,1,3,Unfurnished,Car,0,12803113,2,0
+Visakhapatnam,MVP Colony,522099,Independent House,989,2,2,1,20,Unfurnished,Bike,0,4431985,2,0
+Hyderabad,Kukatpally,520836,Villa,1186,4,4,3,10,Fully furnished,Car,0,10101998,1,0
+Vijayawada,Benz Circle,521562,Villa,1610,4,4,2,10,Fully furnished,Car,6,13190121,0,0
+Vijayawada,Benz Circle,521227,Apartment,1647,4,4,2,20,Fully furnished,Bike,3,10057218,2,1
+Hyderabad,Madhapur,521384,Villa,1046,3,3,2,4,Semi-furnished,None,3,11247304,1,1
+Vijayawada,Benz Circle,522516,Apartment,1077,3,3,2,5,Fully furnished,Car + Bike,2,7590340,0,0
+Hyderabad,Kukatpally,520475,Villa,1003,2,2,3,3,Fully furnished,Bike,4,10582601,2,1
+Vijayawada,Governorpet,520610,Villa,991,3,3,2,5,Semi-furnished,Bike,3,7514600,2,0
+Guntur,Arundelpet,521069,Villa,1412,3,3,1,8,Unfurnished,Bike,0,7051069,2,0
+Visakhapatnam,Madhurawada,522491,Villa,967,2,2,1,4,Fully furnished,Bike,6,6967638,3,1
+Hyderabad,Banjara Hills,521357,Plot,1326,3,3,2,20,Semi-furnished,None,0,7291815,1,0
+Visakhapatnam,Dwaraka Nagar,522085,Independent House,1666,4,4,2,2,Fully furnished,None,2,11998540,1,1
+Guntur,Brodipet,521232,Plot,1348,4,4,3,8,Semi-furnished,Car + Bike,5,6004729,2,0
+Hyderabad,Banjara Hills,521372,Independent House,998,3,3,2,4,Semi-furnished,Car + Bike,2,11011844,0,0
+Hyderabad,Kukatpally,522192,Villa,998,3,3,1,1,Unfurnished,None,5,9846434,1,1
+Guntur,Lakshmipuram,521405,Apartment,875,2,2,2,3,Fully furnished,Bike,5,5272829,1,0
+Hyderabad,Madhapur,522166,Independent House,1389,4,4,2,15,Fully furnished,Car + Bike,5,10954898,0,0
+Guntur,Lakshmipuram,521001,Villa,1090,2,2,2,8,Fully furnished,Bike,6,6854069,1,0
+Visakhapatnam,Madhurawada,521730,Independent House,787,2,2,2,1,Semi-furnished,Car + Bike,0,5464928,1,0
+Guntur,Pattabhipuram,521411,Plot,1425,4,4,1,3,Semi-furnished,Car + Bike,0,5985786,0,0
+Visakhapatnam,Dwaraka Nagar,520431,Plot,1802,4,4,3,1,Fully furnished,None,5,9863525,1,0
+Visakhapatnam,Gajuwaka,522338,Plot,1087,3,3,1,3,Semi-furnished,Bike,5,5407470,2,1
+Visakhapatnam,Madhurawada,521835,Apartment,1542,3,3,1,4,Semi-furnished,Car + Bike,4,8837999,1,0
+Guntur,Lakshmipuram,520312,Plot,1836,4,4,3,3,Unfurnished,Bike,5,7802850,2,1
+Visakhapatnam,Dwaraka Nagar,521693,Plot,1190,3,3,2,15,Semi-furnished,Bike,2,4775715,0,0
+Hyderabad,Kukatpally,521862,Apartment,1560,3,3,2,8,Unfurnished,None,2,10809592,1,0
+Visakhapatnam,Madhurawada,521807,Apartment,2006,5,5,2,2,Semi-furnished,Car + Bike,3,12087331,2,1
+Hyderabad,Madhapur,520084,Plot,837,1,1,1,15,Semi-furnished,Bike,6,5030403,1,0
+Hyderabad,Miyapur,520318,Villa,516,1,1,1,0,Unfurnished,Bike,0,4147023,3,0
+Guntur,Pattabhipuram,521669,Villa,2092,5,5,2,5,Fully furnished,Bike,2,11148242,1,0
+Vijayawada,Labbipet,520192,Villa,1568,4,4,1,2,Fully furnished,None,2,11954014,2,0
+Guntur,Pattabhipuram,521574,Independent House,1346,3,3,1,3,Unfurnished,Car,6,7535856,2,0
+Hyderabad,Miyapur,521551,Villa,791,2,2,3,15,Fully furnished,Car,3,6163464,2,1
+Hyderabad,Gachibowli,521213,Villa,1838,4,4,1,1,Semi-furnished,Car,0,19233691,0,0
+Vijayawada,Labbipet,520079,Plot,607,1,1,2,0,Semi-furnished,Car + Bike,2,3749702,1,1
+Guntur,Brodipet,521330,Plot,400,1,1,1,1,Fully furnished,Bike,5,2427951,1,0
+Guntur,Lakshmipuram,520493,Apartment,983,3,3,2,2,Semi-furnished,Bike,2,5226554,1,0
+Guntur,Pattabhipuram,522718,Plot,1045,3,3,2,0,Semi-furnished,None,0,4794191,1,0
+Guntur,Pattabhipuram,522228,Plot,1178,3,3,1,2,Fully furnished,None,4,5031700,2,1
+Guntur,Lakshmipuram,521964,Plot,2085,5,5,2,10,Unfurnished,Car,0,7111442,2,0
+Hyderabad,Banjara Hills,522225,Independent House,1129,4,4,1,1,Fully furnished,Car + Bike,2,12189085,1,0
+Guntur,Lakshmipuram,521244,Villa,998,3,3,2,8,Semi-furnished,None,3,5444383,1,1
+Guntur,Brodipet,521531,Independent House,1023,2,2,1,0,Semi-furnished,Car,0,6304062,1,0
+Vijayawada,Governorpet,521474,Plot,1091,3,3,1,1,Unfurnished,Car,2,5998166,1,0
+Hyderabad,Madhapur,521963,Independent House,2122,6,6,1,5,Fully furnished,None,3,21418058,1,0
+Guntur,Arundelpet,522837,Independent House,1702,4,4,3,20,Semi-furnished,Bike,6,7597462,2,0
+Hyderabad,Banjara Hills,521785,Villa,1831,5,5,1,10,Unfurnished,Car,2,17395032,0,0
+Visakhapatnam,MVP Colony,520579,Villa,1264,3,3,1,0,Semi-furnished,Car,4,10501848,3,0
+Hyderabad,Gachibowli,521278,Villa,2205,5,5,1,15,Fully furnished,Car,2,18687921,2,0
+Visakhapatnam,Gajuwaka,520193,Independent House,1633,4,4,1,2,Unfurnished,None,0,8358075,0,0
+Hyderabad,Kukatpally,521772,Plot,2018,5,5,3,5,Semi-furnished,Car + Bike,2,14402785,1,0
+Visakhapatnam,MVP Colony,522913,Plot,1628,4,4,1,4,Unfurnished,Bike,5,8981819,1,0
+Vijayawada,Benz Circle,522513,Apartment,1807,3,3,2,1,Unfurnished,Car,4,11671855,2,0
+Vijayawada,Patamata,522575,Villa,1620,5,5,2,3,Fully furnished,Bike,0,12537772,2,0
+Guntur,Lakshmipuram,521289,Apartment,1005,3,3,2,2,Unfurnished,Car,5,5175181,2,0
+Visakhapatnam,Dwaraka Nagar,520783,Villa,400,2,2,2,8,Unfurnished,Car + Bike,1,3124713,1,1
+Guntur,Arundelpet,520387,Plot,1294,3,3,3,2,Fully furnished,None,1,6345340,2,0
+Visakhapatnam,Dwaraka Nagar,522197,Apartment,1750,4,4,1,10,Unfurnished,Car + Bike,2,8902017,2,0
+Vijayawada,Governorpet,522616,Villa,1205,3,3,1,5,Unfurnished,Bike,0,7530723,1,0
+Hyderabad,Madhapur,521079,Plot,458,2,2,3,8,Unfurnished,Bike,2,3405533,0,0
+Vijayawada,Governorpet,521419,Villa,1376,3,3,2,1,Fully furnished,Car + Bike,2,11751833,2,0
+Guntur,Lakshmipuram,520344,Villa,1848,3,3,3,0,Unfurnished,Car,0,10451242,2,0
+Hyderabad,Madhapur,521439,Independent House,2246,6,6,3,15,Fully furnished,Bike,1,18001208,0,1
+Guntur,Pattabhipuram,520904,Plot,1913,5,5,1,5,Fully furnished,None,2,7272281,0,1
+Hyderabad,Banjara Hills,521110,Apartment,1290,2,2,1,3,Unfurnished,None,0,10931968,1,0
+Guntur,Brodipet,522485,Apartment,1274,3,3,2,3,Semi-furnished,Bike,4,7007621,2,0
+Vijayawada,Benz Circle,522204,Plot,1022,3,3,1,0,Unfurnished,Bike,4,6837680,3,0
+Vijayawada,MG Road,520214,Villa,1406,3,3,1,2,Fully furnished,Car,2,11928990,1,1
+Visakhapatnam,Dwaraka Nagar,520987,Villa,2455,6,6,1,5,Fully furnished,None,2,17312090,3,0
+Visakhapatnam,MVP Colony,522568,Apartment,1833,4,4,1,15,Unfurnished,Bike,1,9099286,0,0
+Guntur,Lakshmipuram,522287,Villa,1585,3,3,2,4,Semi-furnished,Car + Bike,4,9522854,2,0
+Visakhapatnam,Gajuwaka,522867,Villa,1842,4,4,2,2,Fully furnished,Bike,0,10735051,3,1
+Guntur,Arundelpet,522902,Apartment,1256,3,3,2,1,Semi-furnished,Car,2,6881001,1,0
+Vijayawada,Labbipet,522382,Independent House,1733,4,4,1,5,Unfurnished,Bike,2,11241313,2,0
+Guntur,Arundelpet,520361,Villa,1196,3,3,2,10,Semi-furnished,Car,5,6361554,1,0
+Vijayawada,Labbipet,521058,Apartment,2291,6,6,2,4,Unfurnished,None,0,14261747,1,0
+Visakhapatnam,Gajuwaka,522716,Apartment,1266,3,3,2,3,Unfurnished,None,0,5785321,1,0
+Visakhapatnam,Gajuwaka,522828,Villa,1120,4,4,1,3,Fully furnished,None,1,7238771,3,0
+Vijayawada,Patamata,520079,Independent House,1003,3,3,2,2,Fully furnished,Car + Bike,4,7523623,1,0
+Guntur,Lakshmipuram,520241,Villa,1201,2,2,3,0,Semi-furnished,Car + Bike,0,7088215,1,1
+Hyderabad,Madhapur,522828,Independent House,897,2,2,2,0,Semi-furnished,Bike,1,8677321,2,0
+Vijayawada,MG Road,520915,Independent House,785,1,1,1,3,Semi-furnished,Car,0,5368305,2,1
+Hyderabad,Miyapur,520295,Apartment,2215,5,5,1,2,Fully furnished,Car + Bike,5,18338075,1,0
+Vijayawada,MG Road,522126,Apartment,1235,3,3,1,3,Semi-furnished,Bike,2,8221731,0,0
+Vijayawada,Patamata,521546,Plot,1673,5,5,1,20,Unfurnished,Car,2,6934148,0,0
+Vijayawada,Benz Circle,521649,Apartment,1137,2,2,2,15,Fully furnished,None,0,6322609,0,0
+Hyderabad,Madhapur,520039,Plot,1441,4,4,1,5,Fully furnished,None,0,11425239,1,0
+Vijayawada,Benz Circle,520270,Plot,1324,3,3,1,4,Semi-furnished,Car + Bike,2,7495225,2,0
+Vijayawada,Benz Circle,520983,Plot,560,2,2,1,20,Fully furnished,None,2,2959489,2,0
+Visakhapatnam,Dwaraka Nagar,520156,Plot,1521,4,4,2,10,Unfurnished,None,4,6900438,3,0
+Guntur,Brodipet,520308,Villa,690,1,1,2,10,Fully furnished,Car + Bike,1,4304742,1,0
+Hyderabad,Miyapur,520161,Apartment,1394,3,3,1,20,Unfurnished,Car + Bike,1,6362134,1,0
+Hyderabad,Miyapur,521274,Apartment,1789,4,4,3,20,Semi-furnished,Bike,0,8950045,0,0
+Hyderabad,Madhapur,520285,Independent House,1303,2,2,3,2,Fully furnished,Car,2,11644027,2,0
+Hyderabad,Banjara Hills,521551,Villa,1400,3,3,1,10,Fully furnished,Car + Bike,5,14917537,0,0
+Guntur,Pattabhipuram,520434,Independent House,1214,4,4,1,15,Fully furnished,Bike,0,5515398,0,1
+Vijayawada,Labbipet,520527,Plot,1604,4,4,1,3,Semi-furnished,Car + Bike,4,9268095,2,0
+Guntur,Lakshmipuram,522945,Apartment,461,1,1,1,5,Semi-furnished,Car + Bike,1,2421139,2,0
+Visakhapatnam,Gajuwaka,522974,Apartment,1388,4,4,1,10,Fully furnished,Car,1,6945262,1,0
+Guntur,Arundelpet,521266,Independent House,1447,4,4,1,8,Fully furnished,Car,2,6073417,2,0
+Visakhapatnam,MVP Colony,521140,Plot,2350,6,6,2,5,Fully furnished,None,2,12070086,2,0
+Visakhapatnam,Dwaraka Nagar,521267,Villa,1368,3,3,1,3,Fully furnished,None,2,9837253,3,0
+Visakhapatnam,Dwaraka Nagar,522134,Apartment,1432,4,4,1,4,Semi-furnished,None,1,9368100,3,0
+Visakhapatnam,Madhurawada,521490,Apartment,1008,2,2,1,8,Semi-furnished,None,4,5418184,0,1
+Guntur,Pattabhipuram,520897,Plot,1609,4,4,1,15,Semi-furnished,Car + Bike,0,6080300,3,1
+Guntur,Arundelpet,522286,Villa,1150,3,3,1,1,Fully furnished,None,1,6377410,2,0
+Guntur,Arundelpet,522959,Apartment,1453,4,4,1,20,Fully furnished,None,6,6467734,2,1
+Hyderabad,Gachibowli,521806,Independent House,1390,3,3,1,3,Unfurnished,Car,1,13747917,0,0
+Vijayawada,Labbipet,520601,Apartment,841,2,2,1,0,Fully furnished,Bike,5,6246556,2,0
+Hyderabad,Banjara Hills,522597,Apartment,1440,3,3,1,15,Unfurnished,Car,6,11089147,2,1
+Guntur,Arundelpet,521836,Plot,997,2,2,1,3,Fully furnished,Car,2,4749430,1,0
+Visakhapatnam,Gajuwaka,520290,Independent House,1481,4,4,1,10,Fully furnished,None,0,7510004,2,0
+Vijayawada,Governorpet,520994,Independent House,489,2,2,2,0,Unfurnished,Car,0,3710220,2,0
+Hyderabad,Miyapur,521819,Plot,1554,5,5,1,4,Fully furnished,None,2,10078176,1,0
+Vijayawada,Bhavanipuram,520260,Villa,958,3,3,2,4,Unfurnished,Bike,2,6084738,2,0
+Guntur,Lakshmipuram,520416,Apartment,1671,4,4,3,1,Fully furnished,Car + Bike,4,9766275,0,1
+Guntur,Brodipet,521090,Plot,995,3,3,1,0,Semi-furnished,Bike,3,5037670,0,1
+Vijayawada,Labbipet,522411,Villa,1491,3,3,1,0,Semi-furnished,Car + Bike,0,13180247,2,1
+Visakhapatnam,Dwaraka Nagar,522366,Independent House,1237,3,3,2,4,Semi-furnished,Bike,4,8015712,2,0
+Guntur,Brodipet,521380,Plot,1466,3,3,2,15,Unfurnished,None,0,5757233,3,0
+Visakhapatnam,Gajuwaka,522193,Villa,2009,5,5,1,20,Semi-furnished,Bike,2,7725305,0,1
+Guntur,Brodipet,520379,Plot,737,2,2,1,10,Fully furnished,Car + Bike,3,4267799,3,0
+Guntur,Pattabhipuram,521853,Plot,1390,3,3,1,4,Fully furnished,Car + Bike,2,6357585,2,0
+Visakhapatnam,MVP Colony,522106,Apartment,1423,3,3,3,8,Semi-furnished,Car,4,7933042,3,0
+Hyderabad,Madhapur,522094,Independent House,1377,4,4,1,8,Fully furnished,None,0,12879567,1,0
+Visakhapatnam,MVP Colony,522527,Plot,1444,4,4,1,5,Semi-furnished,None,5,7206970,2,0
+Guntur,Lakshmipuram,521725,Independent House,1386,3,3,2,5,Semi-furnished,Car + Bike,6,7564550,0,0
+Vijayawada,Labbipet,522618,Plot,2131,5,5,2,20,Fully furnished,None,2,9370644,2,0
+Visakhapatnam,Madhurawada,521708,Villa,1214,4,4,1,1,Unfurnished,Car + Bike,6,8420072,2,0
+Vijayawada,Benz Circle,521487,Apartment,1317,3,3,1,1,Fully furnished,None,5,10518541,1,1
+Vijayawada,Benz Circle,522584,Apartment,1248,2,2,2,3,Fully furnished,Car + Bike,4,8780034,1,0
+Hyderabad,Kukatpally,520304,Villa,1375,3,3,3,4,Fully furnished,Car + Bike,2,12660153,3,0
+Hyderabad,Banjara Hills,522270,Villa,1617,4,4,2,5,Fully furnished,None,6,17837363,3,0
+Guntur,Arundelpet,522336,Villa,1181,3,3,2,4,Semi-furnished,Bike,3,7399840,1,0
+Vijayawada,Patamata,521328,Independent House,835,2,2,2,10,Unfurnished,Bike,0,4729954,2,0
+Hyderabad,Kukatpally,520667,Plot,1245,3,3,2,1,Fully furnished,None,2,8789083,0,1
+Visakhapatnam,Madhurawada,520626,Apartment,1785,4,4,1,4,Semi-furnished,None,0,10663325,1,0
+Visakhapatnam,MVP Colony,520072,Plot,753,2,2,2,4,Unfurnished,Car + Bike,4,4535555,2,0
+Guntur,Arundelpet,521669,Apartment,1545,4,4,1,4,Unfurnished,Car,2,7966594,1,0
+Hyderabad,Madhapur,522447,Independent House,1694,4,4,2,8,Fully furnished,None,0,14190870,1,0
+Guntur,Brodipet,521231,Apartment,1789,4,4,2,2,Unfurnished,Car,0,9150783,1,0
+Vijayawada,Labbipet,520480,Apartment,1597,5,5,2,5,Fully furnished,Bike,0,9449373,1,0
+Visakhapatnam,Dwaraka Nagar,522242,Villa,1321,3,3,2,2,Semi-furnished,Car + Bike,4,10491934,1,1
+Visakhapatnam,Dwaraka Nagar,521855,Villa,1176,4,4,1,2,Unfurnished,Bike,2,8750583,1,0
+Visakhapatnam,Dwaraka Nagar,521814,Independent House,1382,4,4,3,0,Semi-furnished,Car,3,10279455,1,0
+Vijayawada,Labbipet,520850,Villa,1923,5,5,1,1,Semi-furnished,Car,0,14743265,2,0
+Hyderabad,Kukatpally,521353,Villa,1305,3,3,2,3,Semi-furnished,Bike,5,11955585,2,1
+Vijayawada,Bhavanipuram,522506,Independent House,1164,3,3,2,2,Unfurnished,None,2,6709408,2,0
+Vijayawada,Benz Circle,522073,Independent House,1112,2,2,1,1,Unfurnished,Car,2,7981715,1,0
+Hyderabad,Gachibowli,520341,Independent House,1212,3,3,2,1,Semi-furnished,None,1,12756967,1,0
+Guntur,Pattabhipuram,521608,Independent House,947,3,3,3,15,Semi-furnished,None,5,4668102,1,0
+Hyderabad,Kukatpally,521717,Independent House,1663,4,4,1,2,Semi-furnished,Car,2,14248008,3,0
+Hyderabad,Banjara Hills,522018,Apartment,1108,2,2,1,5,Fully furnished,Car,0,10330692,1,0
+Hyderabad,Madhapur,521865,Apartment,1393,3,3,1,20,Unfurnished,Car + Bike,0,7584429,3,0
+Guntur,Brodipet,521071,Villa,1520,3,3,1,10,Unfurnished,Car + Bike,0,7762602,1,0
+Vijayawada,Labbipet,521458,Independent House,910,2,2,2,5,Unfurnished,Car + Bike,6,6244145,3,0
+Guntur,Lakshmipuram,522615,Independent House,1812,5,5,1,2,Semi-furnished,Car,4,10999658,0,1
+Hyderabad,Kukatpally,520692,Apartment,1426,3,3,1,0,Unfurnished,Car,0,10598151,0,0
+Vijayawada,Benz Circle,521692,Independent House,1689,4,4,1,10,Unfurnished,None,2,11514254,2,1
+Visakhapatnam,Dwaraka Nagar,520441,Independent House,1740,4,4,1,20,Fully furnished,Bike,0,9411283,3,0
+Visakhapatnam,MVP Colony,521340,Independent House,1321,2,2,1,0,Fully furnished,Car + Bike,5,9010694,0,1
+Guntur,Brodipet,521981,Apartment,1507,3,3,1,3,Semi-furnished,Bike,3,7439242,0,0
+Guntur,Pattabhipuram,522433,Independent House,1003,3,3,2,10,Semi-furnished,None,4,5260729,1,1
+Vijayawada,Patamata,522444,Apartment,1852,5,5,2,8,Fully furnished,Car + Bike,6,9937148,0,0
+Visakhapatnam,Dwaraka Nagar,521346,Villa,1428,3,3,2,0,Unfurnished,Bike,0,9300057,0,1
+Vijayawada,Patamata,522635,Villa,1457,3,3,3,0,Fully furnished,Car + Bike,6,12391580,1,0
+Visakhapatnam,Gajuwaka,522289,Plot,1542,3,3,3,15,Semi-furnished,Bike,1,5459356,1,0
+Hyderabad,Madhapur,520895,Villa,1337,2,2,2,10,Unfurnished,Car + Bike,3,11364744,2,0
+Visakhapatnam,Madhurawada,522448,Plot,1675,5,5,1,8,Semi-furnished,Bike,2,7498535,2,0
+Visakhapatnam,Gajuwaka,520606,Independent House,400,1,1,1,5,Fully furnished,Car + Bike,5,2932523,1,1
+Visakhapatnam,Dwaraka Nagar,520348,Independent House,1540,3,3,2,1,Semi-furnished,Car + Bike,0,11284981,0,0
+Visakhapatnam,Gajuwaka,522552,Apartment,1018,2,2,1,0,Unfurnished,Car,0,5556319,0,1
+Visakhapatnam,Madhurawada,520543,Apartment,1737,4,4,3,15,Semi-furnished,Bike,4,8595721,2,0
+Vijayawada,MG Road,522913,Independent House,1623,3,3,2,15,Fully furnished,Bike,5,9692775,0,0
+Vijayawada,Labbipet,520865,Apartment,841,2,2,1,20,Semi-furnished,Car + Bike,1,4174628,2,1
+Hyderabad,Gachibowli,521451,Plot,1182,3,3,2,10,Unfurnished,Bike,1,8502683,0,0
+Hyderabad,Banjara Hills,520048,Apartment,1157,3,3,1,4,Fully furnished,Bike,0,9257561,2,0
+Hyderabad,Madhapur,522629,Plot,1678,4,4,1,4,Fully furnished,Car,4,12614488,2,1
+Visakhapatnam,Gajuwaka,522157,Plot,1425,3,3,1,1,Unfurnished,None,6,5992074,2,0
+Hyderabad,Gachibowli,522805,Independent House,1710,5,5,1,10,Fully furnished,Bike,2,14410615,1,0
+Visakhapatnam,Madhurawada,521815,Plot,769,1,1,1,5,Unfurnished,Bike,2,3325429,2,0
+Guntur,Brodipet,520676,Villa,1501,4,4,3,5,Unfurnished,Bike,2,8901031,3,0
+Visakhapatnam,Dwaraka Nagar,521799,Independent House,1857,5,5,3,20,Semi-furnished,None,1,9757859,2,1
+Visakhapatnam,MVP Colony,522447,Apartment,1686,4,4,3,3,Unfurnished,None,3,10916572,1,0
+Hyderabad,Madhapur,522787,Plot,1337,3,3,1,10,Semi-furnished,Car,0,7654468,1,0
+Guntur,Pattabhipuram,521589,Independent House,1692,4,4,2,1,Unfurnished,Car + Bike,6,9232195,3,1
+Visakhapatnam,Madhurawada,522942,Villa,1572,3,3,3,8,Semi-furnished,Car,3,9799380,1,0
+Visakhapatnam,Gajuwaka,520763,Independent House,834,2,2,1,5,Unfurnished,Car,1,4808527,2,1
+Visakhapatnam,MVP Colony,520085,Independent House,878,2,2,1,3,Unfurnished,None,2,6262252,2,0
+Guntur,Pattabhipuram,521293,Apartment,1402,3,3,3,5,Semi-furnished,Bike,2,6269726,2,0
+Vijayawada,Patamata,520395,Plot,1678,3,3,2,3,Fully furnished,Bike,3,8562956,2,0
+Visakhapatnam,Dwaraka Nagar,520369,Independent House,1753,5,5,1,2,Semi-furnished,Car + Bike,3,11308449,3,0
+Hyderabad,Gachibowli,520275,Villa,1325,3,3,1,15,Fully furnished,None,5,12263670,1,0
+Hyderabad,Kukatpally,520691,Villa,1193,2,2,1,10,Unfurnished,Car,5,8727721,1,0
+Vijayawada,MG Road,521892,Independent House,1111,4,4,2,0,Fully furnished,Car + Bike,1,9992618,2,0
+Vijayawada,Benz Circle,520021,Plot,400,1,1,1,0,Unfurnished,Car + Bike,3,2816694,0,1
+Guntur,Arundelpet,520969,Independent House,2055,5,5,2,20,Semi-furnished,Car,6,8172171,2,0
+Guntur,Brodipet,522453,Plot,855,3,3,3,20,Fully furnished,None,5,3678622,0,0
+Hyderabad,Madhapur,520920,Independent House,1038,2,2,3,0,Unfurnished,Car,2,10403115,1,0
+Hyderabad,Banjara Hills,522440,Apartment,1170,2,2,1,2,Fully furnished,Bike,4,11559465,2,1
+Visakhapatnam,MVP Colony,521698,Independent House,1770,4,4,1,20,Unfurnished,Car,2,8383617,3,0
+Guntur,Lakshmipuram,520239,Independent House,1178,3,3,1,8,Fully furnished,None,3,6019796,0,1
+Hyderabad,Kukatpally,520764,Independent House,1021,3,3,2,2,Semi-furnished,Car + Bike,3,9460106,0,0
+Hyderabad,Miyapur,522122,Plot,1970,4,4,1,15,Fully furnished,Bike,5,9860426,3,0
+Visakhapatnam,Dwaraka Nagar,522250,Villa,1561,3,3,1,5,Fully furnished,Bike,4,10959728,2,0
+Guntur,Arundelpet,521653,Plot,1061,2,2,2,15,Unfurnished,Car,1,3807023,1,0
+Hyderabad,Gachibowli,521346,Plot,889,2,2,1,8,Fully furnished,Bike,6,7078043,2,0
+Visakhapatnam,MVP Colony,521960,Villa,745,3,3,1,0,Semi-furnished,Bike,5,6588327,3,0
+Hyderabad,Banjara Hills,522949,Apartment,1375,3,3,1,3,Fully furnished,Car,2,14152606,2,0
+Vijayawada,MG Road,520344,Plot,1859,5,5,2,4,Unfurnished,Car + Bike,2,10249906,1,1
+Guntur,Brodipet,521334,Villa,943,2,2,1,2,Unfurnished,Bike,3,5395788,1,0
+Vijayawada,Bhavanipuram,522069,Villa,1219,3,3,3,4,Fully furnished,Car + Bike,2,8085471,0,0
+Vijayawada,Labbipet,521653,Villa,1336,3,3,2,1,Semi-furnished,None,0,9396229,3,0
+Hyderabad,Gachibowli,520529,Apartment,1333,4,4,1,20,Unfurnished,None,5,8436940,2,0
+Vijayawada,MG Road,521141,Plot,1479,3,3,2,5,Fully furnished,Bike,3,8640670,2,0
+Vijayawada,Patamata,522272,Villa,993,2,2,2,0,Semi-furnished,Car,3,7255742,0,0
+Guntur,Pattabhipuram,522678,Apartment,1510,3,3,2,20,Fully furnished,Car + Bike,1,6003223,2,0
+Guntur,Lakshmipuram,522633,Independent House,481,1,1,2,20,Unfurnished,Car,1,2018236,2,0
+Visakhapatnam,Madhurawada,520113,Plot,1421,3,3,2,1,Semi-furnished,None,4,6962516,1,0
+Visakhapatnam,Gajuwaka,521562,Villa,1088,3,3,1,5,Unfurnished,Car + Bike,2,5984231,1,0
+Guntur,Pattabhipuram,521121,Plot,1989,4,4,2,2,Fully furnished,Car,6,8923072,0,0
+Vijayawada,Benz Circle,520463,Plot,1571,4,4,1,3,Semi-furnished,Bike,6,10989692,2,0
+Hyderabad,Gachibowli,521482,Independent House,1199,3,3,1,10,Semi-furnished,Car,0,10108381,1,0
+Visakhapatnam,Dwaraka Nagar,522766,Plot,2119,6,6,2,20,Unfurnished,None,4,8046323,1,1
+Vijayawada,Governorpet,521392,Villa,1960,6,6,1,20,Semi-furnished,Car + Bike,6,10756930,2,0
+Guntur,Lakshmipuram,520450,Villa,1852,5,5,2,5,Unfurnished,Bike,2,10173892,3,0
+Guntur,Pattabhipuram,522783,Independent House,1726,3,3,1,3,Unfurnished,None,4,8274327,2,0
+Guntur,Lakshmipuram,520051,Apartment,1186,2,2,2,15,Unfurnished,Bike,6,4568339,2,0
+Guntur,Brodipet,520251,Apartment,1522,3,3,3,5,Unfurnished,Car + Bike,0,7508677,1,0
+Hyderabad,Madhapur,522921,Villa,1566,4,4,3,8,Fully furnished,None,0,16750475,3,0
+Hyderabad,Banjara Hills,521958,Apartment,1571,3,3,1,2,Fully furnished,Bike,5,15259211,2,0
+Guntur,Lakshmipuram,520034,Independent House,1267,4,4,3,2,Unfurnished,Car + Bike,0,7441804,1,1
+Hyderabad,Banjara Hills,520112,Plot,1170,3,3,1,2,Semi-furnished,Car + Bike,3,9215715,1,0
+Visakhapatnam,Madhurawada,522155,Independent House,1645,4,4,3,3,Unfurnished,Bike,0,10515923,3,1
+Hyderabad,Kukatpally,520586,Independent House,683,1,1,1,1,Fully furnished,None,4,5449704,2,0
+Vijayawada,Benz Circle,520265,Villa,1253,2,2,1,3,Fully furnished,Car,2,11724402,3,1
+Guntur,Brodipet,521050,Plot,899,2,2,1,5,Semi-furnished,Car + Bike,2,3848809,2,0
+Hyderabad,Madhapur,522864,Villa,1649,3,3,1,3,Unfurnished,None,3,16075695,1,0
+Vijayawada,Governorpet,522973,Plot,1323,3,3,1,5,Fully furnished,Car,5,7972589,2,0
+Hyderabad,Banjara Hills,521332,Independent House,1383,3,3,1,1,Semi-furnished,Car,5,14938688,2,0
+Visakhapatnam,Dwaraka Nagar,520902,Plot,1200,3,3,2,2,Semi-furnished,None,3,6315409,0,0
+Vijayawada,Labbipet,521949,Plot,876,2,2,1,15,Unfurnished,Car + Bike,5,4363738,1,0
+Guntur,Arundelpet,522083,Independent House,1573,4,4,1,20,Unfurnished,Car,3,6284215,1,0
+Hyderabad,Gachibowli,521847,Plot,1190,3,3,3,3,Semi-furnished,Car + Bike,4,10645426,1,0
+Hyderabad,Gachibowli,520162,Villa,1453,3,3,2,8,Unfurnished,Bike,5,12816921,1,0
+Visakhapatnam,Madhurawada,522220,Independent House,1256,2,2,1,10,Fully furnished,Car,2,7217765,2,0
+Visakhapatnam,Dwaraka Nagar,520441,Independent House,1320,3,3,3,10,Semi-furnished,Car + Bike,2,7842830,3,1
+Vijayawada,Patamata,520715,Plot,1623,4,4,1,20,Unfurnished,Bike,4,5813370,2,0
+Vijayawada,Benz Circle,522092,Independent House,1010,2,2,1,2,Fully furnished,None,2,8600233,3,0
+Guntur,Arundelpet,522702,Apartment,556,2,2,3,0,Fully furnished,Car + Bike,3,4122150,3,0
+Visakhapatnam,MVP Colony,521551,Independent House,1400,3,3,3,0,Unfurnished,Car + Bike,2,9364828,1,0
+Visakhapatnam,MVP Colony,521694,Apartment,1128,3,3,1,8,Fully furnished,Car + Bike,3,6886236,1,0
+Hyderabad,Miyapur,522740,Plot,949,3,3,1,20,Semi-furnished,Bike,0,4021144,0,0
+Hyderabad,Madhapur,521687,Independent House,1679,4,4,1,0,Fully furnished,Bike,0,17839866,2,0
+Vijayawada,MG Road,522636,Independent House,1554,4,4,1,0,Unfurnished,Car + Bike,0,11364678,0,0
+Hyderabad,Gachibowli,522440,Independent House,1356,4,4,3,0,Semi-furnished,Car,4,15378101,1,0
+Hyderabad,Banjara Hills,521224,Villa,1237,3,3,2,15,Semi-furnished,Car,1,10029699,1,0
+Visakhapatnam,Gajuwaka,521483,Villa,999,2,2,1,10,Fully furnished,Bike,1,5339430,1,0
+Guntur,Pattabhipuram,521328,Apartment,820,1,1,2,4,Semi-furnished,None,5,4486952,2,1
+Hyderabad,Madhapur,522929,Villa,1524,4,4,1,20,Unfurnished,None,5,10053048,1,0
+Hyderabad,Gachibowli,520734,Apartment,1428,3,3,2,5,Semi-furnished,Car + Bike,2,12345744,1,0
+Vijayawada,Governorpet,522295,Plot,1670,4,4,1,20,Fully furnished,Bike,6,7120419,0,0
+Hyderabad,Gachibowli,521275,Independent House,1697,3,3,2,20,Semi-furnished,Car,3,11808994,0,0
+Visakhapatnam,MVP Colony,521706,Villa,1313,3,3,1,20,Unfurnished,Car + Bike,6,7236952,3,0
+Hyderabad,Kukatpally,522402,Apartment,1315,3,3,2,20,Fully furnished,None,1,8077331,0,1
+Hyderabad,Miyapur,522144,Villa,863,2,2,1,3,Unfurnished,Car,0,7396472,1,0
+Hyderabad,Miyapur,520506,Apartment,804,1,1,2,10,Unfurnished,Car + Bike,3,5129461,2,0
+Visakhapatnam,MVP Colony,521373,Independent House,1606,4,4,1,0,Fully furnished,Bike,3,12425078,1,0
+Vijayawada,MG Road,520444,Independent House,1093,3,3,1,0,Fully furnished,None,2,9522547,1,0
+Visakhapatnam,Gajuwaka,522098,Villa,1703,4,4,2,2,Unfurnished,Bike,0,9460046,0,0
+Guntur,Lakshmipuram,521063,Villa,841,3,3,1,20,Unfurnished,Bike,0,3735087,3,1
+Hyderabad,Banjara Hills,520986,Apartment,1290,3,3,2,1,Unfurnished,None,2,12254601,0,0
+Vijayawada,Patamata,520218,Plot,960,3,3,1,1,Unfurnished,Bike,0,4706744,3,0
+Visakhapatnam,MVP Colony,522733,Plot,1468,2,2,1,10,Semi-furnished,Bike,6,7156034,1,0
+Hyderabad,Miyapur,520028,Villa,1623,5,5,1,20,Semi-furnished,None,4,11480855,2,0
+Hyderabad,Kukatpally,522287,Plot,1298,2,2,1,2,Unfurnished,Bike,1,8164287,3,0
+Visakhapatnam,Madhurawada,520792,Apartment,1238,2,2,2,15,Semi-furnished,Car + Bike,6,6191409,0,0
+Hyderabad,Madhapur,521353,Villa,1264,3,3,3,2,Semi-furnished,Car + Bike,1,13314347,3,0
+Hyderabad,Gachibowli,522043,Apartment,1918,4,4,2,2,Semi-furnished,Car + Bike,4,19024184,2,1
+Hyderabad,Banjara Hills,521759,Independent House,1452,4,4,2,3,Unfurnished,Car,6,14645430,1,0
+Guntur,Lakshmipuram,520423,Apartment,983,2,2,1,20,Semi-furnished,Car + Bike,6,3904733,2,0
+Guntur,Lakshmipuram,522129,Plot,1688,4,4,1,20,Unfurnished,Car,2,5203559,1,0
+Visakhapatnam,MVP Colony,520897,Independent House,1442,4,4,1,3,Unfurnished,Car + Bike,4,9797302,1,0
+Vijayawada,Governorpet,521692,Independent House,1037,3,3,1,8,Unfurnished,Car + Bike,1,6792381,2,1
+Hyderabad,Banjara Hills,521799,Apartment,1844,4,4,1,8,Fully furnished,None,0,15732119,2,0
+Visakhapatnam,Gajuwaka,522740,Villa,1380,4,4,2,10,Fully furnished,Bike,3,7221086,2,0
+Hyderabad,Madhapur,522800,Plot,1027,3,3,1,3,Semi-furnished,None,6,7598961,1,0
+Hyderabad,Banjara Hills,520861,Independent House,1030,3,3,1,3,Unfurnished,Car,1,9876928,3,0
+Guntur,Pattabhipuram,522491,Apartment,1566,4,4,2,2,Semi-furnished,Bike,1,7257906,2,0
+Guntur,Brodipet,522262,Plot,1185,2,2,1,0,Fully furnished,Bike,2,5610961,1,0
+Visakhapatnam,Madhurawada,520863,Independent House,1106,3,3,2,10,Semi-furnished,None,1,7046774,2,1
+Visakhapatnam,Dwaraka Nagar,521772,Apartment,1619,4,4,3,3,Semi-furnished,Car + Bike,0,11153887,1,0
+Vijayawada,Bhavanipuram,520984,Plot,689,1,1,1,0,Unfurnished,Car + Bike,6,3581929,2,1
+Guntur,Lakshmipuram,520922,Villa,664,1,1,3,3,Semi-furnished,Bike,0,3891691,0,0
+Vijayawada,Patamata,520843,Independent House,948,2,2,2,15,Fully furnished,Bike,0,5166363,0,1
+Vijayawada,Patamata,520769,Independent House,1075,3,3,2,10,Semi-furnished,Car,6,6294767,2,0
+Hyderabad,Madhapur,520663,Independent House,940,2,2,2,4,Unfurnished,Car,3,8976043,1,0
+Visakhapatnam,Dwaraka Nagar,520146,Villa,1345,3,3,1,5,Fully furnished,Car,2,9649033,1,0
+Guntur,Arundelpet,521936,Apartment,1010,3,3,3,3,Unfurnished,Bike,2,5311814,3,0
+Vijayawada,Patamata,520317,Independent House,1458,3,3,2,10,Semi-furnished,Car,0,8548886,2,0
+Vijayawada,MG Road,521281,Independent House,986,3,3,1,1,Semi-furnished,Car,3,8456154,1,0
+Vijayawada,Patamata,520296,Apartment,1341,3,3,1,5,Fully furnished,None,5,7751393,3,0
+Guntur,Lakshmipuram,522592,Apartment,1895,5,5,1,2,Unfurnished,Car,0,8860055,2,0
+Hyderabad,Madhapur,522875,Independent House,1008,2,2,1,4,Fully furnished,None,2,9025886,0,0
+Visakhapatnam,Madhurawada,522498,Apartment,1902,5,5,2,1,Semi-furnished,Bike,0,11368307,1,0
+Vijayawada,MG Road,521091,Villa,1157,2,2,1,5,Semi-furnished,Car + Bike,5,8710400,1,1
+Visakhapatnam,Dwaraka Nagar,520815,Apartment,713,2,2,2,3,Semi-furnished,Car,0,5207502,3,1
+Guntur,Arundelpet,520727,Plot,672,1,1,2,8,Semi-furnished,Car,0,2776750,2,0
+Vijayawada,Bhavanipuram,521340,Apartment,938,2,2,1,15,Fully furnished,Car + Bike,6,4799556,2,0
+Visakhapatnam,Gajuwaka,522213,Villa,1426,4,4,2,2,Unfurnished,Car,4,8308939,1,0
+Vijayawada,Patamata,522835,Villa,1638,4,4,1,10,Fully furnished,Bike,2,9694010,1,0
+Guntur,Lakshmipuram,520104,Villa,889,2,2,1,20,Fully furnished,Car + Bike,3,3661760,2,0
+Hyderabad,Kukatpally,520518,Apartment,1361,3,3,1,10,Semi-furnished,Car,1,8894247,2,0
+Hyderabad,Banjara Hills,522563,Apartment,1163,3,3,1,15,Semi-furnished,Car + Bike,0,9141519,1,1
+Hyderabad,Madhapur,521280,Villa,2104,5,5,2,20,Fully furnished,Bike,6,16018299,1,1
+Visakhapatnam,Dwaraka Nagar,522449,Apartment,1307,4,4,1,15,Unfurnished,Bike,2,6453079,3,0
+Vijayawada,Patamata,520992,Plot,1249,3,3,1,0,Fully furnished,Bike,3,7246719,2,1
+Visakhapatnam,Dwaraka Nagar,520883,Independent House,1379,4,4,1,5,Unfurnished,Car,0,8547180,1,1
+Vijayawada,Governorpet,521259,Plot,1922,4,4,1,8,Semi-furnished,Car,2,9220149,1,0
+Vijayawada,Benz Circle,521548,Independent House,1036,1,1,2,15,Semi-furnished,Car + Bike,2,6311588,0,0
+Guntur,Lakshmipuram,521471,Villa,1826,5,5,1,2,Fully furnished,Bike,0,10633863,2,0
+Hyderabad,Gachibowli,520391,Apartment,1590,3,3,1,8,Unfurnished,Car,1,11614152,3,0
+Vijayawada,Patamata,522058,Villa,1228,3,3,1,3,Unfurnished,Bike,6,8583182,2,1
+Hyderabad,Gachibowli,520765,Independent House,2261,6,6,1,4,Unfurnished,Car,0,21556175,3,0
+Hyderabad,Gachibowli,521649,Villa,1109,3,3,2,2,Fully furnished,Bike,4,12458406,3,0
+Vijayawada,Benz Circle,522875,Villa,2390,6,6,1,5,Unfurnished,Car + Bike,2,18752925,3,0
+Hyderabad,Miyapur,521044,Apartment,1074,3,3,3,2,Fully furnished,Car + Bike,3,9512313,0,0
+Vijayawada,Patamata,522174,Plot,1835,5,5,3,4,Semi-furnished,Car,2,10654454,0,0
+Guntur,Arundelpet,521856,Villa,400,2,2,2,1,Fully furnished,None,4,2872887,0,0
+Visakhapatnam,Dwaraka Nagar,521054,Villa,1441,4,4,1,3,Fully furnished,Bike,2,11817839,0,1
+Guntur,Lakshmipuram,522449,Villa,1097,2,2,2,5,Unfurnished,None,2,5235398,3,0
+Guntur,Pattabhipuram,521996,Independent House,1574,4,4,1,15,Semi-furnished,Bike,0,6988289,1,0
+Guntur,Arundelpet,522328,Villa,687,2,2,1,2,Semi-furnished,None,2,4165202,3,0
+Hyderabad,Madhapur,520487,Apartment,853,1,1,1,2,Unfurnished,Car,2,6998672,1,0
+Vijayawada,Patamata,522384,Apartment,710,1,1,1,20,Unfurnished,Bike,3,3016325,3,1
+Visakhapatnam,Dwaraka Nagar,520949,Plot,1154,3,3,1,15,Fully furnished,Bike,1,5737992,1,1
+Vijayawada,Labbipet,521295,Apartment,1172,3,3,2,20,Fully furnished,None,1,5593555,1,0
+Vijayawada,MG Road,520243,Villa,1425,3,3,2,3,Fully furnished,Car,3,11579150,0,1
+Hyderabad,Miyapur,520615,Apartment,1033,3,3,1,8,Fully furnished,Car + Bike,3,7640776,2,0
+Guntur,Lakshmipuram,522188,Independent House,892,2,2,3,10,Fully furnished,Car,0,4563587,3,0
+Visakhapatnam,Gajuwaka,522046,Independent House,805,2,2,1,2,Unfurnished,None,6,4735819,1,0
+Hyderabad,Kukatpally,521107,Villa,1756,5,5,1,0,Fully furnished,Car,4,17607920,1,0
+Hyderabad,Gachibowli,521263,Apartment,918,3,3,2,15,Fully furnished,Car,2,6705310,0,0
+Visakhapatnam,Madhurawada,520711,Independent House,1460,4,4,2,5,Unfurnished,Car,5,8901243,2,0
+Vijayawada,Labbipet,522424,Independent House,1894,4,4,1,10,Semi-furnished,Car + Bike,0,12449679,2,0
+Visakhapatnam,Dwaraka Nagar,521169,Plot,1241,2,2,1,8,Fully furnished,None,1,6129172,1,0
+Guntur,Arundelpet,521321,Apartment,1156,2,2,1,3,Fully furnished,Bike,5,6432306,0,1
+Hyderabad,Kukatpally,521434,Independent House,892,2,2,1,2,Fully furnished,Bike,4,7906526,0,0
+Guntur,Lakshmipuram,521554,Plot,2143,5,5,1,2,Semi-furnished,None,3,9781400,1,0
+Visakhapatnam,Madhurawada,522526,Independent House,1348,3,3,2,15,Unfurnished,None,0,6144776,1,0
+Guntur,Lakshmipuram,522035,Plot,1848,4,4,2,1,Unfurnished,Car + Bike,4,8785524,3,0
+Hyderabad,Kukatpally,521032,Independent House,637,1,1,3,8,Semi-furnished,None,2,4635787,1,0
+Hyderabad,Banjara Hills,521199,Villa,1246,2,2,2,3,Fully furnished,Bike,4,13591683,3,1
+Vijayawada,Labbipet,520433,Apartment,1239,2,2,1,20,Fully furnished,Car,6,7062779,2,0
+Hyderabad,Gachibowli,521203,Villa,1509,4,4,2,8,Semi-furnished,Bike,0,14295221,1,0
+Visakhapatnam,MVP Colony,522051,Villa,1633,4,4,1,15,Unfurnished,Bike,6,8683433,3,1
+Visakhapatnam,Madhurawada,522600,Plot,1263,3,3,2,15,Unfurnished,Car,5,5460584,2,1
+Vijayawada,MG Road,520500,Independent House,1133,2,2,1,1,Unfurnished,Car,6,8152743,2,0
+Vijayawada,Patamata,521625,Villa,1000,2,2,2,5,Fully furnished,Bike,4,6964208,3,0
+Vijayawada,Patamata,521395,Plot,1472,3,3,1,5,Fully furnished,Car + Bike,4,7979837,3,0
+Vijayawada,MG Road,522432,Villa,1159,4,4,1,15,Semi-furnished,Car,2,7178825,3,0
+Guntur,Arundelpet,520066,Plot,643,2,2,1,5,Fully furnished,Car,2,3079811,2,0
+Guntur,Arundelpet,522181,Independent House,1041,3,3,2,1,Fully furnished,Car + Bike,2,7165558,2,0
+Guntur,Arundelpet,522748,Plot,1828,4,4,1,1,Semi-furnished,Car,2,9046573,2,1
+Vijayawada,MG Road,521849,Plot,1333,3,3,1,4,Fully furnished,None,2,7518429,0,0
+Hyderabad,Banjara Hills,520410,Plot,896,2,2,1,15,Unfurnished,None,6,5512324,1,0
+Guntur,Pattabhipuram,521781,Plot,2029,5,5,2,0,Fully furnished,Car,6,9419865,0,0
+Hyderabad,Madhapur,521686,Plot,1505,3,3,1,2,Unfurnished,Car + Bike,2,10732527,3,0
+Guntur,Lakshmipuram,522827,Plot,1341,2,2,3,3,Unfurnished,Car,3,5838760,1,0
+Guntur,Arundelpet,520798,Villa,1357,4,4,1,1,Unfurnished,None,2,8773822,0,0
+Vijayawada,Bhavanipuram,521070,Villa,1105,2,2,3,1,Fully furnished,None,2,7627516,1,0
+Guntur,Brodipet,521534,Independent House,823,2,2,1,20,Semi-furnished,Car + Bike,3,4103706,3,1
+Vijayawada,Patamata,521607,Plot,1328,3,3,1,10,Semi-furnished,Bike,1,5300890,0,1
+Guntur,Pattabhipuram,522971,Plot,828,3,3,2,5,Fully furnished,Car + Bike,0,4026151,1,0
+Vijayawada,Bhavanipuram,521885,Independent House,1475,3,3,2,5,Unfurnished,Car,6,8716295,3,0
+Guntur,Arundelpet,522141,Villa,1815,4,4,2,1,Fully furnished,None,0,13628909,3,1
+Visakhapatnam,MVP Colony,520618,Plot,1088,2,2,3,8,Fully furnished,Car + Bike,5,6738760,3,0
+Guntur,Pattabhipuram,520190,Apartment,1795,5,5,2,2,Unfurnished,Bike,0,7546745,0,0
+Visakhapatnam,Madhurawada,521559,Apartment,1083,3,3,2,4,Semi-furnished,Car + Bike,4,7148055,1,0
+Guntur,Brodipet,520421,Independent House,1935,4,4,3,20,Semi-furnished,Car + Bike,2,7551784,1,0
+Guntur,Arundelpet,520334,Villa,1437,3,3,1,5,Fully furnished,Car + Bike,5,7744209,1,1
+Guntur,Arundelpet,520848,Apartment,2418,5,5,2,8,Semi-furnished,Bike,0,11754467,2,0
+Visakhapatnam,Gajuwaka,520464,Independent House,1799,4,4,2,0,Fully furnished,Bike,0,11617232,2,0
+Vijayawada,MG Road,520691,Villa,1471,4,4,1,5,Fully furnished,Car + Bike,0,11622939,3,0
+Hyderabad,Banjara Hills,522606,Villa,1553,4,4,3,3,Fully furnished,Car,0,17714013,1,1
+Hyderabad,Miyapur,522250,Apartment,1229,4,4,1,20,Fully furnished,Bike,5,7389513,1,1
+Hyderabad,Miyapur,520328,Plot,1159,3,3,2,20,Semi-furnished,Car + Bike,6,6198629,2,1
+Hyderabad,Kukatpally,520647,Independent House,2443,5,5,2,15,Semi-furnished,None,4,16058059,3,0
+Guntur,Pattabhipuram,521391,Villa,561,1,1,2,20,Semi-furnished,Car + Bike,5,2658278,2,0
+Guntur,Pattabhipuram,522967,Villa,1401,3,3,2,3,Semi-furnished,Car + Bike,6,6901234,2,0
+Vijayawada,Benz Circle,520110,Independent House,1329,3,3,2,2,Fully furnished,Car,0,11219877,2,0
+Visakhapatnam,Gajuwaka,520077,Plot,1373,4,4,2,1,Fully furnished,None,2,7113403,1,0
+Visakhapatnam,MVP Colony,521598,Apartment,939,2,2,1,0,Semi-furnished,None,0,5788481,1,0
+Guntur,Lakshmipuram,520272,Plot,560,1,1,2,4,Fully furnished,None,4,2860557,1,0
+Visakhapatnam,MVP Colony,522903,Apartment,611,2,2,2,5,Semi-furnished,Bike,1,3798140,1,1
+Guntur,Pattabhipuram,521188,Plot,2234,5,5,2,15,Unfurnished,Bike,0,7382543,3,1
+Hyderabad,Madhapur,521543,Independent House,1846,5,5,1,1,Semi-furnished,None,4,17962350,2,0
+Visakhapatnam,Dwaraka Nagar,522358,Villa,2130,5,5,1,3,Fully furnished,Car + Bike,2,14606731,2,0
+Guntur,Brodipet,520041,Villa,652,2,2,1,15,Fully furnished,Car + Bike,0,3757407,3,0
+Hyderabad,Gachibowli,521763,Plot,1827,4,4,3,4,Unfurnished,Bike,0,13926644,2,1
+Hyderabad,Gachibowli,522856,Villa,1808,4,4,1,4,Semi-furnished,None,4,17573084,1,0
+Guntur,Pattabhipuram,520334,Apartment,1573,4,4,1,8,Fully furnished,Car + Bike,6,8146628,2,1
+Guntur,Pattabhipuram,522660,Apartment,926,1,1,2,10,Semi-furnished,Car + Bike,3,3961405,0,0
+Hyderabad,Gachibowli,522375,Plot,1376,3,3,3,3,Semi-furnished,Car,4,9721980,1,0
+Visakhapatnam,Dwaraka Nagar,520246,Plot,1465,3,3,2,15,Unfurnished,Car + Bike,5,6778387,2,0
+Vijayawada,Patamata,521718,Independent House,2638,6,6,2,5,Unfurnished,None,0,14873624,2,0
+Hyderabad,Madhapur,522160,Independent House,1563,4,4,2,3,Fully furnished,Car,0,13903954,3,1
+Vijayawada,Governorpet,520863,Plot,455,1,1,2,4,Semi-furnished,Car + Bike,2,2761060,1,0
+Hyderabad,Banjara Hills,522775,Independent House,1444,3,3,1,10,Unfurnished,None,2,12832521,1,0
+Guntur,Brodipet,520013,Villa,1544,3,3,3,20,Semi-furnished,Bike,2,6938881,3,0
+Visakhapatnam,Dwaraka Nagar,521440,Villa,2094,4,4,3,3,Unfurnished,Car,6,14462021,1,0
+Vijayawada,Benz Circle,520291,Villa,1756,3,3,3,0,Semi-furnished,None,3,15267455,1,1
+Hyderabad,Madhapur,521569,Plot,2030,5,5,1,2,Semi-furnished,None,0,15551050,1,0
+Vijayawada,Benz Circle,522484,Apartment,1573,3,3,1,1,Semi-furnished,Bike,3,12005323,0,0
+Hyderabad,Banjara Hills,521659,Plot,1416,3,3,2,2,Fully furnished,Car + Bike,4,13254224,3,1
+Hyderabad,Miyapur,521926,Villa,888,2,2,1,0,Fully furnished,Car + Bike,4,9448854,2,0
+Guntur,Brodipet,520514,Villa,1319,4,4,1,3,Fully furnished,Car + Bike,1,8725379,0,0
+Hyderabad,Madhapur,522844,Plot,1221,3,3,1,0,Unfurnished,Car,2,9231015,2,1
+Guntur,Pattabhipuram,520421,Independent House,1367,4,4,2,1,Semi-furnished,Car + Bike,6,8503358,0,0
+Guntur,Pattabhipuram,522066,Independent House,1437,3,3,2,5,Fully furnished,Bike,5,7548765,1,0
+Hyderabad,Madhapur,521999,Independent House,875,2,2,1,4,Fully furnished,Car + Bike,3,8937786,2,0
+Hyderabad,Kukatpally,520886,Apartment,1170,3,3,2,0,Semi-furnished,Car,3,9192740,1,0
+Visakhapatnam,Madhurawada,520265,Independent House,1480,3,3,3,4,Semi-furnished,Bike,2,8996548,3,0
+Guntur,Arundelpet,522151,Independent House,1381,3,3,2,1,Semi-furnished,Car,4,8003525,0,1
+Guntur,Lakshmipuram,520846,Apartment,953,2,2,1,1,Semi-furnished,None,0,5004808,0,1
+Hyderabad,Madhapur,521967,Villa,1682,4,4,1,0,Unfurnished,Bike,1,16130400,3,0
+Vijayawada,Benz Circle,522605,Villa,1003,2,2,3,10,Semi-furnished,None,0,7270941,1,0
+Hyderabad,Kukatpally,522287,Apartment,798,2,2,1,8,Semi-furnished,Car + Bike,2,6013330,2,1
+Guntur,Brodipet,522303,Apartment,1423,2,2,1,15,Unfurnished,Bike,4,5923983,2,0
+Visakhapatnam,MVP Colony,522944,Independent House,740,1,1,2,15,Unfurnished,Car,5,4608401,2,1
+Visakhapatnam,Dwaraka Nagar,520853,Plot,1499,5,5,1,3,Unfurnished,None,6,7677019,1,0
+Visakhapatnam,Madhurawada,522429,Plot,1402,5,5,1,3,Semi-furnished,Bike,2,8261635,2,0
+Vijayawada,Benz Circle,522423,Villa,1554,4,4,2,10,Semi-furnished,Bike,1,11600197,1,0
+Visakhapatnam,Madhurawada,520858,Plot,1436,4,4,1,8,Fully furnished,None,2,6789925,0,0
+Visakhapatnam,Madhurawada,520354,Plot,1703,3,3,2,0,Unfurnished,None,0,8512663,1,0
+Visakhapatnam,Madhurawada,520854,Villa,1127,4,4,2,20,Fully furnished,None,6,6398193,1,1
+Hyderabad,Kukatpally,520479,Independent House,1898,4,4,1,10,Semi-furnished,None,0,12907256,2,0
+Hyderabad,Miyapur,521273,Villa,982,3,3,3,0,Unfurnished,Bike,4,7830365,0,1
+Vijayawada,Patamata,522671,Independent House,1713,4,4,1,3,Unfurnished,Car + Bike,2,11487243,1,0
+Vijayawada,Benz Circle,521249,Apartment,743,1,1,2,1,Semi-furnished,Car + Bike,0,5470015,1,0
+Hyderabad,Kukatpally,521817,Independent House,1495,3,3,1,15,Unfurnished,Bike,5,8997227,2,0
+Guntur,Lakshmipuram,522001,Villa,1963,5,5,3,15,Unfurnished,Bike,0,7945258,2,0
+Visakhapatnam,MVP Colony,520038,Independent House,1878,5,5,1,15,Fully furnished,None,4,10778951,1,0
+Vijayawada,MG Road,522400,Villa,1327,3,3,1,5,Semi-furnished,None,5,11486291,3,0
+Hyderabad,Gachibowli,522307,Plot,1279,3,3,3,8,Unfurnished,Car,0,8813162,3,0
+Hyderabad,Kukatpally,521505,Apartment,1817,4,4,3,4,Fully furnished,Car + Bike,6,13587776,1,0
+Vijayawada,MG Road,520715,Villa,1642,3,3,1,15,Fully furnished,Car + Bike,6,11380525,3,0
+Hyderabad,Miyapur,522971,Apartment,1692,4,4,2,10,Semi-furnished,Bike,2,10670671,3,0
+Guntur,Brodipet,522807,Apartment,718,2,2,1,0,Semi-furnished,Car,4,4830161,2,0
+Visakhapatnam,Madhurawada,520472,Independent House,1265,4,4,1,20,Unfurnished,Car,5,5760053,1,0
+Visakhapatnam,Gajuwaka,520461,Plot,930,2,2,1,5,Fully furnished,None,0,4582110,2,1
+Guntur,Pattabhipuram,522325,Plot,1843,4,4,1,2,Semi-furnished,Car,6,8421064,0,1
+Vijayawada,Labbipet,521979,Plot,2149,5,5,3,5,Unfurnished,Car + Bike,6,10439472,2,0
+Guntur,Pattabhipuram,520457,Independent House,983,4,4,1,5,Fully furnished,Car,0,5420058,0,0
+Hyderabad,Miyapur,520863,Plot,1771,5,5,2,8,Unfurnished,Car,4,10734758,1,0
+Guntur,Brodipet,522356,Independent House,1562,4,4,1,5,Unfurnished,Bike,1,8388066,3,1
+Guntur,Lakshmipuram,521206,Apartment,1519,3,3,1,1,Unfurnished,Car,6,8000741,1,1
+Guntur,Arundelpet,521004,Villa,1480,4,4,2,15,Fully furnished,None,2,7969351,3,0
+Vijayawada,Patamata,522654,Villa,858,3,3,1,15,Semi-furnished,Car,1,5159242,1,0
+Vijayawada,Bhavanipuram,522316,Villa,1598,4,4,1,8,Unfurnished,Car,6,8784355,1,0
+Hyderabad,Banjara Hills,522748,Plot,1716,4,4,2,1,Fully furnished,None,6,14982937,1,0
+Guntur,Brodipet,521900,Plot,1849,4,4,2,5,Semi-furnished,Car,4,8217791,0,1
+Vijayawada,Labbipet,522762,Independent House,1151,3,3,2,8,Semi-furnished,Car + Bike,3,7992696,3,1
+Guntur,Lakshmipuram,520397,Villa,1311,3,3,3,1,Semi-furnished,Bike,4,7925077,0,0
+Visakhapatnam,MVP Colony,520044,Independent House,1817,4,4,2,0,Unfurnished,Car,4,12756730,2,0
+Visakhapatnam,Dwaraka Nagar,520672,Apartment,534,1,1,2,2,Unfurnished,Car,3,3411794,2,0
+Visakhapatnam,MVP Colony,522721,Independent House,1079,3,3,2,1,Semi-furnished,None,3,7459562,2,0
+Guntur,Brodipet,520910,Apartment,1403,3,3,1,8,Fully furnished,Bike,1,6957497,0,0
+Vijayawada,Benz Circle,521274,Independent House,919,2,2,1,0,Semi-furnished,Car + Bike,0,7526401,3,0
+Vijayawada,MG Road,522487,Plot,1532,3,3,2,15,Fully furnished,Car,2,7633175,0,0
+Hyderabad,Gachibowli,522105,Apartment,1187,3,3,1,4,Fully furnished,Bike,1,11156224,1,1
+Vijayawada,Labbipet,521209,Apartment,1533,5,5,1,2,Semi-furnished,Car + Bike,2,10506738,3,0
+Visakhapatnam,MVP Colony,520023,Apartment,1196,3,3,2,5,Fully furnished,Bike,0,7261848,2,1
+Visakhapatnam,MVP Colony,520449,Apartment,1604,4,4,2,15,Fully furnished,None,2,8701842,1,0
+Hyderabad,Kukatpally,520515,Apartment,1437,3,3,2,0,Semi-furnished,Car + Bike,0,11291854,3,1
+Guntur,Pattabhipuram,522292,Villa,2082,5,5,1,8,Fully furnished,Bike,1,10705523,1,0
+Hyderabad,Gachibowli,520955,Apartment,1664,3,3,1,20,Unfurnished,Car + Bike,1,10093249,1,0
+Vijayawada,Labbipet,521826,Villa,1485,3,3,1,5,Unfurnished,None,1,10026910,2,1
+Hyderabad,Madhapur,522325,Villa,2088,6,6,1,5,Fully furnished,Car + Bike,6,21171897,1,0
+Visakhapatnam,Madhurawada,521752,Independent House,945,3,3,2,15,Fully furnished,None,2,5278937,2,0
+Vijayawada,MG Road,521902,Plot,1910,4,4,1,2,Unfurnished,Car,6,11693667,1,0
+Visakhapatnam,Gajuwaka,520626,Independent House,1005,3,3,1,10,Fully furnished,Car,6,5486314,2,0
+Vijayawada,MG Road,521551,Plot,998,1,1,3,20,Semi-furnished,Car + Bike,5,4799072,3,0
+Guntur,Lakshmipuram,522468,Independent House,1863,4,4,2,15,Fully furnished,Car,6,8728662,0,1
+Guntur,Lakshmipuram,520726,Villa,1491,4,4,1,20,Unfurnished,Car + Bike,2,7019470,3,0
+Vijayawada,Patamata,521495,Plot,1073,2,2,1,0,Unfurnished,Car,5,5337364,0,0
+Hyderabad,Banjara Hills,520335,Plot,1628,4,4,2,1,Semi-furnished,Bike,4,12875831,2,0
+Hyderabad,Kukatpally,520605,Apartment,848,2,2,1,3,Semi-furnished,Car,6,7404639,1,1
+Visakhapatnam,Dwaraka Nagar,522310,Villa,908,3,3,2,0,Semi-furnished,None,3,6773699,3,0
+Guntur,Pattabhipuram,520652,Villa,1282,3,3,2,4,Semi-furnished,None,2,6485738,0,0
+Hyderabad,Madhapur,522264,Independent House,1479,4,4,3,8,Unfurnished,Car + Bike,2,12539389,2,0
+Vijayawada,Governorpet,522429,Independent House,1293,2,2,2,2,Fully furnished,Car,0,9060774,2,0
+Visakhapatnam,Gajuwaka,521923,Plot,1267,2,2,2,10,Unfurnished,Car,6,4981903,3,0
+Hyderabad,Miyapur,521747,Independent House,1527,2,2,1,10,Fully furnished,Car + Bike,0,10578683,1,0
+Vijayawada,Patamata,521540,Plot,1545,4,4,1,20,Semi-furnished,Car + Bike,0,5814936,3,1
+Hyderabad,Banjara Hills,520813,Independent House,1702,3,3,1,3,Semi-furnished,Car + Bike,6,19322443,2,1
+Vijayawada,Labbipet,521262,Apartment,726,1,1,2,0,Unfurnished,None,0,4751423,0,0
+Guntur,Arundelpet,521280,Villa,536,1,1,1,1,Fully furnished,Bike,5,3814794,0,0
+Guntur,Arundelpet,522514,Independent House,1938,4,4,2,20,Unfurnished,Car + Bike,0,7898041,0,1
+Vijayawada,Bhavanipuram,521317,Plot,1632,3,3,2,3,Unfurnished,Bike,5,7287257,2,0
+Guntur,Pattabhipuram,521177,Independent House,590,2,2,2,15,Semi-furnished,Car,4,3014608,1,0
+Hyderabad,Madhapur,520617,Villa,1252,3,3,1,15,Unfurnished,Car + Bike,6,9757394,1,0
+Guntur,Pattabhipuram,522790,Villa,1611,3,3,1,5,Semi-furnished,Bike,3,9156763,3,0
+Visakhapatnam,MVP Colony,522116,Villa,1329,3,3,2,15,Fully furnished,Bike,3,7974863,1,1
+Guntur,Brodipet,521404,Independent House,1109,3,3,1,4,Unfurnished,Car + Bike,4,6069052,1,0
+Guntur,Pattabhipuram,520150,Independent House,1577,4,4,1,4,Semi-furnished,None,2,8361800,3,0
+Guntur,Brodipet,522055,Independent House,825,2,2,2,0,Unfurnished,None,3,5309731,3,0
+Visakhapatnam,MVP Colony,522563,Villa,2050,6,6,2,20,Semi-furnished,Car + Bike,4,11154364,0,0
+Vijayawada,Patamata,521070,Villa,1287,2,2,1,5,Semi-furnished,Car + Bike,0,8061221,0,0
+Vijayawada,Benz Circle,520312,Apartment,589,2,2,2,5,Fully furnished,Bike,5,5217222,3,0
+Visakhapatnam,Dwaraka Nagar,520112,Independent House,1785,5,5,1,4,Semi-furnished,Bike,4,12347898,2,1
+Guntur,Lakshmipuram,522190,Independent House,1574,3,3,1,2,Unfurnished,None,2,8739912,2,0
+Visakhapatnam,Madhurawada,522561,Villa,1983,5,5,3,20,Semi-furnished,None,0,8981821,0,0
+Vijayawada,Labbipet,521085,Independent House,1874,5,5,1,10,Semi-furnished,Bike,0,11093110,0,0
+Hyderabad,Kukatpally,522747,Independent House,1309,3,3,1,1,Semi-furnished,Car,2,11340850,1,1
+Hyderabad,Kukatpally,520758,Independent House,1036,2,2,1,5,Unfurnished,Bike,5,7909604,1,0
+Guntur,Lakshmipuram,522860,Villa,620,1,1,3,3,Fully furnished,Car + Bike,4,4389493,2,0
+Vijayawada,Patamata,520931,Apartment,937,2,2,1,2,Fully furnished,Car + Bike,4,5645632,2,1
+Guntur,Pattabhipuram,521264,Apartment,400,1,1,2,4,Unfurnished,Car,6,2370148,2,0
+Guntur,Pattabhipuram,521930,Plot,1666,4,4,1,5,Unfurnished,None,0,6894107,1,0
+Guntur,Brodipet,521761,Apartment,937,2,2,1,20,Fully furnished,Car,5,3866282,3,0
+Guntur,Lakshmipuram,522898,Independent House,1260,3,3,1,15,Semi-furnished,Car,3,5231320,2,0
+Guntur,Pattabhipuram,520878,Villa,595,1,1,3,8,Semi-furnished,Car + Bike,6,3668448,2,1
+Hyderabad,Madhapur,520384,Villa,1149,3,3,1,5,Semi-furnished,Bike,5,12192878,2,0
+Vijayawada,Benz Circle,521523,Independent House,1591,3,3,2,20,Unfurnished,None,3,7490633,2,0
+Vijayawada,Governorpet,522021,Apartment,1182,3,3,1,15,Semi-furnished,Car,6,6184036,1,0
+Guntur,Pattabhipuram,520834,Independent House,2113,5,5,2,0,Semi-furnished,Car,4,11681934,3,1
+Guntur,Arundelpet,521516,Apartment,1483,4,4,3,10,Fully furnished,Car + Bike,5,8854272,1,0
+Visakhapatnam,Madhurawada,522786,Plot,1505,4,4,3,0,Unfurnished,None,5,8536003,1,0
+Guntur,Arundelpet,520883,Independent House,1330,4,4,2,20,Semi-furnished,Car + Bike,2,5448246,1,0

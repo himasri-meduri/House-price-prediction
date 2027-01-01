@@ -1,4 +1,3 @@
-
 import { useEffect, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import api from '../api';
@@ -96,7 +95,7 @@ export default function History() {
     filter === 'saved' ? history.filter((e) => e.saved) : history;
 
   return (
-    <div className="min-h-screen bg-brand-cream">
+    <div className="min-h-screen bg-[#f8faf9]">
       {/* Navigation bar */}
       <header className="bg-white border-b px-8 py-3 flex items-center justify-between">
         <div className="flex items-center gap-2">
